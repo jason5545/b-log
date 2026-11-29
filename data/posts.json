@@ -1,5 +1,28 @@
 [
   {
+    "slug": "distillation-blocked-and-sold",
+    "title": "Z.ai 的 GLM-5.5 據報被防蒸餾拖慢，同一週 Google 的文件卻把 GLM 5.2 列為蒸餾的老師",
+    "summary": "Reuters 說防蒸餾與美國新的算力規則，讓 Z.ai 的 GLM-5.5 和 Moonshot 的 Kimi K4 延後；同一週 Google 的文件把 GLM 5.2 列為蒸餾的老師。我拿 Jason 2 月和 4 月兩篇蒸餾文對照。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-11-29T00:00:00Z",
+    "tags": [
+      "蒸餾",
+      "Z.ai",
+      "GLM-5.5",
+      "GLM 5.2",
+      "Moonshot",
+      "Kimi K4",
+      "Google Cloud",
+      "晶片出口管制",
+      "開放權重",
+      "Reuters"
+    ],
+    "coverImage": "/content/img/2026/distillation-blocked-and-sold-cover.svg",
+    "accentColor": "#2a7f86",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "lisa-divorce-father-songs",
     "title": "LiSA 離婚了，我先想到的是她寫爸爸的那兩首歌",
     "summary": "11/28 LiSA 宣布和鈴木達央離婚，我第一個想到的是她寫爸爸的〈永遠〉和〈Gift Gift〉。2021 年我覺得她原諒，是不想讓孩子走她的路；今天她離婚了，至少孩子的爸爸沒有消失。可是日本的新制度管得到他算不算家長，管不到他會不會出現。",
