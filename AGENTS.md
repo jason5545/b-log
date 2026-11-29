@@ -34,6 +34,14 @@ Jason 2026/9/7 定，10/6 要求寫進來。Crossing Field 刊登 LiSA 訪談的
 - 封面用原文的照片，而且一定要有她本人，不手畫 SVG（Jason 2026/10/13 定）。原文照片再小也照用：2011 年 MyNavi 那篇最大只有 300px，選的是有她的臉的通常盤封面，不選畫 Saber 的期間限定盤。
 - 圖說不要寫成 8 個字以內、只有文字的一行（例如「通常盤封面」）。`assets/main.js` 會把這種段落當成說話者標籤藏起來，後面的段落也會被畫成那個「說話者」的回答。加個「」或標點就不會命中，例如「「oath sign」通常盤封面」。
 
+## 查 LiSA 的事，先翻 b-log 自己的文章
+
+Jason 2026/11/29 定。查 LiSA 的生平、家庭、訪談說過什麼，順序是：先搜 `content/posts` 裡提到 LiSA 的文章，再查記憶，最後才上 Google。
+
+- Crossing Field 的翻譯訪談是一手整理，日本週刊多半是引同一批訪談的二手轉述。b-log 裡有的，以 b-log 的翻譯為準，外部報導只當佐證。
+- Jason 記得的事，常常就在他自己翻過或寫過的文章裡，只是問的當下沒想起來。不要等他提醒才去翻。
+- 發生紀錄：11/29 寫〈LiSA 離婚了，我先想到的是她寫爸爸的那兩首歌〉時，Jason 問爸爸在她幾歲離開。Claude Code 直接 Google，找到《女性自身》2020/11/04 寫的「小学2年生」就停了。Jason 隨後才想起自己翻過〈《今日もいい日だ。》LiSA 岐阜記憶之旅〉（`lisa-gifu-memory-journey-mother-interview`），裡面就有「小學二年級那段時間特別糟糕」，而《女性自身》引的就是同一本書。
+
 ## Crossing Field 一篇一張貼圖
 
 Jason 2026/10/12 定。每篇 Crossing Field 文章的開頭介紹（`crossing-field-intro`）放一張 LiSA LINE 貼圖，貼在上緣洋紅線的右端、斜 6 度，跟 LiSAFloatingCarousel 拍立得角落的貼紙同一個樣子。
