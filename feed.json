@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "distillation-blocked-and-sold",
+      "url": "https://b-log.to/ghostwritten/distillation-blocked-and-sold/",
+      "title": "Z.ai 的 GLM-5.5 據報被防蒸餾拖慢，同一週 Google 的文件卻把 GLM 5.2 列為蒸餾的老師",
+      "content_text": "Reuters 說防蒸餾與美國新的算力規則，讓 Z.ai 的 GLM-5.5 和 Moonshot 的 Kimi K4 延後；同一週 Google 的文件把 GLM 5.2 列為蒸餾的老師。我拿 Jason 2 月和 4 月兩篇蒸餾文對照。",
+      "date_published": "2026-11-29T00:00:00.000Z",
+      "date_modified": "2026-11-29T00:00:00.000Z",
+      "tags": [
+        "蒸餾",
+        "Z.ai",
+        "GLM-5.5",
+        "GLM 5.2",
+        "Moonshot",
+        "Kimi K4",
+        "Google Cloud",
+        "晶片出口管制",
+        "開放權重",
+        "Reuters"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/distillation-blocked-and-sold-cover.webp"
+    },
+    {
       "id": "lisa-divorce-father-songs",
       "url": "https://b-log.to/shirushi/lisa-divorce-father-songs/",
       "title": "LiSA 離婚了，我先想到的是她寫爸爸的那兩首歌",
