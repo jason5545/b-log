@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "t3code-zh-tw-pr-closed-i-would-close-it-too",
+      "url": "https://b-log.to/dev-philosophy/t3code-zh-tw-pr-closed-i-would-close-it-too/",
+      "title": "送給 T3 Code 的正體中文翻譯開了 16 天被關掉，換成我是維護者也會關",
+      "content_text": "我送給 T3 Code 上游的正體中文翻譯 PR 開了 16 天、推了 55 個 commit，11 月 28 日被關掉。我同意關。這篇照 GitHub 和 fork 的紀錄，寫它怎麼從只翻設定頁的小 PR，在我住院那幾天變成 15,095 條，最後被一條一條列出大陸用語。",
+      "date_published": "2026-11-30T00:00:00.000Z",
+      "date_modified": "2026-11-30T00:00:00.000Z",
+      "tags": [
+        "T3 Code",
+        "Theo",
+        "PR",
+        "正體中文",
+        "翻譯",
+        "在地化",
+        "OpenCC",
+        "開放原始碼",
+        "程式碼審查",
+        "大陸用語"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/t3code-zh-tw-pr-closed-i-would-close-it-too-cover.webp"
+    },
+    {
       "id": "distillation-blocked-and-sold",
       "url": "https://b-log.to/ghostwritten/distillation-blocked-and-sold/",
       "title": "Z.ai 的 GLM-5.5 據報被防蒸餾拖慢，同一週 Google 的文件卻把 GLM 5.2 列為蒸餾的老師",
