@@ -6,6 +6,31 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "mac-usbc-replug-phone-reboot",
+      "url": "https://b-log.to/tech-development/mac-usbc-replug-phone-reboot/",
+      "title": "手機插著線重開，Mac 就認不到：我讓 Mac 自己把那個 USB-C 孔拔插一次",
+      "content_text": "OnePlus 13 插著線重開，Mac 就認不到，以前每次都要請照顧我的人拔插一次。後來我從 Mac 的 USB-C 控制器下手，讓那個孔斷開兩秒再重新偵測，再做成背景監看，斷線 20 秒沒回來就自動補一次。順便查清楚為什麼會卡，小米卡的時機剛好相反。",
+      "date_published": "2026-12-01T00:00:00.000Z",
+      "date_modified": "2026-12-01T00:00:00.000Z",
+      "tags": [
+        "USB-C",
+        "macOS",
+        "OnePlus 13",
+        "小米",
+        "Type-C",
+        "USB-PD",
+        "逆向工程",
+        "輔具",
+        "adb"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/mac-usbc-replug-phone-reboot-cover.webp"
+    },
+    {
       "id": "t3code-zh-tw-pr-closed-i-would-close-it-too",
       "url": "https://b-log.to/dev-philosophy/t3code-zh-tw-pr-closed-i-would-close-it-too/",
       "title": "送給 T3 Code 的正體中文翻譯開了 16 天被關掉，換成我是維護者也會關",
