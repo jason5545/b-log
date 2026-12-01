@@ -2038,6 +2038,13 @@
       "postUrl": "https://b-log.to/dev-philosophy/t3code-zh-tw-pr-closed-i-would-close-it-too/",
       "facebookPostId": "1026818047191304_122121058623290922",
       "publishedAt": "2026-11-30T00:39:24.570Z"
+    },
+    "mac-usbc-replug-phone-reboot": {
+      "status": "published",
+      "title": "手機插著線重開，Mac 就認不到：我讓 Mac 自己把那個 USB-C 孔拔插一次",
+      "postUrl": "https://b-log.to/tech-development/mac-usbc-replug-phone-reboot/",
+      "facebookPostId": "1026818047191304_122121149403290922",
+      "publishedAt": "2026-12-01T02:45:36.511Z"
     }
   }
 }
