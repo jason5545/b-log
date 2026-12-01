@@ -2,8 +2,9 @@
    b-log — ECAM
    Tokens live in /assets/css/critical-shared.css, font stacks in
    /assets/css/fonts.css. Magenta (--magenta) is reserved for LiSA:
-   only selectors under "LiSA register" and the birthday/anniversary
-   blocks may use it.
+   only selectors under "LiSA register" may use it. (The December
+   birthday block lives in index.html's home-only CSS and uses it for
+   the part of the line that belongs to her.)
    ==================================================================== */
 
 .mono {
@@ -1928,157 +1929,6 @@ body:has([data-category-theme="crossing-field"]) .site {
 }
 
 /* ====================================================================
-   12 月生日特輯（LiSA register：只用 magenta token）
-   ==================================================================== */
-.birthday-theme {
-  display: none;
-}
-
-.birthday-theme.is-active {
-  display: block;
-}
-
-.birthday-banner {
-  position: relative;
-  padding: 0.75rem 3.5rem;
-  border-bottom: 2px solid var(--magenta);
-  background: var(--bg);
-  color: var(--magenta);
-  text-align: center;
-  font: 700 0.88rem/1.5 var(--font-body);
-}
-
-.birthday-banner__text {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.birthday-banner__close {
-  position: absolute;
-  right: 0.5rem;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 44px;
-  height: 44px;
-  border: 0;
-  border-radius: 2px;
-  background: transparent;
-  color: var(--magenta);
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.anniversary-section {
-  margin: 2rem 0 0;
-  padding: 1rem 0 0;
-  border-top: 2px solid var(--magenta);
-}
-
-.anniversary-section__badge {
-  display: block;
-  margin: 0 0 0.6rem;
-  font: 700 0.72rem/1.3 var(--font-mono);
-  letter-spacing: 0.16em;
-  color: var(--magenta);
-}
-
-.anniversary-section__title {
-  margin: 0 0 0.6rem;
-  font: 700 clamp(1.4rem, 3vw, 1.9rem)/1.3 var(--font-head);
-  color: var(--ink);
-}
-
-.anniversary-section__subtitle {
-  margin: 0 0 0.6rem;
-  max-width: 40em;
-  font-size: 0.95rem;
-  line-height: 1.8;
-  color: var(--text);
-}
-
-.anniversary-section__link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--magenta);
-  font-weight: 700;
-}
-
-.yearly-stats__header {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.yearly-stats__icon {
-  display: none;
-}
-
-.yearly-stats__title {
-  margin: 0;
-  font: 700 0.74rem/1.2 var(--font-mono);
-  letter-spacing: 0.16em;
-  color: var(--ink);
-}
-
-.yearly-stats__year {
-  color: inherit;
-}
-
-.yearly-stats__header {
-  padding-bottom: 0.6rem;
-  margin-bottom: 1rem;
-  border-bottom: 1px solid var(--ink);
-}
-
-.yearly-stats__grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.5rem 1rem;
-}
-
-.yearly-stats__item {
-  padding: 0.5rem 0;
-  border-bottom: 1px solid var(--rule);
-}
-
-.yearly-stats__number {
-  display: block;
-  font: 700 1.4rem/1.2 var(--font-mono);
-  color: var(--ink);
-  font-variant-numeric: tabular-nums;
-}
-
-.yearly-stats__label {
-  display: block;
-  font-size: 0.8rem;
-  color: var(--muted);
-}
-
-.yearly-stats__categories-title {
-  margin: 1rem 0 0.5rem;
-  font: 400 0.7rem/1.3 var(--font-mono);
-  letter-spacing: 0.1em;
-  color: var(--muted);
-}
-
-.yearly-stats__category-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 0.9rem;
-  font-size: 0.85rem;
-}
-
-.yearly-stats__category-count {
-  margin-left: 0.25rem;
-  font: 400 0.76rem/1 var(--font-mono);
-  color: var(--muted);
-}
-
-/* ====================================================================
    Static content pages (About, Gadgets)
    ==================================================================== */
 .content {
@@ -2262,10 +2112,6 @@ body:has([data-category-theme="crossing-field"]) .site {
 @media (max-width: 480px) {
   .volume-slider {
     display: none;
-  }
-
-  .birthday-banner {
-    padding-inline: 1rem 3rem;
   }
 }
 

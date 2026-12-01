@@ -28,6 +28,8 @@ const HOME_FEATURED_PRELOAD_START = '<!-- HOME_FEATURED_PRELOAD_START -->';
 const HOME_FEATURED_PRELOAD_END = '<!-- HOME_FEATURED_PRELOAD_END -->';
 const HOME_FEATURED_START = '<!-- HOME_FEATURED_START -->';
 const HOME_FEATURED_END = '<!-- HOME_FEATURED_END -->';
+const HOME_YEARLY_STATS_START = '<!-- HOME_YEARLY_STATS_START -->';
+const HOME_YEARLY_STATS_END = '<!-- HOME_YEARLY_STATS_END -->';
 const ARTICLE_TAGS_START = '<!-- ARTICLE_TAGS_START -->';
 const ARTICLE_TAGS_END = '<!-- ARTICLE_TAGS_END -->';
 const HERO_IMAGE_WIDTHS = [480, 828, 1200];
@@ -786,6 +788,71 @@ function buildHomepageFeaturedSection(post) {
       </section>`;
 }
 
+// 文章算在哪一年、哪一天，一律看臺北時間（UTC+8）
+function taipeiDateKey(post) {
+  const date = parseDate(post.publishedAt);
+  return date ? new Date(date.getTime() + 8 * 60 * 60 * 1000).toISOString().slice(0, 10) : '';
+}
+
+// 字數：中日文一個字算一字，英數一個詞算一字；程式碼區塊、HTML 註解與標籤、圖片、連結網址不算
+function countWords(markdown) {
+  const text = String(markdown)
+    .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\]\([^)]*\)/g, ']')
+    .replace(/https?:\/\/\S+/g, ' ');
+  const cjk = text.match(/[㐀-鿿぀-ヿ]/g) || [];
+  const latin = text.match(/[A-Za-z0-9][A-Za-z0-9'’.-]*/g) || [];
+  return cjk.length + latin.length;
+}
+
+// 首頁側欄的年度回顧（12 月才顯示，見 AGENTS.md「12 月生日區塊」）。
+// 年份取最新一篇文章的年份，不看執行當下的日期，同一份資料重跑的結果才會一樣
+function buildHomepageYearlyStats(posts) {
+  const sortedPosts = sortPostsByPublishedAt(posts);
+  const year = taipeiDateKey(sortedPosts[0] || {}).slice(0, 4);
+  if (!year) return '';
+
+  const yearlyPosts = sortedPosts.filter((post) => taipeiDateKey(post).startsWith(year));
+  const days = new Set(yearlyPosts.map(taipeiDateKey)).size;
+  const categoryCounts = new Map();
+  let words = 0;
+
+  yearlyPosts.forEach((post) => {
+    categoryCounts.set(post.category, (categoryCounts.get(post.category) || 0) + 1);
+    const markdownPath = path.join(POSTS_DIR, `${post.slug}.md`);
+    if (fs.existsSync(markdownPath)) {
+      words += countWords(fs.readFileSync(markdownPath, 'utf8'));
+    }
+  });
+
+  // 取整數萬：B612 Mono 的小數點佔一整格，「44.1」會排成「44. 1」
+  const wordsValue = words >= 10000 ? String(Math.round(words / 10000)) : words.toLocaleString('en-US');
+  const wordsLabel = words >= 10000 ? '萬字' : '字';
+  const categories = [...categoryCounts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-Hant'))
+    .map(([category, count]) => {
+      const herClass = isHerCategory(category) ? ' class="her-cat"' : '';
+      return `            <li><a${herClass} href="/?category=${encodeURIComponent(category)}">${escapeHtml(category)} <span class="n">${count}</span></a></li>`;
+    })
+    .join('\n');
+
+  return `        <section id="yearly-stats" class="yearly" aria-labelledby="yearly-label">
+          <h2 class="label" id="yearly-label">${year} <span>年度回顧</span></h2>
+          <dl class="yearly__grid">
+            <div><dt>篇文章</dt><dd>${yearlyPosts.length}</dd></div>
+            <div><dt>${wordsLabel}</dt><dd>${wordsValue}</dd></div>
+            <div><dt>天有發文</dt><dd>${days}</dd></div>
+            <div><dt>個分類</dt><dd>${categoryCounts.size}</dd></div>
+          </dl>
+          <ul class="yearly__cats">
+${categories}
+          </ul>
+        </section>`;
+}
+
 function syncHomepage(posts) {
   const sortedPosts = sortPostsByPublishedAt(posts);
   const featuredPost = sortedPosts[0] || null;
@@ -807,14 +874,21 @@ function syncHomepage(posts) {
     buildHomepageFeaturedSection(featuredPost)
   );
 
+  updatedHomepage = replaceMarkedBlock(
+    updatedHomepage,
+    HOME_YEARLY_STATS_START,
+    HOME_YEARLY_STATS_END,
+    buildHomepageYearlyStats(posts)
+  );
+
   updatedHomepage = replaceMetaPropertyContent(updatedHomepage, 'og:image', homepageOgImage);
   updatedHomepage = replaceMetaPropertyContent(updatedHomepage, 'twitter:image', homepageOgImage);
 
   if (updatedHomepage !== homepageTemplate) {
     fs.writeFileSync(HOMEPAGE_PATH, updatedHomepage, 'utf8');
-    console.log('🏠 已同步首頁 featured 區塊');
+    console.log('🏠 已同步首頁 featured 與年度回顧區塊');
   } else {
-    console.log('🏠 首頁 featured 區塊已是最新');
+    console.log('🏠 首頁 featured 與年度回顧區塊已是最新');
   }
 }
 
