@@ -42,6 +42,15 @@ Jason 2026/11/29 定。查 LiSA 的生平、家庭、訪談說過什麼，順序
 - Jason 記得的事，常常就在他自己翻過或寫過的文章裡，只是問的當下沒想起來。不要等他提醒才去翻。
 - 發生紀錄：11/29 寫〈LiSA 離婚了，我先想到的是她寫爸爸的那兩首歌〉時，Jason 問爸爸在她幾歲離開。Claude Code 直接 Google，找到《女性自身》2020/11/04 寫的「小学2年生」就停了。Jason 隨後才想起自己翻過〈《今日もいい日だ。》LiSA 岐阜記憶之旅〉（`lisa-gifu-memory-journey-mother-interview`），裡面就有「小學二年級那段時間特別糟糕」，而《女性自身》引的就是同一本書。
 
+## LiSA 的英文詞照她的大小寫
+
+Jason 2026/12/2 定。文章、摘要、標題、標籤寫到跟 LiSA 有關的英文詞，照她自己的寫法，不用一般英文的大小寫。
+
+- 小寫 i 是她的習慣：LiSA、LiVE（「LiVE 版」不寫「Live 版」）、LiTTLE DEViL PARADE、CHiBi LiVE、BLiGHT MOON。
+- 巡演、專輯、歌名照官方寫法抄，拿不準就查她的官網、官方社群或歌詞本，不自己改大小寫。例：2017 的巡迴，官方 Facebook 寫「【2017 JAPAN HALL TOUR】」，所以寫 HALL TOUR，不寫 Hall Tour。
+- 一般英文詞不受影響：LiveFans 是網站名，照網站寫法；「Live」當普通英文用、跟她無關時照常寫。
+- 發生紀錄：12/2〈SSA 那晚沒唱〈Blue Moon〉，所以我做了一個只給 LiSA 用的歌聲模型〉（`lvc-blue-moon-ssa-birthday`）發出後，Jason 抓到小標、內文、摘要寫成「Live 版」、「Hall Tour」，同一天改掉（`fdc0278da`）。Facebook 已發的那篇不會跟著改。
+
 ## Crossing Field 一篇一張貼圖
 
 Jason 2026/10/12 定。每篇 Crossing Field 文章的開頭介紹（`crossing-field-intro`）放一張 LiSA LINE 貼圖，貼在上緣洋紅線的右端、斜 6 度，跟 LiSAFloatingCarousel 拍立得角落的貼紙同一個樣子。
