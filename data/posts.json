@@ -1,5 +1,28 @@
 [
   {
+    "slug": "lvc-blue-moon-ssa-birthday",
+    "title": "SSA 那晚沒唱〈Blue Moon〉，所以我做了一個只給 LiSA 用的歌聲模型",
+    "summary": "2017 年 SSA 那晚我在現場，她沒唱〈Blue Moon〉。今天生日，我給自己的企劃是 LVC：一個只給 LiSA 用的歌聲轉換模型，由 Claude Code 在 Mac 上用 MLX 從頭寫。數字很漂亮的那一版我聽起來是別人，現在用的版本是耳朵挑的。第一支 Live 版就是〈Blue Moon〉。",
+    "category": "シルシ",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "tags": [
+      "LiSA",
+      "LVC",
+      "幻のセトリ",
+      "Blue Moon",
+      "歌聲轉換",
+      "RVC",
+      "MLX",
+      "Claude Code",
+      "AI 翻唱",
+      "生日"
+    ],
+    "accentColor": "#1f4fa0",
+    "coverImage": "/content/img/2026/lvc-blue-moon-ssa-birthday-cover.webp",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "mac-usbc-replug-phone-reboot",
     "title": "手機插著線重開，Mac 就認不到：我讓 Mac 自己把那個 USB-C 孔拔插一次",
     "summary": "OnePlus 13 插著線重開，Mac 就認不到，以前每次都要請照顧我的人拔插一次。後來我從 Mac 的 USB-C 控制器下手，讓那個孔斷開兩秒再重新偵測，再做成背景監看，斷線 20 秒沒回來就自動補一次。順便查清楚為什麼會卡，小米卡的時機剛好相反。",
