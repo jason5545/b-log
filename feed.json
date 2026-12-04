@@ -6,6 +6,30 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "lisa-and-oribe-risa-still-her",
+      "url": "https://b-log.to/shirushi/lisa-and-oribe-risa-still-her/",
+      "title": "上台是 LiSA，下台是織部里沙，她還是她",
+      "content_text": "她還是她。上台是 LiSA，下了台是織部里沙，沒有里沙也不會有 LiSA。我請 Claude Code 對過紀錄片的日文字幕，Netflix 繁中字幕有一句翻歪了。",
+      "date_published": "2026-12-04T00:00:00.000Z",
+      "date_modified": "2026-12-04T00:00:00.000Z",
+      "tags": [
+        "LiSA",
+        "織部里沙",
+        "LiSA Another Great Day",
+        "Netflix",
+        "紀錄片",
+        "濃姬",
+        "今日もいい日だっ",
+        "シルシ"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/lisa-and-oribe-risa-still-her-cover.svg"
+    },
+    {
       "id": "amiko-ai-japanese-first-ten-chats",
       "url": "https://b-log.to/ai-analysis/amiko-ai-japanese-first-ten-chats/",
       "title": "跟 AI 角色學日文的 Amiko，前十次都很順，一聊到我的興趣就接不住了",
