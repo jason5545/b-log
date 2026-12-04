@@ -1,5 +1,26 @@
 [
   {
+    "slug": "lisa-and-oribe-risa-still-her",
+    "title": "上台是 LiSA，下台是織部里沙，她還是她",
+    "summary": "她還是她。上台是 LiSA，下了台是織部里沙，沒有里沙也不會有 LiSA。我請 Claude Code 對過紀錄片的日文字幕，Netflix 繁中字幕有一句翻歪了。",
+    "category": "シルシ",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-04T00:00:00Z",
+    "tags": [
+      "LiSA",
+      "織部里沙",
+      "LiSA Another Great Day",
+      "Netflix",
+      "紀錄片",
+      "濃姬",
+      "今日もいい日だっ",
+      "シルシ"
+    ],
+    "coverImage": "/content/img/2026/lisa-and-oribe-risa-still-her-cover.svg",
+    "accentColor": "#b4467e",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "amiko-ai-japanese-first-ten-chats",
     "title": "跟 AI 角色學日文的 Amiko，前十次都很順，一聊到我的興趣就接不住了",
     "summary": "我用跟 AI 角色聊天學語言的 Amiko 練日文，免費的前十次都很順。付了年費之後，一聊到 LiSA 的 B 面曲〈いつかの手紙〉，角色就一直繞回〈紅蓮華〉；糾錯留不下來，場景也不跟著走。我一小時內退了款、把意見寄給開發者，他當天就回了。",
