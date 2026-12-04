@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9a894"/>
+      <stop offset="1" stop-color="#e4c4b0"/>
+    </linearGradient>
+    <linearGradient id="ceil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a3a2e"/>
+      <stop offset="1" stop-color="#6e4a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#4a342e"/>
+  <rect x="0" y="0" width="1600" height="280" fill="url(#ceil)"/>
+  <rect x="80" y="220" width="520" height="320" fill="url(#sky)"/>
+  <rect x="1000" y="220" width="520" height="320" fill="url(#sky)"/>
+  <rect x="70" y="210" width="540" height="16" fill="#3a2822"/>
+  <rect x="990" y="210" width="540" height="16" fill="#3a2822"/>
+  <rect x="70" y="210" width="16" height="340" fill="#3a2822"/>
+  <rect x="594" y="210" width="16" height="340" fill="#3a2822"/>
+  <rect x="990" y="210" width="16" height="340" fill="#3a2822"/>
+  <rect x="1514" y="210" width="16" height="340" fill="#3a2822"/>
+  <rect x="0" y="700" width="1600" height="200" fill="#d6286e"/>
+  <circle cx="400" cy="120" r="18" fill="#efe4c8"/>
+  <circle cx="800" cy="120" r="18" fill="#efe4c8"/>
+  <circle cx="1200" cy="120" r="18" fill="#efe4c8"/>
+  <ellipse cx="700" cy="620" rx="90" ry="140" fill="#1a1a1a"/>
+  <ellipse cx="700" cy="470" rx="70" ry="70" fill="#2a2424"/>
+  <ellipse cx="1000" cy="640" rx="100" ry="130" fill="#161616"/>
+  <ellipse cx="1000" cy="500" rx="64" ry="64" fill="#2a2424"/>
+</svg>

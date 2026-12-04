@@ -1,5 +1,27 @@
 [
   {
+    "slug": "my-heart-will-go-on-yokohama-ship-rebuilt",
+    "title": "2016 年她在橫濱的船上唱過一次〈My Heart Will Go On〉，十年後我把那艘船重建了",
+    "summary": "2016 年 9 月 4 日，LiSA 在橫濱的船上唱過一次〈My Heart Will Go On〉，公開的只有 60 秒。十年後，我用 LVC 補成整首，也照當天的樣子把那艘船做了出來。",
+    "category": "シルシ",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-04T00:00:00Z",
+    "tags": [
+      "LiSA",
+      "LVC",
+      "幻のセトリ",
+      "My Heart Will Go On",
+      "鐵達尼號",
+      "Blender",
+      "橫濱",
+      "歌聲轉換",
+      "生日企劋"
+    ],
+    "coverImage": "/content/img/2026/my-heart-will-go-on-yokohama-ship-rebuilt-cover.svg",
+    "accentColor": "#d6286e",
+    "readingTime": "4 min"
+  },
+  {
     "slug": "lisa-and-oribe-risa-still-her",
     "title": "上台是 LiSA，下台是織部里沙，她還是她",
     "summary": "她還是她。上台是 LiSA，下了台是織部里沙，沒有里沙也不會有 LiSA。我請 Claude Code 對過紀錄片的日文字幕，Netflix 繁中字幕有一句翻歪了。",
