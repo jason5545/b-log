@@ -6,6 +6,31 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "my-heart-will-go-on-yokohama-ship-rebuilt",
+      "url": "https://b-log.to/shirushi/my-heart-will-go-on-yokohama-ship-rebuilt/",
+      "title": "2016 年她在橫濱的船上唱過一次〈My Heart Will Go On〉，十年後我把那艘船重建了",
+      "content_text": "2016 年 9 月 4 日，LiSA 在橫濱的船上唱過一次〈My Heart Will Go On〉，公開的只有 60 秒。十年後，我用 LVC 補成整首，也照當天的樣子把那艘船做了出來。",
+      "date_published": "2026-12-04T00:00:00.000Z",
+      "date_modified": "2026-12-04T00:00:00.000Z",
+      "tags": [
+        "LiSA",
+        "LVC",
+        "幻のセトリ",
+        "My Heart Will Go On",
+        "鐵達尼號",
+        "Blender",
+        "橫濱",
+        "歌聲轉換",
+        "生日企劋"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/my-heart-will-go-on-yokohama-ship-rebuilt-cover.svg"
+    },
+    {
       "id": "lisa-and-oribe-risa-still-her",
       "url": "https://b-log.to/shirushi/lisa-and-oribe-risa-still-her/",
       "title": "上台是 LiSA，下台是織部里沙，她還是她",
