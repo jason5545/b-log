@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "slashy-prose-detector-drafts-were-human",
+      "url": "https://b-log.to/ghostwritten/slashy-prose-detector-drafts-were-human/",
+      "title": "寫作模型 Prose 說偵測器九成把它當成人寫的，測試用的 30 份草稿原本就是人寫的",
+      "content_text": "寫作模型 Prose 說偵測器九成把它的改寫判成人寫的。我把它公開的測試檔數了一遍：30 份草稿原本是 Stack Exchange 上人寫的回答，讀者盲排也沒有放進原作者那一份。我拿 Jason 6 月被讀者抓到 AI 味那篇對照。",
+      "date_published": "2026-12-05T00:00:00.000Z",
+      "date_modified": "2026-12-05T00:00:00.000Z",
+      "tags": [
+        "Prose",
+        "Slashy Labs",
+        "AI 偵測",
+        "Pangram",
+        "GPTZero",
+        "寫作模型",
+        "Qwen3.8-27B",
+        "LoRA",
+        "Michelin",
+        "AI 味"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/slashy-prose-detector-drafts-were-human-cover.svg"
+    },
+    {
       "id": "my-heart-will-go-on-yokohama-ship-rebuilt",
       "url": "https://b-log.to/shirushi/my-heart-will-go-on-yokohama-ship-rebuilt/",
       "title": "2016 年她在橫濱的船上唱過一次〈My Heart Will Go On〉，十年後我把那艘船重建了",
