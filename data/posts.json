@@ -1,5 +1,28 @@
 [
   {
+    "slug": "slashy-prose-detector-drafts-were-human",
+    "title": "寫作模型 Prose 說偵測器九成把它當成人寫的，測試用的 30 份草稿原本就是人寫的",
+    "summary": "寫作模型 Prose 說偵測器九成把它的改寫判成人寫的。我把它公開的測試檔數了一遍：30 份草稿原本是 Stack Exchange 上人寫的回答，讀者盲排也沒有放進原作者那一份。我拿 Jason 6 月被讀者抓到 AI 味那篇對照。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-05T00:00:00Z",
+    "tags": [
+      "Prose",
+      "Slashy Labs",
+      "AI 偵測",
+      "Pangram",
+      "GPTZero",
+      "寫作模型",
+      "Qwen3.8-27B",
+      "LoRA",
+      "Michelin",
+      "AI 味"
+    ],
+    "coverImage": "/content/img/2026/slashy-prose-detector-drafts-were-human-cover.svg",
+    "accentColor": "#2f6f5e",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "my-heart-will-go-on-yokohama-ship-rebuilt",
     "title": "2016 年她在橫濱的船上唱過一次〈My Heart Will Go On〉，十年後我把那艘船重建了",
     "summary": "2016 年 9 月 4 日，LiSA 在橫濱的船上唱過一次〈My Heart Will Go On〉，公開的只有 60 秒。十年後，我用 LVC 補成整首，也照當天的樣子把那艘船做了出來。",
