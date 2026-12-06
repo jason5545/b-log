@@ -1843,7 +1843,45 @@ function enhanceRenderedContent(contentEl) {
     styleInterviewQA(contentEl);
   }
 
+  loadInstagramEmbeds(contentEl);
+
   contentEl.dataset.enhanced = 'true';
+}
+
+// Instagram 官方嵌入碼（blockquote.instagram-media）要靠 embed.js 換成貼文畫面。
+// 文章內容由 innerHTML 或預先渲染產生，Markdown 裡的 <script> 不會執行，
+// 所以只在文章真的有 Instagram 嵌入時才載入，沒有的文章不會連到 Instagram。
+// 腳本載入失敗時，blockquote 本身就是一張可點的連結卡。
+let instagramEmbedScriptPromise = null;
+
+function loadInstagramEmbeds(contentEl) {
+  if (!contentEl || !contentEl.querySelector('blockquote.instagram-media')) return;
+
+  if (window.instgrm && window.instgrm.Embeds) {
+    window.instgrm.Embeds.process();
+    return;
+  }
+
+  if (!instagramEmbedScriptPromise) {
+    instagramEmbedScriptPromise = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.instagram.com/embed.js';
+      script.onload = resolve;
+      script.onerror = reject;
+      document.body.appendChild(script);
+    });
+  }
+
+  instagramEmbedScriptPromise
+    .then(() => {
+      if (window.instgrm && window.instgrm.Embeds) {
+        window.instgrm.Embeds.process();
+      }
+    })
+    .catch(() => {
+      instagramEmbedScriptPromise = null;
+    });
 }
 
 function styleInterviewQA(contentEl) {
