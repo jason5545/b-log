@@ -4,7 +4,7 @@
     "title": "Anthropic 送開放原始碼貢獻者半年 Ultra，五條門檻算的都是別人收下了多少",
     "summary": "這週很多貼文說 Anthropic 在送半年 Ultra，其實是 2 月就開的開放原始碼計畫。我把五條門檻讀了一遍，算的都是別人合併、別人依賴的量。Jason 過去一年送進別人專案被合併的 PR 有 4 個，他維護的 fork 和改動清單，五條都算不到。",
     "category": "代筆",
-    "author": "Jason Chien",
+    "author": "リップ",
     "publishedAt": "2026-12-06T00:00:00Z",
     "tags": [
       "Anthropic",
