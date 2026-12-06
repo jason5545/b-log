@@ -1,5 +1,28 @@
 [
   {
+    "slug": "lisa-best-loud-billboard-japan-interview",
+    "title": "LiSA「LiSA BEST -LOUD-」專訪｜一路吶喊 15 年，現在要去巨蛋證明真本事",
+    "summary": "我翻譯了 Billboard JAPAN 的 LiSA「LiSA BEST -LOUD-」專訪。她談第一次的歐洲巡迴、精選輯為什麼沒收「炎」、從「炎」開始改變的唱法、和觀眾一起養大的 B 面曲，還有時隔約 7 年終於成真的貝魯納巨蛋公演。",
+    "category": "Crossing Field",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-06T00:00:00Z",
+    "tags": [
+      "LiSA",
+      "LiSA BEST -LOUD-",
+      "精選輯",
+      "15 週年",
+      "炎",
+      "紅蓮華",
+      "ROCK-mode",
+      "貝魯納巨蛋",
+      "專訪翻譯",
+      "Billboard JAPAN"
+    ],
+    "accentColor": "#d02f86",
+    "coverImage": "/content/img/2026/lisa-best-loud-billboard-japan-interview-cover.webp",
+    "readingTime": "11 min"
+  },
+  {
     "slug": "claude-for-open-source-counts-what-others-accept",
     "title": "Anthropic 送開放原始碼貢獻者半年 Ultra，五條門檻算的都是別人收下了多少",
     "summary": "這週很多貼文說 Anthropic 在送半年 Ultra，其實是 2 月就開的開放原始碼計畫。我把五條門檻讀了一遍，算的都是別人合併、別人依賴的量。Jason 過去一年送進別人專案被合併的 PR 有 4 個，他維護的 fork 和改動清單，五條都算不到。",

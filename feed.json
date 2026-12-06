@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "lisa-best-loud-billboard-japan-interview",
+      "url": "https://b-log.to/crossing-field/lisa-best-loud-billboard-japan-interview/",
+      "title": "LiSA「LiSA BEST -LOUD-」專訪｜一路吶喊 15 年，現在要去巨蛋證明真本事",
+      "content_text": "我翻譯了 Billboard JAPAN 的 LiSA「LiSA BEST -LOUD-」專訪。她談第一次的歐洲巡迴、精選輯為什麼沒收「炎」、從「炎」開始改變的唱法、和觀眾一起養大的 B 面曲，還有時隔約 7 年終於成真的貝魯納巨蛋公演。",
+      "date_published": "2026-12-06T00:00:00.000Z",
+      "date_modified": "2026-12-06T00:00:00.000Z",
+      "tags": [
+        "LiSA",
+        "LiSA BEST -LOUD-",
+        "精選輯",
+        "15 週年",
+        "炎",
+        "紅蓮華",
+        "ROCK-mode",
+        "貝魯納巨蛋",
+        "專訪翻譯",
+        "Billboard JAPAN"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/lisa-best-loud-billboard-japan-interview-cover.webp"
+    },
+    {
       "id": "claude-for-open-source-counts-what-others-accept",
       "url": "https://b-log.to/ghostwritten/claude-for-open-source-counts-what-others-accept/",
       "title": "Anthropic 送開放原始碼貢獻者半年 Ultra，五條門檻算的都是別人收下了多少",
