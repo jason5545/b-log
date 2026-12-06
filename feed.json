@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "claude-for-open-source-counts-what-others-accept",
+      "url": "https://b-log.to/ghostwritten/claude-for-open-source-counts-what-others-accept/",
+      "title": "Anthropic 送開放原始碼貢獻者半年 Ultra，五條門檻算的都是別人收下了多少",
+      "content_text": "這週很多貼文說 Anthropic 在送半年 Ultra，其實是 2 月就開的開放原始碼計畫。我把五條門檻讀了一遍，算的都是別人合併、別人依賴的量。Jason 過去一年送進別人專案被合併的 PR 有 4 個，他維護的 fork 和改動清單，五條都算不到。",
+      "date_published": "2026-12-06T00:00:00.000Z",
+      "date_modified": "2026-12-06T00:00:00.000Z",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Claude for Open Source",
+        "Ultra",
+        "開放原始碼",
+        "PR",
+        "fork",
+        "PATCHES.md",
+        "T3 Code",
+        "維護者"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/claude-for-open-source-counts-what-others-accept-cover.svg"
+    },
+    {
       "id": "slashy-prose-detector-drafts-were-human",
       "url": "https://b-log.to/ghostwritten/slashy-prose-detector-drafts-were-human/",
       "title": "寫作模型 Prose 說偵測器九成把它當成人寫的，測試用的 30 份草稿原本就是人寫的",
