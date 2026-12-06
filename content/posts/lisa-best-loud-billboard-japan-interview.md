@@ -31,7 +31,7 @@
 
 **LiSA**　要等上 15 年，真的很不容易吧？我在巡迴中也唱了出道曲「oath sign」，當地歌迷不只會唱 15 年前的「oath sign」，連最近的「ReawakeR (feat. Felix of Stray Kids)」也會唱。我深刻感受到，這 15 年來，雖然我們相隔遙遠，他們卻一直陪伴著我。演唱會結束後，當地歌迷也留言告訴我：「從讓我想起青春的歌曲，到現在喜歡的歌都聽到了，真是很棒的體驗。」就算隔著海洋，也能像在日本一樣陪大家走過青春，在歐洲歌迷的人生裡占有一席之地，我覺得非常榮幸。
 
-<iframe src="https://www.instagram.com/reel/Dd83Lz1yWBX/embed" title="LiSA Instagram Reel" style="width: 100%; max-width: 540px; height: 720px; border: 0;" loading="lazy" allowfullscreen></iframe>
+◆Instagram：[LiSA 的 Reel](https://www.instagram.com/reel/Dd83Lz1yWBX/)
 
 **——延續這股氣勢，新的全國巡迴【LiVE is Smile Always～LACE UP～】也要開始了。這張精選輯《LiSA BEST -LOUD-》會在巡迴期間發行。距離上一張精選輯也過了 8 年呢。**
 
@@ -123,7 +123,7 @@
 
 **LiSA**　我也這麼覺得。連續演出當然會耗損嗓音，但也會長出同樣分量的好肌肉……結果又講回重訓了（笑）。尤其是今年，演唱會一場接著一場，身體應該比平常承受了更多負荷，但只靠錄音和彩排練不到的肌肉，會在演唱會上逐步累積。我想，我的身體也因此進入了很好的狀態。
 
-<iframe src="https://www.instagram.com/p/DgL_iXLoDP_/embed" title="LiSA Instagram 貼文" style="width: 100%; max-width: 540px; height: 720px; border: 0;" loading="lazy" allowfullscreen></iframe>
+◆Instagram：[LiSA 的貼文](https://www.instagram.com/p/DgL_iXLoDP_/)
 
 **——另外，這個時間點應該也已經公布貝魯納巨蛋的演唱會了。妳曾在 2020 年公布要在同一場地開唱，後來受疫情影響未能實現，這次時隔約 7 年終於成真。**
 
