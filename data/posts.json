@@ -1,5 +1,28 @@
 [
   {
+    "slug": "qwen4-api-only-when-machine-busy",
+    "title": "Qwen4 能在本機跑，還付錢走它的 API，我只想得到機器在忙的時候",
+    "summary": "Qwen4-35B-A3B 主打本機，卻也有人付錢走它的 API。我的 M5 Max 128 GB 放得下 100 萬 token；照做完一題算，它的 API 也不便宜。付錢只在機器忙、同時要跑好幾條時講得通。我也用 abliterated 版測了它會把 Taiwan 換掉，並在 OMP 加規則壓下來。",
+    "category": "AI 分析",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-06T00:00:00Z",
+    "tags": [
+      "Qwen4",
+      "Qwen4-35B-A3B",
+      "本機模型",
+      "API",
+      "oMLX",
+      "M5 Max",
+      "abliterated",
+      "OMP",
+      "臺灣",
+      "token 成本"
+    ],
+    "accentColor": "#d08a2e",
+    "coverImage": "/content/img/2026/qwen4-api-only-when-machine-busy-cover.webp",
+    "readingTime": "7 min"
+  },
+  {
     "slug": "lisa-best-loud-billboard-japan-interview",
     "title": "LiSA「LiSA BEST -LOUD-」專訪｜一路吶喊 15 年，現在要去巨蛋證明真本事",
     "summary": "我翻譯了 Billboard JAPAN 的 LiSA「LiSA BEST -LOUD-」專訪。她談第一次的歐洲巡迴、精選輯為什麼沒收「炎」、從「炎」開始改變的唱法、和觀眾一起養大的 B 面曲，還有時隔約 7 年終於成真的貝魯納巨蛋公演。",

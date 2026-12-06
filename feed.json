@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "qwen4-api-only-when-machine-busy",
+      "url": "https://b-log.to/ai-analysis/qwen4-api-only-when-machine-busy/",
+      "title": "Qwen4 能在本機跑，還付錢走它的 API，我只想得到機器在忙的時候",
+      "content_text": "Qwen4-35B-A3B 主打本機，卻也有人付錢走它的 API。我的 M5 Max 128 GB 放得下 100 萬 token；照做完一題算，它的 API 也不便宜。付錢只在機器忙、同時要跑好幾條時講得通。我也用 abliterated 版測了它會把 Taiwan 換掉，並在 OMP 加規則壓下來。",
+      "date_published": "2026-12-06T00:00:00.000Z",
+      "date_modified": "2026-12-06T00:00:00.000Z",
+      "tags": [
+        "Qwen4",
+        "Qwen4-35B-A3B",
+        "本機模型",
+        "API",
+        "oMLX",
+        "M5 Max",
+        "abliterated",
+        "OMP",
+        "臺灣",
+        "token 成本"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/qwen4-api-only-when-machine-busy-cover.webp"
+    },
+    {
       "id": "lisa-best-loud-billboard-japan-interview",
       "url": "https://b-log.to/crossing-field/lisa-best-loud-billboard-japan-interview/",
       "title": "LiSA「LiSA BEST -LOUD-」專訪｜一路吶喊 15 年，現在要去巨蛋證明真本事",
