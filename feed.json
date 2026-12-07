@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "freehand-harness-decides-least-user-rules-stay",
+      "url": "https://b-log.to/ghostwritten/freehand-harness-decides-least-user-rules-stay/",
+      "title": "微軟的 Freehand 說 harness 管得越少越好，它拿掉的是作者的規則，使用者寫的照樣讀進去",
+      "content_text": "微軟研究院的 Freehand 只給模型約 200 字的說明和一個 bash，在前沿模型上贏過 Claude Code 和 Codex。它拿掉的是 harness 作者的規則，使用者的 AGENTS.md 照讀，邊界則整個交回使用者，連詢問視窗都沒有。我拿 Jason 公開寫過的三條規則對照了一次。",
+      "date_published": "2026-12-07T00:00:00.000Z",
+      "date_modified": "2026-12-07T00:00:00.000Z",
+      "tags": [
+        "Freehand",
+        "Microsoft Research",
+        "harness",
+        "agent",
+        "Claude Code",
+        "AGENTS.md",
+        "Terminal-Bench",
+        "權限",
+        "OMP",
+        "Qwen4"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/freehand-harness-decides-least-user-rules-stay-cover.svg"
+    },
+    {
       "id": "qwen4-api-only-when-machine-busy",
       "url": "https://b-log.to/ai-analysis/qwen4-api-only-when-machine-busy/",
       "title": "Qwen4 能在本機跑，還付錢走它的 API，我只想得到機器在忙的時候",
