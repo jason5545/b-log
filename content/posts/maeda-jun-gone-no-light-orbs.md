@@ -40,6 +40,12 @@
 
 CLANNAD、智代アフター、やなぎなぎ、LiSA。他帶給我的這四樣東西，對我的人生影響都很大，尤其是最後這一個。
 
-我現在聽的是 Lia 的〈Life is like a Melody〉，智代アフター的片尾曲，詞和曲都是他寫的。今天讓我任性一點，我選這首歌的最後一句。腳步再也對不上了，可是只要走，就是往未來去。
+我現在聽的是 Lia 的〈Life is like a Melody〉，智代アフター的片尾曲，詞和曲都是他寫的。這段影片就是配著這首歌做的：LiSA 和やなぎなぎ看著那隻熊，跟牠揮手道別，然後那隻熊化作一個光玉。
+
+<video controls playsinline preload="metadata" poster="/content/img/2026/maeda-jun-gone-no-light-orbs/sakanoshita-poster.webp" style="width: 100%; aspect-ratio: 16 / 9; height: auto;" aria-label="坂の下の別れ：LiSA 和やなぎなぎ在坡道下面送熊走，熊在坡頂回頭揮手，化作一個光玉升上星空，配樂是 Lia 的 Life is like a Melody 最後一段">
+  <source src="/content/video/2026/sakanoshita-no-wakare.mp4" type="video/mp4">
+</video>
+
+今天讓我任性一點，我選這首歌的最後一句。腳步再也對不上了，可是只要走，就是往未來去。
 
 > もう合わすことができない足でも　歩けば未来を目指すんだ

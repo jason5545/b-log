@@ -1,0 +1,55 @@
+name: Facebook 影片貼文
+
+# 只能手動觸發：把 b-log.to 上的一支影片，連同 data/facebook-video/<name>.txt 的文字發到粉專
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: data/facebook-video/ 底下的檔名（不含副檔名），文字是 <name>.txt、縮圖是 <name>-thumb.jpg
+        required: true
+        type: string
+      video_url:
+        description: 影片的公開網址（https://b-log.to/content/video/...）
+        required: true
+        type: string
+      title:
+        description: 影片標題（可留空）
+        required: false
+        type: string
+      dry_run:
+        description: 只檢查，不送出到 Facebook
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: facebook-publish-main
+  cancel-in-progress: false
+
+jobs:
+  facebook-video:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: 檢出 main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: 設定 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 發佈影片到 Facebook
+        run: node scripts/publish-facebook-video.js
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_GRAPH_API_VERSION: ${{ vars.FB_GRAPH_API_VERSION || 'v25.0' }}
+          VIDEO_NAME: ${{ github.event.inputs.name }}
+          VIDEO_URL: ${{ github.event.inputs.video_url }}
+          VIDEO_TITLE: ${{ github.event.inputs.title || '' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
