@@ -2101,6 +2101,20 @@
       "postUrl": "https://b-log.to/ai-analysis/qwen4-api-only-when-machine-busy/",
       "facebookPostId": "1026818047191304_122121584247290922",
       "publishedAt": "2026-12-06T11:50:37.109Z"
+    },
+    "freehand-harness-decides-least-user-rules-stay": {
+      "status": "published",
+      "title": "微軟的 Freehand 說 harness 管得越少越好，它拿掉的是作者的規則，使用者寫的照樣讀進去",
+      "postUrl": "https://b-log.to/ghostwritten/freehand-harness-decides-least-user-rules-stay/",
+      "facebookPostId": "1026818047191304_122121686151290922",
+      "publishedAt": "2026-12-08T04:05:41.617Z"
+    },
+    "esim-openeuicc-module-2-5-seconds": {
+      "status": "published",
+      "title": "酷安說可以「直接寫入」eSIM，我裝了模組卻卡在選方式那一頁，拆開才看到兩個沒寫出來的 2.5 秒",
+      "postUrl": "https://b-log.to/tech-analysis/esim-openeuicc-module-2-5-seconds/",
+      "facebookPostId": "1026818047191304_122121686217290922",
+      "publishedAt": "2026-12-08T04:07:07.636Z"
     }
   }
 }
