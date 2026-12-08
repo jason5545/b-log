@@ -6,6 +6,30 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "maeda-jun-gone-no-light-orbs",
+      "url": "https://b-log.to/cultural-insights/maeda-jun-gone-no-light-orbs/",
+      "title": "麻枝准走了，國中看完 CLANNAD 的時候我就想過，現實裡沒有光玉",
+      "content_text": "12/8，Visual Arts 公告麻枝准已在 11/28 過世。我第一次接觸他是國中看 CLANNAD，坡道下面那句「你喜歡這所學校嗎」，當時聽起來像在問我。看完最後一集，我想的是現實裡沒有光玉，今天果然沒有。",
+      "date_published": "2026-12-08T00:00:00.000Z",
+      "date_modified": "2026-12-08T00:00:00.000Z",
+      "tags": [
+        "麻枝准",
+        "CLANNAD",
+        "智代アフター",
+        "Key",
+        "一番の宝物",
+        "Life is like a Melody",
+        "LiSA",
+        "やなぎなぎ"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/maeda-jun-gone-no-light-orbs-cover.webp"
+    },
+    {
       "id": "esim-openeuicc-module-2-5-seconds",
       "url": "https://b-log.to/tech-analysis/esim-openeuicc-module-2-5-seconds/",
       "title": "酷安說可以「直接寫入」eSIM，我裝了模組卻卡在選方式那一頁，拆開才看到兩個沒寫出來的 2.5 秒",
