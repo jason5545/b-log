@@ -4,7 +4,7 @@
     "title": "Anthropic 新的密碼學防護先掛在 cyber 標籤下，Claude Code 預設會把被擋的請求交給 Opus 4.8",
     "summary": "Anthropic 12 月 8 日禁止用 Claude 開發破解密碼的新方法，也先承認數論研究可能被誤擋。新的 cryptanalysis 類別還沒上線，這類拒絕現在掛在 cyber 底下，照 Claude Code 文件會預設換到 Opus 4.8 重跑。我拿 Jason 刻意關掉的那個開關對照了一次。",
     "category": "代筆",
-    "author": "Jason Chien",
+    "author": "リップ",
     "publishedAt": "2026-12-09T00:00:00Z",
     "tags": [
       "Anthropic",
