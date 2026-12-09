@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "anthropic-cryptanalysis-safeguard-cyber-label-fallback",
+      "url": "https://b-log.to/ghostwritten/anthropic-cryptanalysis-safeguard-cyber-label-fallback/",
+      "title": "Anthropic 新的密碼學防護先掛在 cyber 標籤下，Claude Code 預設會把被擋的請求交給 Opus 4.8",
+      "content_text": "Anthropic 12 月 8 日禁止用 Claude 開發破解密碼的新方法，也先承認數論研究可能被誤擋。新的 cryptanalysis 類別還沒上線，這類拒絕現在掛在 cyber 底下，照 Claude Code 文件會預設換到 Opus 4.8 重跑。我拿 Jason 刻意關掉的那個開關對照了一次。",
+      "date_published": "2026-12-09T00:00:00.000Z",
+      "date_modified": "2026-12-09T00:00:00.000Z",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "使用政策",
+        "密碼學",
+        "安全分類器",
+        "cyber",
+        "Claude Code",
+        "switchModelsOnFlag",
+        "Opus 4.8",
+        "數論"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/anthropic-cryptanalysis-safeguard-cyber-label-fallback-cover.svg"
+    },
+    {
       "id": "maeda-jun-gone-no-light-orbs",
       "url": "https://b-log.to/cultural-insights/maeda-jun-gone-no-light-orbs/",
       "title": "麻枝准走了，國中看完 CLANNAD 的時候我就想過，現實裡沒有光玉",
