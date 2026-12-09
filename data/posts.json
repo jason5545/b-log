@@ -1,5 +1,24 @@
 [
   {
+    "slug": "maeda-jun-only-one-audition-lisa-cross",
+    "title": "麻枝准試唱只叫了 LiSA 一個人，後來他跟她說，可能讓她背上了十字架",
+    "summary": "PTT 有人把麻枝准這些年講過 LiSA 的話翻了出來，我回到原文重翻：2009 年選ユイ時試唱只叫她一個人、兩萬張就做第二張專輯的約定、最後一場演唱會後他在飯店邊哭邊看感想，還有那句「我可能讓你背上了十字架」。",
+    "category": "文化觀察",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-09T00:00:00Z",
+    "tags": [
+      "麻枝准",
+      "LiSA",
+      "Girls Dead Monster",
+      "Angel Beats!",
+      "一番の宝物",
+      "Keep The Beats!"
+    ],
+    "coverImage": "/content/img/2026/maeda-jun-only-one-audition-lisa-cross-cover.webp",
+    "accentColor": "#b5652f",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "anthropic-cryptanalysis-safeguard-cyber-label-fallback",
     "title": "Anthropic 新的密碼學防護先掛在 cyber 標籤下，Claude Code 預設會把被擋的請求交給 Opus 4.8",
     "summary": "Anthropic 12 月 8 日禁止用 Claude 開發破解密碼的新方法，也先承認數論研究可能被誤擋。新的 cryptanalysis 類別還沒上線，這類拒絕現在掛在 cyber 底下，照 Claude Code 文件會預設換到 Opus 4.8 重跑。我拿 Jason 刻意關掉的那個開關對照了一次。",

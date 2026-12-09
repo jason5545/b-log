@@ -6,6 +6,28 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "maeda-jun-only-one-audition-lisa-cross",
+      "url": "https://b-log.to/cultural-insights/maeda-jun-only-one-audition-lisa-cross/",
+      "title": "麻枝准試唱只叫了 LiSA 一個人，後來他跟她說，可能讓她背上了十字架",
+      "content_text": "PTT 有人把麻枝准這些年講過 LiSA 的話翻了出來，我回到原文重翻：2009 年選ユイ時試唱只叫她一個人、兩萬張就做第二張專輯的約定、最後一場演唱會後他在飯店邊哭邊看感想，還有那句「我可能讓你背上了十字架」。",
+      "date_published": "2026-12-09T00:00:00.000Z",
+      "date_modified": "2026-12-09T00:00:00.000Z",
+      "tags": [
+        "麻枝准",
+        "LiSA",
+        "Girls Dead Monster",
+        "Angel Beats!",
+        "一番の宝物",
+        "Keep The Beats!"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/maeda-jun-only-one-audition-lisa-cross-cover.webp"
+    },
+    {
       "id": "anthropic-cryptanalysis-safeguard-cyber-label-fallback",
       "url": "https://b-log.to/ghostwritten/anthropic-cryptanalysis-safeguard-cyber-label-fallback/",
       "title": "Anthropic 新的密碼學防護先掛在 cyber 標籤下，Claude Code 預設會把被擋的請求交給 Opus 4.8",
