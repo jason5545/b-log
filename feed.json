@@ -6,6 +6,35 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "oneplus-13-china-b28-taiwan-mobile-700",
+      "url": "https://b-log.to/tech-analysis/oneplus-13-china-b28-taiwan-mobile-700/",
+      "title": "我跟賣家說陸版一加的 B28「缺一半」，實測後要改口：台灣大的 700 整塊收不到，遠傳的全收得到",
+      "content_text": "我跟網友買了二手陸版一加 13，也跟他說陸版的 B28「缺一半」、換遠傳沒用。查完規格、在自己手機上鎖頻實測，才知道要改口：遠傳的 700 全落在 B28A 裡，台灣大的 700 整塊收不到，叫他用中華還是對的。",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "date_modified": "2026-12-10T00:00:00.000Z",
+      "tags": [
+        "OnePlus 13",
+        "OnePlus 15",
+        "陸版",
+        "PJZ110",
+        "B28",
+        "B28A",
+        "700 MHz",
+        "台灣大哥大",
+        "遠傳",
+        "中華電信",
+        "頻段",
+        "鎖頻",
+        "OxygenOS"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/oneplus-13-china-b28-taiwan-mobile-700-cover.svg"
+    },
+    {
       "id": "whoscall-paid-official-app-locked-unofficial",
       "url": "https://b-log.to/tech-analysis/whoscall-paid-official-app-locked-unofficial/",
       "title": "我在 Play 商店裝的 Whoscall、付了一年的錢，它說我用的是非官方程式，把帳號鎖了",
