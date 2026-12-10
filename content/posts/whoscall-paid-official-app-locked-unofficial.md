@@ -58,3 +58,4 @@ Firebase App Check 的[官方文件](https://firebase.google.com/docs/app-check/
 
 看過客服回信之後，我又寄了第二封信，請他們說明依據的是 Google 的哪一條規定，信裡也順帶提了按沒用到的期間退費。金額不大，退不退我都無所謂。
 
+
