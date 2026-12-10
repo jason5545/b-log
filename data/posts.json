@@ -2,7 +2,7 @@
   {
     "slug": "whoscall-paid-official-app-locked-unofficial",
     "title": "我在 Play 商店裝的 Whoscall、付了一年的錢，它說我用的是非官方程式，把帳號鎖了",
-    "summary": "我用 Play 商店裝的官方版 Whoscall，年費繳到明年 6 月，12 月 9 日卻被說是非官方程式，帳號鎖 24 小時。客服回信說這是 Google 要求的，可是官方文件和另一個來電辨識 App 都對不上這個說法。",
+    "summary": "我用 Play 商店裝的官方版 Whoscall，年費繳到明年 6 月，12 月 9 日卻被說是非官方程式，帳號鎖 24 小時。客服先說這是 Google 的規定，後來改拿服務條款第七條當依據，最後承認把手機的系統設定連到禁止行為條款「確實不夠精確」，也已經安排全額退款。",
     "category": "技術分析",
     "author": "Jason Chien",
     "publishedAt": "2026-12-10T00:00:00Z",
@@ -18,7 +18,7 @@
     ],
     "coverImage": "/content/img/2026/whoscall-paid-official-app-locked-unofficial-cover.webp",
     "accentColor": "#2f7f8a",
-    "readingTime": "8 min"
+    "readingTime": "11 min"
   },
   {
     "slug": "maeda-jun-only-one-audition-lisa-cross",
