@@ -1,5 +1,31 @@
 [
   {
+    "slug": "oneplus-13-china-b28-taiwan-mobile-700",
+    "title": "我跟賣家說陸版一加的 B28「缺一半」，實測後要改口：台灣大的 700 整塊收不到，遠傳的全收得到",
+    "summary": "我跟網友買了二手陸版一加 13，也跟他說陸版的 B28「缺一半」、換遠傳沒用。查完規格、在自己手機上鎖頻實測，才知道要改口：遠傳的 700 全落在 B28A 裡，台灣大的 700 整塊收不到，叫他用中華還是對的。",
+    "category": "技術分析",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-10T00:00:00Z",
+    "tags": [
+      "OnePlus 13",
+      "OnePlus 15",
+      "陸版",
+      "PJZ110",
+      "B28",
+      "B28A",
+      "700 MHz",
+      "台灣大哥大",
+      "遠傳",
+      "中華電信",
+      "頻段",
+      "鎖頻",
+      "OxygenOS"
+    ],
+    "coverImage": "/content/img/2026/oneplus-13-china-b28-taiwan-mobile-700-cover.svg",
+    "accentColor": "#1f7a8c",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "whoscall-paid-official-app-locked-unofficial",
     "title": "我在 Play 商店裝的 Whoscall、付了一年的錢，它說我用的是非官方程式，把帳號鎖了",
     "summary": "我用 Play 商店裝的官方版 Whoscall，年費繳到明年 6 月，12 月 9 日卻被說是非官方程式，帳號鎖 24 小時。客服先說這是 Google 的規定，後來改拿服務條款第七條當依據，最後承認把手機的系統設定連到禁止行為條款「確實不夠精確」，也已經安排全額退款。",
