@@ -1,5 +1,26 @@
 [
   {
+    "slug": "whoscall-paid-official-app-locked-unofficial",
+    "title": "我在 Play 商店裝的 Whoscall、付了一年的錢，它說我用的是非官方程式，把帳號鎖了",
+    "summary": "我用 Play 商店裝的官方版 Whoscall，年費繳到明年 6 月，12 月 9 日卻被說是非官方程式，帳號鎖 24 小時。客服回信說這是 Google 要求的，可是官方文件和另一個來電辨識 App 都對不上這個說法。",
+    "category": "技術分析",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-10T00:00:00Z",
+    "tags": [
+      "Whoscall",
+      "Gogolook",
+      "Play Integrity",
+      "Firebase App Check",
+      "來電辨識",
+      "付費訂閱",
+      "客服",
+      "反詐戰警"
+    ],
+    "coverImage": "/content/img/2026/whoscall-paid-official-app-locked-unofficial-cover.svg",
+    "accentColor": "#2f7f8a",
+    "readingTime": "8 min"
+  },
+  {
     "slug": "maeda-jun-only-one-audition-lisa-cross",
     "title": "麻枝准試唱只叫了 LiSA 一個人，後來他跟她說，可能讓她背上了十字架",
     "summary": "PTT 有人把麻枝准這些年講過 LiSA 的話翻了出來，我回到原文重翻：2009 年選ユイ時試唱只叫她一個人、兩萬張就做第二張專輯的約定、最後一場演唱會後他在飯店邊哭邊看感想，還有那句「我可能讓你背上了十字架」。",
