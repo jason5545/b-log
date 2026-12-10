@@ -6,6 +6,25 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "shirushi-12th-anniversary",
+      "url": "https://b-log.to/shirushi/shirushi-12th-anniversary/",
+      "title": "〈シルシ〉發行 12 週年：那首歌先找到我",
+      "content_text": "入坑之前，〈シルシ〉就已經在我的耳機裡循環了三個多月。12 年後的今天，我回頭把這條線寫下來。",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "date_modified": "2026-12-10T00:00:00.000Z",
+      "tags": [
+        "LiSA",
+        "シルシ",
+        "刀劍神域"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/shirushi-12th-anniversary-cover.svg"
+    },
+    {
       "id": "oneplus-13-china-b28-taiwan-mobile-700",
       "url": "https://b-log.to/tech-analysis/oneplus-13-china-b28-taiwan-mobile-700/",
       "title": "我跟賣家說陸版一加的 B28「缺一半」，實測後要改口：台灣大的 700 整塊收不到，遠傳的全收得到",
