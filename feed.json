@@ -6,6 +6,30 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "whoscall-paid-official-app-locked-unofficial",
+      "url": "https://b-log.to/tech-analysis/whoscall-paid-official-app-locked-unofficial/",
+      "title": "我在 Play 商店裝的 Whoscall、付了一年的錢，它說我用的是非官方程式，把帳號鎖了",
+      "content_text": "我用 Play 商店裝的官方版 Whoscall，年費繳到明年 6 月，12 月 9 日卻被說是非官方程式，帳號鎖 24 小時。客服回信說這是 Google 要求的，可是官方文件和另一個來電辨識 App 都對不上這個說法。",
+      "date_published": "2026-12-10T00:00:00.000Z",
+      "date_modified": "2026-12-10T00:00:00.000Z",
+      "tags": [
+        "Whoscall",
+        "Gogolook",
+        "Play Integrity",
+        "Firebase App Check",
+        "來電辨識",
+        "付費訂閱",
+        "客服",
+        "反詐戰警"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/whoscall-paid-official-app-locked-unofficial-cover.svg"
+    },
+    {
       "id": "maeda-jun-only-one-audition-lisa-cross",
       "url": "https://b-log.to/cultural-insights/maeda-jun-only-one-audition-lisa-cross/",
       "title": "麻枝准試唱只叫了 LiSA 一個人，後來他跟她說，可能讓她背上了十字架",
