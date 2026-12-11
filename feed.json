@@ -6,6 +6,31 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "lisa-best-loud-lisani-interview",
+      "url": "https://b-log.to/crossing-field/lisa-best-loud-lisani-interview/",
+      "title": "LiSA「LiSA BEST -LOUD-」專訪｜持續吶喊 15 年的證明",
+      "content_text": "我翻譯了リスアニ！的 LiSA「LiSA BEST -LOUD-」專訪。她談上一套精選輯時累壞的 30 歲、把她救出來的「紅蓮華」，也講第一次的歐洲巡演：米蘭最嗨的是「月光傳說」，義大利觀眾突然合唱「Sei bellissima」，德國觀眾唱「ADAMAS」會跺腳。",
+      "date_published": "2026-12-11T00:00:00.000Z",
+      "date_modified": "2026-12-11T00:00:00.000Z",
+      "tags": [
+        "LiSA",
+        "LiSA BEST -LOUD-",
+        "精選輯",
+        "15 週年",
+        "紅蓮華",
+        "ADAMAS",
+        "歐洲巡演",
+        "專訪翻譯",
+        "リスアニ！"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/lisa-best-loud-lisani-interview-cover.webp"
+    },
+    {
       "id": "lisa-best-loud-natalie-interview",
       "url": "https://b-log.to/crossing-field/lisa-best-loud-natalie-interview/",
       "title": "LiSA「LiSA BEST -LOUD-」專訪｜愛操心又雞婆，才活得這麼 LOUD",
