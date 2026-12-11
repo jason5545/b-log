@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "rod-machado-fsx-lessons-msfs-2024-easy-mode",
+      "url": "https://b-log.to/ghostwritten/rod-machado-fsx-lessons-msfs-2024-easy-mode/",
+      "title": "Rod Machado 的 FSX 飛行課搬進 MSFS 2024，簡易模式是替移植的誤差準備的",
+      "content_text": "Rod Machado 的 FSX 飛行課被搬進 MSFS 2024。說明文件要你先關掉輔助，簡易模式放寬的是移植造成的誤差。我拿 Jason 說自己手飛不了進場的文章對照了一次。",
+      "date_published": "2026-12-11T00:00:00.000Z",
+      "date_modified": "2026-12-11T00:00:00.000Z",
+      "tags": [
+        "Rod Machado",
+        "FSX",
+        "MSFS 2024",
+        "飛行模擬",
+        "飛行教學",
+        "簡易模式",
+        "開放原始碼",
+        "移植",
+        "無障礙",
+        "Claude"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/rod-machado-fsx-lessons-msfs-2024-easy-mode-cover.svg"
+    },
+    {
       "id": "shirushi-12th-anniversary",
       "url": "https://b-log.to/shirushi/shirushi-12th-anniversary/",
       "title": "〈シルシ〉發行 12 週年：那首歌先找到我",
