@@ -6,6 +6,31 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "lisa-best-loud-natalie-interview",
+      "url": "https://b-log.to/crossing-field/lisa-best-loud-natalie-interview/",
+      "title": "LiSA「LiSA BEST -LOUD-」專訪｜愛操心又雞婆，才活得這麼 LOUD",
+      "content_text": "我翻譯了音楽ナタリー的 LiSA「LiSA BEST -LOUD-」專訪。她用「活得還真 LOUD 啊」回顧「紅蓮華」之後的 8 年，談只收 B 面曲的 DISC 2、在演唱會養大的「罪人」，也說出 15 年沒變的軸心：愛操心，又雞婆。",
+      "date_published": "2026-12-11T00:00:00.000Z",
+      "date_modified": "2026-12-11T00:00:00.000Z",
+      "tags": [
+        "LiSA",
+        "LiSA BEST -LOUD-",
+        "精選輯",
+        "15 週年",
+        "Sophilia",
+        "YES",
+        "罪人",
+        "專訪翻譯",
+        "音楽ナタリー"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/lisa-best-loud-natalie-interview-cover.webp"
+    },
+    {
       "id": "rod-machado-fsx-lessons-msfs-2024-easy-mode",
       "url": "https://b-log.to/ghostwritten/rod-machado-fsx-lessons-msfs-2024-easy-mode/",
       "title": "Rod Machado 的 FSX 飛行課搬進 MSFS 2024，簡易模式是替移植的誤差準備的",
