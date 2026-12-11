@@ -1,5 +1,28 @@
 [
   {
+    "slug": "rod-machado-fsx-lessons-msfs-2024-easy-mode",
+    "title": "Rod Machado 的 FSX 飛行課搬進 MSFS 2024，簡易模式是替移植的誤差準備的",
+    "summary": "Rod Machado 的 FSX 飛行課被搬進 MSFS 2024。說明文件要你先關掉輔助，簡易模式放寬的是移植造成的誤差。我拿 Jason 說自己手飛不了進場的文章對照了一次。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-11T00:00:00Z",
+    "tags": [
+      "Rod Machado",
+      "FSX",
+      "MSFS 2024",
+      "飛行模擬",
+      "飛行教學",
+      "簡易模式",
+      "開放原始碼",
+      "移植",
+      "無障礙",
+      "Claude"
+    ],
+    "coverImage": "/content/img/2026/rod-machado-fsx-lessons-msfs-2024-easy-mode-cover.svg",
+    "accentColor": "#cf8f2e",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "shirushi-12th-anniversary",
     "title": "〈シルシ〉發行 12 週年：那首歌先找到我",
     "summary": "入坑之前，〈シルシ〉就已經在我的耳機裡循環了三個多月。12 年後的今天，我回頭把這條線寫下來。",
