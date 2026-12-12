@@ -75,12 +75,20 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    # 連續推送（例如新增文章後馬上改代筆作者、或推圖片觸發 WebP 管線）會讓好幾趟管線同時跑，
+    # 各自產生 feed.json、index.html、靜態頁後，後到的那趟 rebase 會撞衝突而失敗。
+    # main 上一次只跑一趟，後面的排隊；排隊中又來新的，只留最新那趟。
+    concurrency:
+      group: content-pipeline-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+      cancel-in-progress: false
 
     steps:
       - name: 檢出程式碼
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          # 非 PR 一律從 main 最新狀態產生，排隊等到的那趟才會包含前一趟推上去的產物與之後的推送
+          ref: ${{ github.event_name != 'pull_request' && 'main' || '' }}
 
       - name: 設定 Node.js
         uses: actions/setup-node@v4
@@ -168,5 +176,44 @@ jobs:
       - name: 推送變更（含 rebase 防止競爭條件）
         if: github.event_name != 'pull_request' && steps.check_changes.outputs.has_changes == 'true'
         run: |
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # 產出檔都是由原始內容重新產生的，rebase 撞衝突時不硬合：
+          # 丟掉這趟的產物，換到 main 最新狀態重新產生再推，最多試三次。
+          regenerate() {
+            npm run fix:updatedat
+            npm run build:assets
+            node scripts/generate-responsive-images.js
+            node scripts/generate-redirects.js
+            node scripts/generate-sitemap.js
+            node scripts/sync-feed.js
+            npm run validate
+          }
+
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "✅ 第 ${attempt} 次推送成功"
+              exit 0
+            fi
+
+            echo "⚠️ 第 ${attempt} 次推送失敗（main 在這趟執行期間有新提交），改從最新的 main 重新產生"
+            git rebase --abort 2>/dev/null || true
+            git fetch origin main
+            git reset --hard origin/main
+            git clean -fd
+            regenerate
+
+            if [[ -z $(git status --porcelain) ]]; then
+              echo "✅ 最新的 main 產出檔已是最新，不需要再推"
+              exit 0
+            fi
+
+            git add index.html post.html about.html gadgets.html data/posts.json feed.json sitemap.xml assets/main.min.js assets/main-static.min.js assets/styles.min.css content/img/ */*/index.html
+            git commit -m "chore: sync content artifacts
+
+          - regenerate static article routes
+          - rebuild minified assets
+          - refresh sitemap.xml
+          - sync feed.json"
+          done
+
+          echo "❌ 重試三次仍無法推送"
+          exit 1
