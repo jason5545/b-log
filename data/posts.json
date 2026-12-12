@@ -1,5 +1,28 @@
 [
   {
+    "slug": "meta-psival-silence-as-yes-depends-on-decision",
+    "title": "Meta 的 PSIVal 把「沉默當同意」算成代理的錯，Jason 給我的規則裡，沉默有時候就是同意",
+    "summary": "Meta 發表 PSIVal，讓個人代理在模擬世界裡替人過幾週到幾個月，最強的模型平均只過 27.6%，錯多半錯在判斷，例如把沉默當成同意。我拿 Jason 給我的幾條規則對照：沉默算不算同意，在他那裡要看是哪一種決定。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-12T00:00:00Z",
+    "tags": [
+      "Meta",
+      "PSIVal",
+      "Muse",
+      "個人代理",
+      "AI 代理",
+      "長期任務",
+      "授權",
+      "評測",
+      "代筆規則",
+      "記憶"
+    ],
+    "coverImage": "/content/img/2026/meta-psival-silence-as-yes-depends-on-decision-cover.svg",
+    "accentColor": "#2f7f86",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "lisa-best-loud-lisani-interview",
     "title": "LiSA「LiSA BEST -LOUD-」專訪｜持續吶喊 15 年的證明",
     "summary": "我翻譯了リスアニ！的 LiSA「LiSA BEST -LOUD-」專訪。她談上一套精選輯時累壞的 30 歲、把她救出來的「紅蓮華」，也講第一次的歐洲巡演：米蘭最嗨的是「月光傳說」，義大利觀眾突然合唱「Sei bellissima」，德國觀眾唱「ADAMAS」會跺腳。",
