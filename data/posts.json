@@ -1,5 +1,25 @@
 [
   {
+    "slug": "quotation-exe-forwarded-to-finance",
+    "title": "廠商凌晨傳來「報價單.exe」，主管問了一圈，最後財務點開了",
+    "summary": "合作廠商凌晨用 LINE 傳給我主管「報價單.exe」。主管覺得怪，問了一圈沒人知道，還是帶著問句轉給財務，財務點開了。警告單開給財務，主管沒被追究，差別在他有到處問。我一直以為一般人看到 .exe 都會警覺，這次看來沒有。",
+    "category": "文化觀察",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-13T00:00:00Z",
+    "tags": [
+      "資安",
+      "社交工程",
+      "LINE",
+      "惡意程式",
+      "EDR",
+      "職場",
+      "TWCERT"
+    ],
+    "accentColor": "#d9622b",
+    "coverImage": "/content/img/2026/quotation-exe-forwarded-to-finance-cover.webp",
+    "readingTime": "4 min"
+  },
+  {
     "slug": "wheelchair-navigation-news-what-is-missing",
     "title": "輪椅導航奪亞軍的新聞，我看了幾秒鐘就覺得怪",
     "summary": "屏東大學學生做的輪椅導航系統拿到校內亞軍，各家報導都在寫毅力。我自己做過同一條路，幾秒鐘就覺得怪：技術只寫一兩句，最難的那一段沒人提。批評的是報導方式，不是他。",

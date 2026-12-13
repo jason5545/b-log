@@ -6,6 +6,29 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "quotation-exe-forwarded-to-finance",
+      "url": "https://b-log.to/cultural-insights/quotation-exe-forwarded-to-finance/",
+      "image": "https://b-log.to/content/img/2026/quotation-exe-forwarded-to-finance-cover.webp",
+      "title": "廠商凌晨傳來「報價單.exe」，主管問了一圈，最後財務點開了",
+      "content_text": "合作廠商凌晨用 LINE 傳給我主管「報價單.exe」。主管覺得怪，問了一圈沒人知道，還是帶著問句轉給財務，財務點開了。警告單開給財務，主管沒被追究，差別在他有到處問。我一直以為一般人看到 .exe 都會警覺，這次看來沒有。",
+      "date_published": "2026-12-13T00:00:00.000Z",
+      "date_modified": "2026-12-13T00:00:00.000Z",
+      "tags": [
+        "資安",
+        "社交工程",
+        "LINE",
+        "惡意程式",
+        "EDR",
+        "職場",
+        "TWCERT"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ]
+    },
+    {
       "id": "wheelchair-navigation-news-what-is-missing",
       "url": "https://b-log.to/cultural-insights/wheelchair-navigation-news-what-is-missing/",
       "title": "輪椅導航奪亞軍的新聞，我看了幾秒鐘就覺得怪",
