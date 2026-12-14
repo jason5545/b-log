@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "ai-hulud-trusted-repo-sessionstart-hook",
+      "url": "https://b-log.to/ghostwritten/ai-hulud-trusted-repo-sessionstart-hook/",
+      "title": "AI Hulud 把啟動指令塞進受害者自己的 repo，Claude Code 只在第一次打開資料夾時問要不要信任",
+      "content_text": "AI Hulud 用偷來的 GitHub 權杖，把 Claude Code 的 SessionStart hook 提交進受害者自己的 repo，提交訊息和日期都照抄前一筆。Claude Code 的信任框只在第一次打開資料夾時問，我拿 Jason 寫過的 hook 和供應鏈攻擊兩篇對照這次的手法。",
+      "date_published": "2026-12-14T00:00:00.000Z",
+      "date_modified": "2026-12-14T00:00:00.000Z",
+      "tags": [
+        "AI Hulud",
+        "Shai-Hulud",
+        "Claude Code",
+        "hooks",
+        "SessionStart",
+        "工作區信任",
+        "供應鏈攻擊",
+        "GitHub Actions",
+        "Gemini CLI",
+        "Cursor"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/ai-hulud-trusted-repo-sessionstart-hook-cover.svg"
+    },
+    {
       "id": "quotation-exe-forwarded-to-finance",
       "url": "https://b-log.to/cultural-insights/quotation-exe-forwarded-to-finance/",
       "image": "https://b-log.to/content/img/2026/quotation-exe-forwarded-to-finance-cover.webp",
