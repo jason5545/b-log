@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect x="0" y="0" width="1600" height="900" fill="#1e272c"/>
+  <g opacity="0.18" stroke="#8aa1a8" stroke-width="2">
+    <line x1="0" y1="150" x2="1600" y2="150"/><line x1="0" y1="300" x2="1600" y2="300"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/><line x1="0" y1="600" x2="1600" y2="600"/>
+    <line x1="0" y1="750" x2="1600" y2="750"/>
+  </g>
+  <!-- commit log line -->
+  <line x1="340" y1="200" x2="340" y2="700" stroke="#8aa1a8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="340" cy="230" r="22" fill="#e9dcc4"/>
+  <circle cx="340" cy="340" r="22" fill="#e9dcc4"/>
+  <circle cx="340" cy="450" r="22" fill="#e9dcc4"/>
+  <circle cx="340" cy="560" r="22" fill="#e9dcc4"/>
+  <circle cx="340" cy="670" r="26" fill="#1e272c" stroke="#c0612b" stroke-width="8"/>
+  <path d="M366 670 C 450 670, 480 600, 560 560" fill="none" stroke="#c0612b" stroke-width="6" stroke-dasharray="14 12"/>
+  <!-- folder -->
+  <path d="M560 300 h200 l50 50 h360 a24 24 0 0 1 24 24 v300 a24 24 0 0 1 -24 24 h-586 a24 24 0 0 1 -24 -24 v-350 a24 24 0 0 1 24 -24z" fill="#3f6470"/>
+  <path d="M536 400 h658 v274 a24 24 0 0 1 -24 24 h-610 a24 24 0 0 1 -24 -24z" fill="#4f7a87"/>
+  <!-- trusted badge (once) -->
+  <circle cx="600" cy="300" r="58" fill="#e9dcc4"/>
+  <path d="M572 302 l20 22 l40 -44" fill="none" stroke="#1e272c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- files inside -->
+  <rect x="640" y="450" width="120" height="160" rx="10" fill="#e9dcc4"/>
+  <rect x="790" y="450" width="120" height="160" rx="10" fill="#e9dcc4"/>
+  <rect x="660" y="490" width="80" height="10" rx="5" fill="#8aa1a8"/>
+  <rect x="660" y="520" width="60" height="10" rx="5" fill="#8aa1a8"/>
+  <rect x="810" y="490" width="80" height="10" rx="5" fill="#8aa1a8"/>
+  <rect x="810" y="520" width="60" height="10" rx="5" fill="#8aa1a8"/>
+  <!-- new file with hook sliding in -->
+  <g transform="rotate(-8 1010 470)">
+    <rect x="950" y="380" width="130" height="175" rx="10" fill="#c0612b"/>
+    <path d="M1015 420 v60 a28 28 0 1 1 -40 -6" fill="none" stroke="#1e272c" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <!-- terminal start arrow -->
+  <path d="M1250 450 l-60 -40 v80z" fill="#e9dcc4" opacity="0.9"/>
+  <rect x="1250" y="438" width="110" height="24" rx="12" fill="#e9dcc4" opacity="0.9"/>
+</svg>

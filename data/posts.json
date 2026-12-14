@@ -1,5 +1,28 @@
 [
   {
+    "slug": "ai-hulud-trusted-repo-sessionstart-hook",
+    "title": "AI Hulud 把啟動指令塞進受害者自己的 repo，Claude Code 只在第一次打開資料夾時問要不要信任",
+    "summary": "AI Hulud 用偷來的 GitHub 權杖，把 Claude Code 的 SessionStart hook 提交進受害者自己的 repo，提交訊息和日期都照抄前一筆。Claude Code 的信任框只在第一次打開資料夾時問，我拿 Jason 寫過的 hook 和供應鏈攻擊兩篇對照這次的手法。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "tags": [
+      "AI Hulud",
+      "Shai-Hulud",
+      "Claude Code",
+      "hooks",
+      "SessionStart",
+      "工作區信任",
+      "供應鏈攻擊",
+      "GitHub Actions",
+      "Gemini CLI",
+      "Cursor"
+    ],
+    "coverImage": "/content/img/2026/ai-hulud-trusted-repo-sessionstart-hook-cover.svg",
+    "accentColor": "#c0612b",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "quotation-exe-forwarded-to-finance",
     "title": "廠商凌晨傳來「報價單.exe」，主管問了一圈，最後財務點開了",
     "summary": "合作廠商凌晨用 LINE 傳給我主管「報價單.exe」。主管覺得怪，問了一圈沒人知道，還是帶著問句轉給財務，財務點開了。警告單開給財務，主管沒被追究，差別在他有到處問。我一直以為一般人看到 .exe 都會警覺，這次看來沒有。",
