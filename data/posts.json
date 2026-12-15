@@ -1,5 +1,27 @@
 [
   {
+    "slug": "dot-first-open-proactive-agent-no-context",
+    "title": "dot 我第一次打開就被它戳了一臉，主動沒有問題，什麼都不知道就主動才有問題",
+    "summary": "12 月 3 日我第一次點開 ChatGPT 的 dot，它還不認識我就推了 LiSA 巨蛋場的輪椅席票價和抽選期限。後來我發現自己的幾個 agent 也在同一條線上跌過，問題不在主動，在開口前不知道我之前怎麼決定的。",
+    "category": "AI 分析",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-15T00:00:00Z",
+    "tags": [
+      "AI",
+      "ChatGPT",
+      "dots",
+      "Claude Duet",
+      "Meta Muse",
+      "agent",
+      "主動式 AI",
+      "記憶",
+      "脈絡"
+    ],
+    "coverImage": "/content/img/2026/dot-first-open-proactive-agent-no-context-cover.svg",
+    "accentColor": "#d9822b",
+    "readingTime": "7 min"
+  },
+  {
     "slug": "ai-hulud-trusted-repo-sessionstart-hook",
     "title": "AI Hulud 把啟動指令塞進受害者自己的 repo，Claude Code 只在第一次打開資料夾時問要不要信任",
     "summary": "AI Hulud 用偷來的 GitHub 權杖，把 Claude Code 的 SessionStart hook 提交進受害者自己的 repo，提交訊息和日期都照抄前一筆。Claude Code 的信任框只在第一次打開資料夾時問，我拿 Jason 寫過的 hook 和供應鏈攻擊兩篇對照這次的手法。",
