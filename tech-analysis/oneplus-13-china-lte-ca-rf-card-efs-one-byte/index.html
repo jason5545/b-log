@@ -229,7 +229,7 @@
     <article class="post" id="post-article" data-category-theme="tech-analysis">
       <nav class="crumb" aria-label="麵包屑"><a href="../../">HOME</a> › <span id="breadcrumb-current"><a href="/?category=%E6%8A%80%E8%A1%93%E5%88%86%E6%9E%90">技術分析</a></span></nav>
       <div id="post-accent" class="post__accent" aria-hidden="true" style="--post-accent:#d4502a"></div>
-      <p id="post-meta" class="meta">15DEC26 · 技術分析 · 7 MIN · JASON CHIEN</p>
+      <p id="post-meta" class="meta">15DEC26 · 技術分析 · 8 MIN · JASON CHIEN</p>
       <p id="post-catline" class="catline" hidden></p>
       <h1 id="post-title" class="post__title">陸版一加 13 的 CA 只到 3CC，硬體其實做得到：我把臺灣的組合寫進數據機的 EFS，前四次都差一個 byte</h1>
       <figure id="post-hero" class="post__cover" style="--cover-w: 1344; --cover-h: 768"><img class="post__cover-img" src="/content/img/2026/oneplus-13-china-lte-ca-rf-card-efs-one-byte-cover.webp" srcset="/content/img/2026/oneplus-13-china-lte-ca-rf-card-efs-one-byte-cover-480w.webp 480w, /content/img/2026/oneplus-13-china-lte-ca-rf-card-efs-one-byte-cover-828w.webp 828w, /content/img/2026/oneplus-13-china-lte-ca-rf-card-efs-one-byte-cover-1200w.webp 1200w" sizes="(max-width: 400px) min(calc(100vw - 32px), 50vh * 1.75), (max-width: 800px) min(92vw, 50vh * 1.75), (max-width: 1099px) min(736px, 50vh * 1.75), (max-width: 1439px) min(calc(100vw - 440px), 873px, 50vh * 1.75), min(calc(90.78vw - 434px), 50vh * 1.75)" width="1344" height="768" alt="" aria-hidden="true" fetchpriority="high" decoding="async"></figure>
@@ -272,6 +272,12 @@ Error parsing protobuf data
 <p>做完之後我才查到，有人比我早。Thomas Roos（XDA 上的 Roosted）更早就在陸版一加 15 上，用 EFS 覆寫跑他重建過的 RF card，多了 6 組 LTE CA、4 組 EN-DC。他也寫了做法：針對機型的 RF 前端重建 RF card，再用 EFS 覆寫。他的工具會在 40C3 的演講時開放原始碼。</p>
 <p>他公開講了方向，沒有放工具，也沒有檔案層級的細節。所以我把這次用到的工具和完整步驟放上 GitHub：產生改過的 RF card、轉成 EFS 要的格式、寫進去、錄 0xB0CD 驗證。就我所知，這是第一份公開、能用的。他的工具出來之後很可能更完整，到時候我會拿來比。</p>
 <p><a href="https://github.com/jason5545/qcom-rfcard-efs-override">https://github.com/jason5545/qcom-rfcard-efs-override</a></p>
+<h2 id="section-7">不接電腦的版本</h2>
+<p>有人問我能不能做成純 App 或模組。沒有 root 不行，寫 EFS 要經過數據機的 diag，這支手機上只有 root 拿得到。有 root 就可以，而且材料手機上本來就有：數據機分區開機時就掛在 <code>/vendor/firmware_mnt</code>，0542 跟國際版的 0550～0552 都在同一個資料夾。App 直接拿手機自己的卡來產生檔案，不用另外打包韌體。</p>
+<p>我沒有從零寫。Efira 是一個直接讀數據機的 Android 網路監看 App，開放原始碼，root 模式下本來就會讀 diag、改 EFS 前先備份數據機分區、重開數據機，缺的只有產生 RF card 這一段。我 fork 它，把產生器移植過去，加了一個 RF card 分頁（Info → EFS → RF card）。按 Build，它會讀完數據機分區裡的 43 張卡，每一張都拿來試當 donor，在這支手機上大約 9 秒。選 0550 產生的檔案，跟我手機上現在跑的那份逐位元相同。</p>
+<p>自動選 donor 的第一版選錯了。我原本讓它挑要補的路線最少的那張，結果挑到 0681，132 筆只變成 148 筆：它補得少，是因為它本來就只加得進 16 筆。後來改成先比 donor 的 RF 前端跟這支手機掃到的有多像，預設變成 0552，21 筆裝置有 19 筆相同；0550、0551 是 18 筆，0681 只有 11 筆。0552 產生的版本我還沒放上去試過。</p>
+<p>從 App 寫進 EFS 這一步也還沒測，等我接 USB 自己按過一次再說。入口目前有點難找：數據機頁底下的導覽列預設藏起來，要點一下畫面空白處才會出現，Info 是第四個按鈕。</p>
+<p><a href="https://github.com/jason5545/efira">https://github.com/jason5545/efira</a></p>
 <p>上一篇的 B28A 卡在硬體，換什麼都救不回來。這次的 3CC 不一樣，前端做得到，只是 0542 這張卡沒寫進去。如果一開始就全部開好，這些事都不用做。</p>
 </div>
 
@@ -292,7 +298,7 @@ Error parsing protobuf data
             <ol id="latest-sidebar" class="side-list" data-prerendered="true"><li><a href="/ai-analysis/dot-first-open-proactive-agent-no-context/"><span class="side-row__meta">15DEC26 · <span>AI 分析</span></span><span class="side-row__title">dot 我第一次打開就被它戳了一臉，主動沒有問題，什麼都不知道就主動才有問題</span></a></li><li><a href="/ghostwritten/ai-hulud-trusted-repo-sessionstart-hook/"><span class="side-row__meta">14DEC26 · <span>代筆</span></span><span class="side-row__title">AI Hulud 把啟動指令塞進受害者自己的 repo，Claude Code 只在第一次打開資料夾時問要不要信任</span></a></li><li><a href="/cultural-insights/quotation-exe-forwarded-to-finance/"><span class="side-row__meta">13DEC26 · <span>文化觀察</span></span><span class="side-row__title">廠商凌晨傳來「報價單.exe」，主管問了一圈，最後財務點開了</span></a></li></ol>
           </section>
         </div>
-        <nav id="post-toc" class="aside-toc" aria-labelledby="toc-label" data-prerendered="true"><h2 class="label" id="toc-label">CONTENTS <span>本文目錄</span></h2><ol class="toc-list"><li><a href="#section-1">3CC 卡在哪裡</a></li><li><a href="#section-2">加組合，還要補路線表</a></li><li><a href="#section-3">前四次都沒服務</a></li><li><a href="#section-4">數據機自己說了什麼</a></li><li><a href="#section-5">還沒證實的</a></li><li><a href="#section-6">我不是第一個</a></li></ol></nav>
+        <nav id="post-toc" class="aside-toc" aria-labelledby="toc-label" data-prerendered="true"><h2 class="label" id="toc-label">CONTENTS <span>本文目錄</span></h2><ol class="toc-list"><li><a href="#section-1">3CC 卡在哪裡</a></li><li><a href="#section-2">加組合，還要補路線表</a></li><li><a href="#section-3">前四次都沒服務</a></li><li><a href="#section-4">數據機自己說了什麼</a></li><li><a href="#section-5">還沒證實的</a></li><li><a href="#section-6">我不是第一個</a></li><li><a href="#section-7">不接電腦的版本</a></li></ol></nav>
       </div>
     </aside>
 
