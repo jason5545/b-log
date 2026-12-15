@@ -6,6 +6,36 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "oneplus-13-china-lte-ca-rf-card-efs-one-byte",
+      "url": "https://b-log.to/tech-analysis/oneplus-13-china-lte-ca-rf-card-efs-one-byte/",
+      "title": "陸版一加 13 的 CA 只到 3CC，硬體其實做得到：我把臺灣的組合寫進數據機的 EFS，前四次都差一個 byte",
+      "content_text": "陸版一加 13 的 LTE CA 只到 3CC，前端卻跟國際版幾乎一樣。我把六組臺灣用得到的 4CC、5CC 連同路線表搬進 RF card，放進數據機的 EFS，前四次都沒服務，最後查出是檔案開頭多了一個 byte。",
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "date_modified": "2026-12-15T00:00:00.000Z",
+      "tags": [
+        "OnePlus 13",
+        "陸版",
+        "PJZ110",
+        "載波聚合",
+        "LTE CA",
+        "5CC",
+        "RF card",
+        "EFS",
+        "Qualcomm",
+        "數據機",
+        "中華電信",
+        "遠傳",
+        "台灣大哥大",
+        "OxygenOS"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/oneplus-13-china-lte-ca-rf-card-efs-one-byte-cover.webp"
+    },
+    {
       "id": "dot-first-open-proactive-agent-no-context",
       "url": "https://b-log.to/ai-analysis/dot-first-open-proactive-agent-no-context/",
       "title": "dot 我第一次打開就被它戳了一臉，主動沒有問題，什麼都不知道就主動才有問題",
