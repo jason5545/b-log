@@ -2213,6 +2213,13 @@
       "postUrl": "https://b-log.to/ai-analysis/dot-first-open-proactive-agent-no-context/",
       "facebookPostId": "1026818047191304_122122174311290922",
       "publishedAt": "2026-12-15T01:34:54.567Z"
+    },
+    "oneplus-13-china-lte-ca-rf-card-efs-one-byte": {
+      "status": "published",
+      "title": "陸版一加 13 的 CA 只到 3CC，硬體其實做得到：我把臺灣的組合寫進數據機的 EFS，前四次都差一個 byte",
+      "postUrl": "https://b-log.to/tech-analysis/oneplus-13-china-lte-ca-rf-card-efs-one-byte/",
+      "facebookPostId": "1026818047191304_122122191123290922",
+      "publishedAt": "2026-12-15T06:41:59.910Z"
     }
   }
 }
