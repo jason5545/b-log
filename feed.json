@@ -6,6 +6,31 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "dot-first-open-proactive-agent-no-context",
+      "url": "https://b-log.to/ai-analysis/dot-first-open-proactive-agent-no-context/",
+      "title": "dot 我第一次打開就被它戳了一臉，主動沒有問題，什麼都不知道就主動才有問題",
+      "content_text": "12 月 3 日我第一次點開 ChatGPT 的 dot，它還不認識我就推了 LiSA 巨蛋場的輪椅席票價和抽選期限。後來我發現自己的幾個 agent 也在同一條線上跌過，問題不在主動，在開口前不知道我之前怎麼決定的。",
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "date_modified": "2026-12-15T00:00:00.000Z",
+      "tags": [
+        "AI",
+        "ChatGPT",
+        "dots",
+        "Claude Duet",
+        "Meta Muse",
+        "agent",
+        "主動式 AI",
+        "記憶",
+        "脈絡"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/dot-first-open-proactive-agent-no-context-cover.webp"
+    },
+    {
       "id": "ai-hulud-trusted-repo-sessionstart-hook",
       "url": "https://b-log.to/ghostwritten/ai-hulud-trusted-repo-sessionstart-hook/",
       "title": "AI Hulud 把啟動指令塞進受害者自己的 repo，Claude Code 只在第一次打開資料夾時問要不要信任",
