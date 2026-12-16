@@ -6,6 +6,31 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "maeda-yanaginagi-she-is-legend-same-song-story-gone",
+      "url": "https://b-log.to/cultural-insights/maeda-yanaginagi-she-is-legend-same-song-story-gone/",
+      "title": "同一首歌換人唱，故事就不見了：麻枝准寫給やなぎなぎ的歌，換成 She is Legend 唱之後",
+      "content_text": "麻枝准的歌，nagi 唱起來像一本講完的小說。重聽他的歌時，我聽到 She is Legend 唱的同一首〈Before I Rise〉，故事感完全沒了：nagi 的音量和氣聲兩樣都在動，XAI 和 LiSA 只有音量。我也一直在想，老師為什麼不找 LiSA，這只能是猜的。",
+      "date_published": "2026-12-16T00:00:00.000Z",
+      "date_modified": "2026-12-16T00:00:00.000Z",
+      "tags": [
+        "麻枝准",
+        "やなぎなぎ",
+        "She is Legend",
+        "XAI",
+        "緋染天空",
+        "Heaven Burns Red",
+        "Before I Rise",
+        "LiSA",
+        "Angel Beats!"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/maeda-yanaginagi-she-is-legend-same-song-story-gone-cover.webp"
+    },
+    {
       "id": "oneplus-13-china-lte-ca-rf-card-efs-one-byte",
       "url": "https://b-log.to/tech-analysis/oneplus-13-china-lte-ca-rf-card-efs-one-byte/",
       "title": "陸版一加 13 的 CA 只到 3CC，硬體其實做得到：我把臺灣的組合寫進數據機的 EFS，前四次都差一個 byte",
