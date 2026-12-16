@@ -1,5 +1,27 @@
 [
   {
+    "slug": "maeda-yanaginagi-she-is-legend-same-song-story-gone",
+    "title": "同一首歌換人唱，故事就不見了：麻枝准寫給やなぎなぎ的歌，換成 She is Legend 唱之後",
+    "summary": "麻枝准的歌，nagi 唱起來像一本講完的小說。重聽他的歌時，我聽到 She is Legend 唱的同一首〈Before I Rise〉，故事感完全沒了：nagi 的音量和氣聲兩樣都在動，XAI 和 LiSA 只有音量。我也一直在想，老師為什麼不找 LiSA，這只能是猜的。",
+    "category": "文化觀察",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-16",
+    "tags": [
+      "麻枝准",
+      "やなぎなぎ",
+      "She is Legend",
+      "XAI",
+      "緋染天空",
+      "Heaven Burns Red",
+      "Before I Rise",
+      "LiSA",
+      "Angel Beats!"
+    ],
+    "coverImage": "/content/img/2026/maeda-yanaginagi-she-is-legend-same-song-story-gone-cover.svg",
+    "accentColor": "#e2a24a",
+    "readingTime": "7 min"
+  },
+  {
     "slug": "oneplus-13-china-lte-ca-rf-card-efs-one-byte",
     "title": "陸版一加 13 的 CA 只到 3CC，硬體其實做得到：我把臺灣的組合寫進數據機的 EFS，前四次都差一個 byte",
     "summary": "陸版一加 13 的 LTE CA 只到 3CC，前端卻跟國際版幾乎一樣。我把六組臺灣用得到的 4CC、5CC 連同路線表搬進 RF card，放進數據機的 EFS，前四次都沒服務，最後查出是檔案開頭多了一個 byte。",
