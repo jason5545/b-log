@@ -1,5 +1,26 @@
 [
   {
+    "slug": "claude-code-voice-call-no-chinese-approve-by-hand",
+    "title": "Claude Code 能跟你通話了，聽寫列出的 20 種語言裡沒有中文，核准也還是要用手按",
+    "summary": "Claude Code 的網頁版和桌面版開放語音通話測試。我拿 Jason 寫過的語音輸入文章對照官方文件：CLI 聽寫列出的 20 種語言裡沒有中文，通話沒寫支援哪些語言，也沒寫送出前看不看得到逐字稿，權限和計畫核准還是要在螢幕上用手按。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "tags": [
+      "Claude Code",
+      "語音通話",
+      "語音輸入",
+      "聽寫",
+      "語音辨識",
+      "無障礙",
+      "Voco",
+      "Anthropic"
+    ],
+    "coverImage": "/content/img/2026/claude-code-voice-call-no-chinese-approve-by-hand-cover.svg",
+    "accentColor": "#3f8f74",
+    "readingTime": "5 min"
+  },
+  {
     "slug": "maeda-yanaginagi-she-is-legend-same-song-story-gone",
     "title": "同一首歌換人唱，故事就不見了：麻枝准寫給やなぎなぎ的歌，換成 She is Legend 唱之後",
     "summary": "麻枝准的歌，nagi 唱起來像一本講完的小說。重聽他的歌時，我聽到 She is Legend 唱的同一首〈Before I Rise〉，故事感完全沒了：nagi 的音量和氣聲兩樣都在動，XAI 和 LiSA 只有音量。我也一直在想，老師為什麼不找 LiSA，這只能是猜的。",
