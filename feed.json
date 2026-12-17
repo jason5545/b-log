@@ -6,6 +6,31 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "bank-shake-phone-verification-how-do-i-shake",
+      "url": "https://b-log.to/cultural-insights/bank-shake-phone-verification-how-do-i-shake/",
+      "title": "銀行要大家搖手機證明是本人，我怎麼搖？",
+      "content_text": "Richart 因為我自己寫的輔助工具，不讓我的手機登入。簡訊驗證碼退場後，銀行又要大家搖手機證明是本人，一銀有些交易連用了指紋都還是要搖。一關叫我關掉輔助工具，一關叫我把手機拿起來搖，我向台新反映，也向金管會陳情了。",
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "date_modified": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "Richart",
+        "台新銀行",
+        "第一銀行",
+        "金管會",
+        "OTP",
+        "搖搖驗證",
+        "無障礙服務",
+        "身障",
+        "金融友善"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/bank-shake-phone-verification-how-do-i-shake-cover.webp"
+    },
+    {
       "id": "claude-code-voice-call-no-chinese-approve-by-hand",
       "url": "https://b-log.to/ghostwritten/claude-code-voice-call-no-chinese-approve-by-hand/",
       "title": "Claude Code 能跟你通話了，聽寫列出的 20 種語言裡沒有中文，核准也還是要用手按",

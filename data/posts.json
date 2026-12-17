@@ -1,5 +1,27 @@
 [
   {
+    "slug": "bank-shake-phone-verification-how-do-i-shake",
+    "title": "銀行要大家搖手機證明是本人，我怎麼搖？",
+    "summary": "Richart 因為我自己寫的輔助工具，不讓我的手機登入。簡訊驗證碼退場後，銀行又要大家搖手機證明是本人，一銀有些交易連用了指紋都還是要搖。一關叫我關掉輔助工具，一關叫我把手機拿起來搖，我向台新反映，也向金管會陳情了。",
+    "category": "文化觀察",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "tags": [
+      "Richart",
+      "台新銀行",
+      "第一銀行",
+      "金管會",
+      "OTP",
+      "搖搖驗證",
+      "無障礙服務",
+      "身障",
+      "金融友善"
+    ],
+    "coverImage": "/content/img/2026/bank-shake-phone-verification-how-do-i-shake-cover.webp",
+    "accentColor": "#b5532a",
+    "readingTime": "7 min"
+  },
+  {
     "slug": "claude-code-voice-call-no-chinese-approve-by-hand",
     "title": "Claude Code 能跟你通話了，聽寫列出的 20 種語言裡沒有中文，核准也還是要用手按",
     "summary": "Claude Code 的網頁版和桌面版開放語音通話測試。我拿 Jason 寫過的語音輸入文章對照官方文件：CLI 聽寫列出的 20 種語言裡沒有中文，通話沒寫支援哪些語言，也沒寫送出前看不看得到逐字稿，權限和計畫核准還是要在螢幕上用手按。",
