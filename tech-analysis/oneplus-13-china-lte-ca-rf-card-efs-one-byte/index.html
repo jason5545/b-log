@@ -229,14 +229,14 @@
     <article class="post" id="post-article" data-category-theme="tech-analysis">
       <nav class="crumb" aria-label="麵包屑"><a href="../../">HOME</a> › <span id="breadcrumb-current"><a href="/?category=%E6%8A%80%E8%A1%93%E5%88%86%E6%9E%90">技術分析</a></span></nav>
       <div id="post-accent" class="post__accent" aria-hidden="true" style="--post-accent:#d4502a"></div>
-      <p id="post-meta" class="meta">15DEC26 · 技術分析 · 8 MIN · JASON CHIEN</p>
+      <p id="post-meta" class="meta">15DEC26 · 技術分析 · 11 MIN · JASON CHIEN</p>
       <p id="post-catline" class="catline" hidden></p>
       <h1 id="post-title" class="post__title">陸版一加 13 的 CA 只到 3CC，硬體其實做得到：我把臺灣的組合寫進數據機的 EFS，前四次都差一個 byte</h1>
       <figure id="post-hero" class="post__cover" style="--cover-w: 1344; --cover-h: 768"><img class="post__cover-img" src="/content/img/2026/oneplus-13-china-lte-ca-rf-card-efs-one-byte-cover.webp" srcset="/content/img/2026/oneplus-13-china-lte-ca-rf-card-efs-one-byte-cover-480w.webp 480w, /content/img/2026/oneplus-13-china-lte-ca-rf-card-efs-one-byte-cover-828w.webp 828w, /content/img/2026/oneplus-13-china-lte-ca-rf-card-efs-one-byte-cover-1200w.webp 1200w" sizes="(max-width: 400px) min(calc(100vw - 32px), 50vh * 1.75), (max-width: 800px) min(92vw, 50vh * 1.75), (max-width: 1099px) min(736px, 50vh * 1.75), (max-width: 1439px) min(calc(100vw - 440px), 873px, 50vh * 1.75), min(calc(90.78vw - 434px), 50vh * 1.75)" width="1344" height="768" alt="" aria-hidden="true" fetchpriority="high" decoding="async"></figure>
       <div id="post-content" class="post__body article-body" data-prerendered="true"><p>我把數據機分區裡原封不動的兩個 RF card 檔，放進一加 13 數據機的 EFS，重啟數據機。半分鐘後，兩張卡都沒服務。這是第四次沒服務。前三次放的是改過的檔，每次我都找得到理由：前端晶片對不上、檔頭某個 byte 是帶金鑰的校驗。這一次放的是原廠內容，那些理由全部站不住。</p>
 <p>最後查出來，是檔案開頭多了一個 byte。拿掉之後，數據機收下我改過的 RF card，宣告的 LTE 組合從 132 筆變成 153 筆，多出來的是中華、遠傳、台灣大會用到的六組 4CC、5CC。</p>
 <h2 id="section-1">3CC 卡在哪裡</h2>
-<p>這支是陸版一加 13（PJZ110），刷國際版 OxygenOS 16，數據機韌體也是國際版的 600。上一篇我寫過它的 B28 只有 28A，台灣大的 700 收不到。那是硬體的限制，換韌體救不回來。12 月 17 日改 RF card 之後救回了下載，上傳還是不行，也補在那篇裡：</p>
+<p>這支是陸版一加 13（PJZ110），刷國際版 OxygenOS 16，數據機韌體也是國際版的 600。上一篇我寫過它的 B28 只有 28A，台灣大的 700 收不到。那是硬體的限制，換韌體救不回來。12 月 17 日改 RF card 之後救回了下載，上傳還是不行，過程補在這篇最後一節：</p>
 <p><a href="https://b-log.to/tech-analysis/oneplus-13-china-b28-taiwan-mobile-700/">https://b-log.to/tech-analysis/oneplus-13-china-b28-taiwan-mobile-700/</a></p>
 <p>這次查的是載波聚合（CA）。手機最後回報給網路的組合，要同時過三關：數據機 RF card 裡的內建組合表、EFS 裡照電信商分段的白名單、網路要求的頻段。白名單沒有卡住，中華那段有 233 組，最多到 6CC（<code>8A-7A-7A-3A-3A-1A</code>）；遠傳 272 組，最多 5CC；台灣大最多 4CC。卡住的是內建表。我開 diag 錄數據機宣告的組合（log 0xB0CD），一共 132 筆，只看臺灣用的頻段最多 3CC，表裡的 4CC 全是 <code>40A-40A-5A-3A</code> 這類中國頻段。</p>
 <p>一加 7 Pro 那代，可以在 EFS 寫一個 NV 檔直接加組合。那個 NV 只在 4G 數據機上有，這支的 rfnv 目錄裡找不到它，這招在這一代用不上。</p>
@@ -267,7 +267,7 @@ Error parsing protobuf data
 <p>6,691 是 cmn 檔案的大小，16,620,556 是數據機以為解壓後的大小。換成十六進位是 <code>0x00FD9C0C</code>，正好是檔案的第 2 到第 5 個 byte。數據機分區裡的 RF card 檔，格式是 <code>07</code>、一個 byte 的中繼資料、四個 byte 的解壓後大小，再接 zlib 壓縮的內容。EFS 的讀取端沒有中間那個 byte，它把中繼資料加上大小欄的前三個 byte 當成大小，當然解不開。</p>
 <p>前四次放進去的檔，都帶著這個 byte。我懷疑過它是校驗，結果 EFS 這條路根本不讀它。拿掉之後，原廠那一對正常起來；換成 153 筆的版本，兩張卡也都有服務，0xB0CD 錄三輪都是 153 筆，六組都在。之後整支冷開機一次，一樣是 153 筆。</p>
 <h2 id="section-5">還沒證實的</h2>
-<p>數據機「宣告」了這些組合，不代表網路會排給我。要證實，得在有開這些組合的基地台底下跑流量，錄實際用到的載波，這六組還沒做。12 月 17 日先證實了另一組：後來加進去的 B1＋B7＋B28，台灣大真的排給我，三個載波都有傳資料。搬進來的路線是從 0550 原樣複製的，0550 的前端跟這支不完全相同，實體上走不走得通，目前只知道數據機沒有拒絕。整件事也只在這一支、這一版韌體、這一張卡上測過。</p>
+<p>數據機「宣告」了這些組合，不代表網路會排給我。要證實，得在有開這些組合的基地台底下跑流量，錄實際用到的載波，這六組還沒做。12 月 17 日先證實了另一組，後來加進去的 B1＋B7＋B28，台灣大真的排給我，三個載波都有傳資料，寫在最後一節。搬進來的路線是從 0550 原樣複製的，0550 的前端跟這支不完全相同，實體上走不走得通，目前只知道數據機沒有拒絕。整件事也只在這一支、這一版韌體、這一張卡上測過。</p>
 <h2 id="section-6">我不是第一個</h2>
 <p>做完之後我才查到，有人比我早。Thomas Roos（XDA 上的 Roosted）更早就在陸版一加 15 上，用 EFS 覆寫跑他重建過的 RF card，多了 6 組 LTE CA、4 組 EN-DC。他也寫了做法：針對機型的 RF 前端重建 RF card，再用 EFS 覆寫。他的工具會在 40C3 的演講時開放原始碼。</p>
 <p>他公開講了方向，沒有放工具，也沒有檔案層級的細節。所以我把這次用到的工具和完整步驟放上 GitHub：產生改過的 RF card、轉成 EFS 要的格式、寫進去、錄 0xB0CD 驗證。就我所知，這是第一份公開、能用的。他的工具出來之後很可能更完整，到時候我會拿來比。</p>
@@ -278,6 +278,38 @@ Error parsing protobuf data
 <p>自動選 donor 的第一版選錯了。我原本讓它挑要補的路線最少的那張，結果挑到 0681，132 筆只變成 148 筆：它補得少，是因為它本來就只加得進 16 筆。後來改成先比 donor 的 RF 前端跟這支手機掃到的有多像，預設變成 0552，21 筆裝置有 19 筆相同；0550、0551 是 18 筆，0681 只有 11 筆。0552 產生的版本我還沒放上去試過。</p>
 <p>從 App 寫進 EFS 這一步也還沒測，等我接 USB 自己按過一次再說。入口目前有點難找：數據機頁底下的導覽列預設藏起來，要點一下畫面空白處才會出現，Info 是第四個按鈕。</p>
 <p><a href="https://github.com/jason5545/efira">https://github.com/jason5545/efira</a></p>
+<h2 id="section-8">後來連台灣大的 700 也收到了，只有下載</h2>
+<p>12 月 17 日，我拿同一套做法去試台灣大的 700。上一篇寫這支只有 28A，收不到台灣大的頻點 9560（下行 783–803 MHz）。回頭看 RF card，0542 的 B28 確實只有 28A 的設定。同一個資料夾裡的 0543，RF 前端的裝置表跟 0542 逐位元組相同，B28 卻分成 28A、28B 兩段，從頻段看很可能是印度版的卡。偵測得到的前端都一樣，我就把 0543 的 28B 設定搬進 0542。</p>
+<p>只搬設定，數據機會當機，因為新的接收路徑沒有校正資料。我拿這支自己 28A 的校正複製一份給它用。這份校正直接寫進 EFS 留不住，數據機每次開機都會從 NV 備份把原本的還原回來，所以要用一個模組，在開機時換上改過的備份。備份裡還有另一筆設定，把 B28 的搜尋範圍限在 28A，也得拿掉，不然數據機根本不會去找 9560。都做完之後，手機真的停在 9560 上，有訊號格，卻沒有服務。拿遠傳對照：</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>台灣大 9560（28B）</th>
+<th>遠傳 9310（28A）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>主天線</td>
+<td>−128.7 dBm，等於沒收到</td>
+<td>−85.8 dBm</td>
+</tr>
+<tr>
+<td>另一支天線</td>
+<td>−97.2 dBm</td>
+<td>−84.6 dBm</td>
+</tr>
+<tr>
+<td>手機發出的連線請求</td>
+<td>86 次，基地台都沒有回應</td>
+<td>26 次，每次都是第一下就有回應</td>
+</tr>
+</tbody></table>
+<p>既然傳不出去，就別讓它負責上傳。載波聚合的時候，輔助載波可以只管下載，上傳走主載波。EFS 裡可以放一份 LTE 頻點黑名單，<code>blacklist_freq_list</code>，整個檔只要四個 byte：<code>58 25 00 00</code>，就是 9560。寫進去之後，只開 B28 時手機會跳過它，台灣大照樣把它配成輔助載波。主載波 B1，加上 B7 和 9560，兩次 90 MB 的下載跑到 62 和 64 Mbps，其中 52 MB 是 9560 送來的。原廠的 0542 沒有任何一組含 B28 的 CA，這一組是加進去才有的。</p>
+<p>主天線收不到，也有路可以繞。B20 的下行是 791–821 MHz，跟 9560 重疊 12 MHz，0542 本來就有 B20。我把 cmn 改掉兩個 byte，讓 9560 借用 B20 的接收埠，新舊設定交替各量兩次，主天線從 −132、−134 dBm 變成 −101、−102 dBm，跟另一支天線差不多。每個資源區塊送到的資料，大約是原本的 1.9 倍。整體下載平均只從 63 變成 68 Mbps，而且各次測試的範圍重疊，不能說有變快。</p>
+<p>上傳就沒辦法了。<a href="https://www.youtube.com/watch?v=wJgNwn2YnHM&t=250s">一支拆解影片</a>拍到陸版 13 拆掉屏蔽罩的射頻板，低頻模組旁邊有兩組空的焊墊，大小和排列都像雙工器；美版同樣的位置看起來有零件，只是那張照片很糊。焊墊上沒有標示，我不能確定哪一組是 28B，但很可能就是這顆沒焊。雙工器是被動零件，數據機掃前端的時候看不到它，所以兩張卡的裝置表相同，不代表板子上的零件也相同。少一顆零件，改設定補不回來。</p>
+<p>前一節的 App 後來改名 RFCard Studio，只留下 RF card 的功能，這套 28B 的做法收在 1.4.4。陸版 15 的 28B 和 B20 走的是同一組晶片，App 也會套用，但我沒有 15 可以測。還有一個風險：黑名單只擋 4G，台灣大在同一段頻率也開了 5G，手機如果停到那上面，一樣可能有訊號、沒有服務。我還沒遇過。</p>
+<p><a href="https://github.com/jason5545/rfcard-studio">https://github.com/jason5545/rfcard-studio</a></p>
 <p>上一篇的 B28A 卡在硬體，後來改設定也只救回下載。這次的 3CC 不一樣，前端做得到，只是 0542 這張卡沒寫進去。如果一開始就全部開好，這些事都不用做。</p>
 </div>
 
@@ -298,7 +330,7 @@ Error parsing protobuf data
             <ol id="latest-sidebar" class="side-list" data-prerendered="true"><li><a href="/cultural-insights/bank-shake-phone-verification-how-do-i-shake/"><span class="side-row__meta">17DEC26 · <span>文化觀察</span></span><span class="side-row__title">銀行要大家搖手機證明是本人，我怎麼搖？</span></a></li><li><a href="/ghostwritten/claude-code-voice-call-no-chinese-approve-by-hand/"><span class="side-row__meta">17DEC26 · <span>代筆</span></span><span class="side-row__title">Claude Code 能跟你通話了，聽寫列出的 20 種語言裡沒有中文，核准也還是要用手按</span></a></li><li><a href="/cultural-insights/maeda-yanaginagi-she-is-legend-same-song-story-gone/"><span class="side-row__meta">16DEC26 · <span>文化觀察</span></span><span class="side-row__title">同一首歌換人唱，故事就不見了：麻枝准寫給やなぎなぎ的歌，換成 She is Legend 唱之後</span></a></li></ol>
           </section>
         </div>
-        <nav id="post-toc" class="aside-toc" aria-labelledby="toc-label" data-prerendered="true"><h2 class="label" id="toc-label">CONTENTS <span>本文目錄</span></h2><ol class="toc-list"><li><a href="#section-1">3CC 卡在哪裡</a></li><li><a href="#section-2">加組合，還要補路線表</a></li><li><a href="#section-3">前四次都沒服務</a></li><li><a href="#section-4">數據機自己說了什麼</a></li><li><a href="#section-5">還沒證實的</a></li><li><a href="#section-6">我不是第一個</a></li><li><a href="#section-7">不接電腦的版本</a></li></ol></nav>
+        <nav id="post-toc" class="aside-toc" aria-labelledby="toc-label" data-prerendered="true"><h2 class="label" id="toc-label">CONTENTS <span>本文目錄</span></h2><ol class="toc-list"><li><a href="#section-1">3CC 卡在哪裡</a></li><li><a href="#section-2">加組合，還要補路線表</a></li><li><a href="#section-3">前四次都沒服務</a></li><li><a href="#section-4">數據機自己說了什麼</a></li><li><a href="#section-5">還沒證實的</a></li><li><a href="#section-6">我不是第一個</a></li><li><a href="#section-7">不接電腦的版本</a></li><li><a href="#section-8">後來連台灣大的 700 也收到了，只有下載</a></li></ol></nav>
       </div>
     </aside>
 
