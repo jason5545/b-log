@@ -228,13 +228,14 @@
     <article class="post" id="post-article" data-category-theme="tech-analysis">
       <nav class="crumb" aria-label="麵包屑"><a href="../../">HOME</a> › <span id="breadcrumb-current"><a href="/?category=%E6%8A%80%E8%A1%93%E5%88%86%E6%9E%90">技術分析</a></span></nav>
       <div id="post-accent" class="post__accent" aria-hidden="true" style="--post-accent:#1f7a8c"></div>
-      <p id="post-meta" class="meta">10DEC26 · 技術分析 · 6 MIN · JASON CHIEN</p>
+      <p id="post-meta" class="meta">10DEC26 · 技術分析 · 8 MIN · JASON CHIEN</p>
       <p id="post-catline" class="catline" hidden></p>
       <h1 id="post-title" class="post__title">我跟賣家說陸版一加的 B28「缺一半」，實測後要改口：台灣大的 700 整塊收不到，遠傳的全收得到</h1>
       <figure id="post-hero" class="post__cover" style="--cover-w: 1600; --cover-h: 900"><img class="post__cover-img" src="/content/img/2026/oneplus-13-china-b28-taiwan-mobile-700-cover.webp" srcset="/content/img/2026/oneplus-13-china-b28-taiwan-mobile-700-cover-480w.webp 480w, /content/img/2026/oneplus-13-china-b28-taiwan-mobile-700-cover-828w.webp 828w, /content/img/2026/oneplus-13-china-b28-taiwan-mobile-700-cover-1200w.webp 1200w" sizes="(max-width: 400px) min(calc(100vw - 32px), 50vh * 1.7778), (max-width: 800px) min(92vw, 50vh * 1.7778), (max-width: 1099px) min(736px, 50vh * 1.7778), (max-width: 1439px) min(calc(100vw - 440px), 873px, 50vh * 1.7778), min(calc(90.78vw - 434px), 50vh * 1.7778)" width="1600" height="900" alt="" aria-hidden="true" fetchpriority="high" decoding="async"></figure>
       <div id="post-content" class="post__body article-body" data-prerendered="true"><p>11 月 23 日，我跟一位網友買了一支二手的陸版一加 13，型號 PJZ110，24G RAM 加 1TB。前任主人當初照網路上的教學刷成國際版，之後就一直停在同一版：CPH2653_15.0.0.831(EX01)，OxygenOS 15，安全性更新是 2025 年 6 月 1 日。他以為「13 刷機後都不能更新」，前一陣子還到處問過，「大家都說不行，我就放棄了」，連淘寶的店家也說沒辦法。最後他決定把這支賣掉，自己改用朋友從廣州帶回來的陸版一加 15。</p>
 <p>12 月 1 日，我把這支升到最新版，順便跟他說一聲。他說換了 15 之後，「15 收不到台哥大」，改用遠傳，覺得「還可以但速度不快」。我當時回了他兩件事：陸版的 B28「缺一半」，還有「換遠傳沒有用啊！你這種情況只能選中華」。</p>
 <p>後來我把規格和臺灣 700 MHz 的切法查清楚，也在自己這支上實測過，才知道這兩句要修正。叫他用中華，結論是對的；說遠傳沒用，是我講錯了。</p>
+<p>（12 月 17 日又有新的結果：改過 RF card 之後，這支收得到台灣大的 700，只有下載，不能上傳。過程補在〈後來收到了，只有下載〉那一節。）</p>
 <h2 id="section-1">陸版只有 B28A</h2>
 <p>一加中國官網的規格頁，<a href="https://www.oneplus.com/cn/13/specs">13</a> 寫的是 LTE FDD 1/3/4/5/7/8/18/19/20/26/28A/66，5G 有 n28A；<a href="https://www.oneplus.com/cn/15/specs">15</a> 一樣是 28A 和 n28A。<a href="https://www.oneplus.com/global/13/specs">國際版 13</a> 寫的是完整的 B28，另外還多了 B2/12/13/17/25/30/32/71。</p>
 <p>B28A 只涵蓋 B28 的下半段：上行 703–733 MHz，下行 758–788 MHz。臺灣的 700 MHz 是上行 703–748、下行 758–803，切成四個區塊，現在分在兩家業者手上：</p>
@@ -261,18 +262,18 @@
 </tr>
 <tr>
 <td>A3</td>
-<td>723–733</td>
-<td>遠傳（原國碁）</td>
+<td>723–728</td>
+<td>遠傳</td>
 <td>收得到</td>
 </tr>
 <tr>
 <td>A4</td>
-<td>733–748</td>
+<td>728–748</td>
 <td>台灣大</td>
-<td>收不到</td>
+<td>收不到（只有最前面 5 MHz 在範圍內）</td>
 </tr>
 </tbody></table>
-<p>A1 到 A3 是遠傳，全部落在 B28A 裡；A4 是台灣大，剛好在 B28A 外面。Mobile01 今年 2 月那篇〈台灣大哥大怎麼挑陸機頻段〉也是這樣寫：B28A 和 B28B 的差別，不是速度剩一半，是那個頻段完全收不到訊號。</p>
+<p>A1 到 A3 是遠傳，全部落在 B28A 裡；A4 是台灣大，20 MHz 裡有 15 MHz 在 B28A 外面。Mobile01 今年 2 月那篇〈台灣大哥大怎麼挑陸機頻段〉也是這樣寫：B28A 和 B28B 的差別，不是速度剩一半，是那個頻段完全收不到訊號。</p>
 <p>所以「缺一半」這個說法要改。只看頻寬，B28A 少的是 45 MHz 裡的 15 MHz，連一半都不到。對個別業者來說，它是全有或全無：台灣大的 700 整塊收不到，遠傳的 700 一點都沒少。</p>
 <h2 id="section-2">我錯在遠傳，中華和台灣大是對的</h2>
 <p>照這張表，賣家換到遠傳，700 這一段陸版完全收得到。我跟他說換遠傳沒有用，這半句是錯的。他覺得遠傳不快，原因我手上沒有資料可以判斷，所以這裡不猜。</p>
@@ -310,7 +311,40 @@
 <h2 id="section-4">改頻段救不回這一段</h2>
 <p>XDA 上有人整理出一套不用 root 的方法，解除軟體依地區設的頻段限制，作者後來補充，有使用者回報一加 13 也能用。它解開的只是軟體這一層，上限還是射頻硬體支援的頻段。作者自己的例子是陸版 15 在法國原本用不了 B28，改完就可以。</p>
 <p>我這支的頻段偏好本來就幾乎全開，軟體允許的範圍已經等於硬體，那套方法在這支上加不出新頻段。我推論它也救不了台灣大的 700：上限是硬體，規格和這次的實測都指向硬體只有 28A。</p>
-<h2 id="section-5">我說要有覺悟，但原廠也有問題</h2>
+<h2 id="section-5">後來收到了，只有下載</h2>
+<p>上面那次鎖頻，台灣大的部分不能算數。12 月 17 日我回頭查，才發現數據機裡有一筆設定，把 B28 的搜尋範圍限在 28A。它來自我 11 月 26 日裝的訊號修復模組，陸版刷成國際版之後靠它修訊號。所以 12 月 4 日只開 B28 的時候，手機沒有去找台灣大的 700（頻點 9560），掛不上是當然的，證明不了硬體。覆蓋倒是確認了一個地方：我家的 5G 網卡 IK512 只開 B28，十秒內就掛上 9560。</p>
+<p>前面那張表的 A3、A4 也改過。我原本寫台灣大是 733–748，照<a href="https://github.com/aizhen-93/Telecom/blob/main/SpectrumInfo466_v1/spectrum/allocation_table.html">頻譜核配表</a>，它現在用的是上行 728–748、下行 783–803，一整塊 20 MHz。最前面的 5 MHz 落在 28A 裡，但整個載波要有 28B 才收得完整。</p>
+<p>拿掉那筆限制還不夠，這支用的 RF card（編號 0542）只有 28A 的設定。同一份韌體裡的 0543，射頻晶片跟它完全相同，28A、28B 都有，從頻段看很可能是印度版的卡。我把 0543 的 28B 設定搬進來。28B 沒有校正資料，數據機會當機，所以先複製這支自己 28A 的校正來用。重開機之後，手機真的停在 9560 上，有訊號格，卻沒有服務。拿遠傳對照：</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>台灣大 9560</th>
+<th>遠傳 9310</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>主天線</td>
+<td>−128.7 dBm，等於沒收到</td>
+<td>−85.8 dBm</td>
+</tr>
+<tr>
+<td>另一支天線</td>
+<td>−97.2 dBm</td>
+<td>−84.6 dBm</td>
+</tr>
+<tr>
+<td>手機發出的連線請求</td>
+<td>86 次，基地台都沒有回應</td>
+<td>26 次，每次都是第一下就有回應</td>
+</tr>
+</tbody></table>
+<p>既然傳不出去，就別讓它負責上傳。載波聚合的時候，輔助載波可以只管下載，上傳走主載波。我把 9560 寫進數據機的黑名單，只開 B28 時手機會跳過它，台灣大照樣把它配成輔助載波。主載波 B1，加上 B7 和 9560，兩次 90 MB 的下載跑到 62 和 64 Mbps，其中 52 MB 是 9560 送來的。原廠的 0542 沒有任何一組含 B28 的 CA，這一組是後來加進去的。</p>
+<p>主天線收不到的問題，也找到路可以繞。B20 的下行是 791–821 MHz，跟 9560 重疊 12 MHz，而陸版本來就有 B20。我讓 9560 借用 B20 的接收埠，新舊設定交替各量兩次，主天線從 −132、−134 dBm 變成 −101、−102 dBm，跟另一支天線差不多。同樣大小的無線資源，9560 送到的資料多了大約九成。整體下載平均只從 63 變成 68 Mbps，而且各次測試的範圍重疊，不能說有變快。</p>
+<p>上傳就沒辦法了。<a href="https://www.youtube.com/watch?v=wJgNwn2YnHM&t=250s">一支拆解影片</a>拍到陸版 13 拆掉屏蔽罩的射頻板，低頻模組旁邊有兩組空的焊墊，大小和排列都像雙工器；美版同樣的位置看起來有零件，只是那張照片很糊。焊墊上沒有標示，我不能確定哪一組是 28B，但很可能就是這顆沒焊。少一顆零件，改設定補不回來。</p>
+<p>所以標題那句要再補一次：沒改過的陸版，照規格還是收不到台灣大的 700；改過之後收得到，只能拿來輔助下載。這套做法收進了 RFCard Studio 1.4.4，需要 root，目前只在我這支 13 上實測過。陸版 15 的 28B 和 B20 走的是同一組晶片，App 也會套用，但我手上沒有 15，賣家換的那支能不能這樣收，我還不知道。</p>
+<p><a href="https://github.com/jason5545/rfcard-studio">https://github.com/jason5545/rfcard-studio</a></p>
+<h2 id="section-6">我說要有覺悟，但原廠也有問題</h2>
 <p>那天我跟他說：「您當初應該是找人協助才對，比賣掉是更好的選擇。」聊天時我也講過：「所以啊，買一加都是要會玩」「在我的認知裡面，選這個牌子，都是要有點覺悟的」。理論上，在臺灣弄一加，需要有點玩機能力，例如我。</p>
 <p>可是他不是亂買。他從 1+7 開始用，這支是他第三支一加，選它的理由是「少見、帥、也沒這麼貴」。他記得的一加，還是號稱最乾淨的 Android 那個年代。一加以前給人的印象是可以自己玩，到了這幾代，陸版要跨刷，刷完不能直接更新，還缺頻段。一般人照著以前的印象買，就會卡在這裡。</p>
 <p>這種情況實在是有夠尷尬。碰到這種我也匪夷所思，原廠也有問題才對吧？</p>
@@ -333,7 +367,7 @@
             <ol id="latest-sidebar" class="side-list" data-prerendered="true"><li><a href="/cultural-insights/bank-shake-phone-verification-how-do-i-shake/"><span class="side-row__meta">17DEC26 · <span>文化觀察</span></span><span class="side-row__title">銀行要大家搖手機證明是本人，我怎麼搖？</span></a></li><li><a href="/ghostwritten/claude-code-voice-call-no-chinese-approve-by-hand/"><span class="side-row__meta">17DEC26 · <span>代筆</span></span><span class="side-row__title">Claude Code 能跟你通話了，聽寫列出的 20 種語言裡沒有中文，核准也還是要用手按</span></a></li><li><a href="/cultural-insights/maeda-yanaginagi-she-is-legend-same-song-story-gone/"><span class="side-row__meta">16DEC26 · <span>文化觀察</span></span><span class="side-row__title">同一首歌換人唱，故事就不見了：麻枝准寫給やなぎなぎ的歌，換成 She is Legend 唱之後</span></a></li></ol>
           </section>
         </div>
-        <nav id="post-toc" class="aside-toc" aria-labelledby="toc-label" data-prerendered="true"><h2 class="label" id="toc-label">CONTENTS <span>本文目錄</span></h2><ol class="toc-list"><li><a href="#section-1">陸版只有 B28A</a></li><li><a href="#section-2">我錯在遠傳，中華和台灣大是對的</a></li><li><a href="#section-3">實測：只開 B28，台灣大就掛不上</a></li><li><a href="#section-4">改頻段救不回這一段</a></li><li><a href="#section-5">我說要有覺悟，但原廠也有問題</a></li></ol></nav>
+        <nav id="post-toc" class="aside-toc" aria-labelledby="toc-label" data-prerendered="true"><h2 class="label" id="toc-label">CONTENTS <span>本文目錄</span></h2><ol class="toc-list"><li><a href="#section-1">陸版只有 B28A</a></li><li><a href="#section-2">我錯在遠傳，中華和台灣大是對的</a></li><li><a href="#section-3">實測：只開 B28，台灣大就掛不上</a></li><li><a href="#section-4">改頻段救不回這一段</a></li><li><a href="#section-5">後來收到了，只有下載</a></li><li><a href="#section-6">我說要有覺悟，但原廠也有問題</a></li></ol></nav>
       </div>
     </aside>
 
