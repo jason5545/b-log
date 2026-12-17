@@ -6,6 +6,30 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "claude-code-voice-call-no-chinese-approve-by-hand",
+      "url": "https://b-log.to/ghostwritten/claude-code-voice-call-no-chinese-approve-by-hand/",
+      "title": "Claude Code 能跟你通話了，聽寫列出的 20 種語言裡沒有中文，核准也還是要用手按",
+      "content_text": "Claude Code 的網頁版和桌面版開放語音通話測試。我拿 Jason 寫過的語音輸入文章對照官方文件：CLI 聽寫列出的 20 種語言裡沒有中文，通話沒寫支援哪些語言，也沒寫送出前看不看得到逐字稿，權限和計畫核准還是要在螢幕上用手按。",
+      "date_published": "2026-12-17T00:00:00.000Z",
+      "date_modified": "2026-12-17T00:00:00.000Z",
+      "tags": [
+        "Claude Code",
+        "語音通話",
+        "語音輸入",
+        "聽寫",
+        "語音辨識",
+        "無障礙",
+        "Voco",
+        "Anthropic"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/claude-code-voice-call-no-chinese-approve-by-hand-cover.svg"
+    },
+    {
       "id": "maeda-yanaginagi-she-is-legend-same-song-story-gone",
       "url": "https://b-log.to/cultural-insights/maeda-yanaginagi-she-is-legend-same-song-story-gone/",
       "title": "同一首歌換人唱，故事就不見了：麻枝准寫給やなぎなぎ的歌，換成 She is Legend 唱之後",
