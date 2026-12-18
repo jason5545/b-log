@@ -2241,6 +2241,13 @@
       "postUrl": "https://b-log.to/cultural-insights/bank-shake-phone-verification-how-do-i-shake/",
       "facebookPostId": "1026818047191304_122122348629290922",
       "publishedAt": "2026-12-17T04:18:48.002Z"
+    },
+    "mistral-5-nano-open-weight-h100-and-maas-gate": {
+      "status": "published",
+      "title": "Mistral 5 把 95B 塞進一張 H100，權重開放了，但先擋掉代管商，也還沒輪到個人電腦",
+      "postUrl": "https://b-log.to/ghostwritten/mistral-5-nano-open-weight-h100-and-maas-gate/",
+      "facebookPostId": "1026818047191304_122122417545290922",
+      "publishedAt": "2026-12-18T00:12:30.011Z"
     }
   }
 }
