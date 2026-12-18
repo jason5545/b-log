@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#181715"/>
+  <!-- Subtle architectural grid in background -->
+  <g stroke="#262420" stroke-width="1">
+    <line x1="0" y1="225" x2="1600" y2="225"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="675" x2="1600" y2="675"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+  </g>
+
+  <!-- Safe zone: x 200..1400, y 164..736 -->
+  <!-- Left: Datacenter single-card rack chassis (H100 / Blackwell) holding dense 95B MoE grid -->
+  <rect x="240" y="210" width="460" height="480" rx="14" fill="#23211e" stroke="#4a453e" stroke-width="3"/>
+  <!-- Heat sink fins along top & bottom inside chassis -->
+  <g fill="#35312c">
+    <rect x="268" y="232" width="404" height="14" rx="3"/>
+    <rect x="268" y="654" width="404" height="14" rx="3"/>
+  </g>
+  <!-- Dense MoE expert blocks (active experts highlighted in warm terracotta #c4622d and amber #e39b4f) -->
+  <g>
+    <!-- 6x6 matrix of expert blocks inside x 285..655, y 275..625 -->
+    <rect x="285" y="275" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="348" y="275" width="52" height="48" rx="5" fill="#c4622d"/>
+    <rect x="411" y="275" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="474" y="275" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="537" y="275" width="52" height="48" rx="5" fill="#e39b4f"/>
+    <rect x="600" y="275" width="52" height="48" rx="5" fill="#322f2a"/>
+
+    <rect x="285" y="335" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="348" y="335" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="411" y="335" width="52" height="48" rx="5" fill="#c4622d"/>
+    <rect x="474" y="335" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="537" y="335" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="600" y="335" width="52" height="48" rx="5" fill="#c4622d"/>
+
+    <rect x="285" y="395" width="52" height="48" rx="5" fill="#e39b4f"/>
+    <rect x="348" y="395" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="411" y="395" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="474" y="395" width="52" height="48" rx="5" fill="#c4622d"/>
+    <rect x="537" y="395" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="600" y="395" width="52" height="48" rx="5" fill="#322f2a"/>
+
+    <rect x="285" y="455" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="348" y="455" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="411" y="455" width="52" height="48" rx="5" fill="#e39b4f"/>
+    <rect x="474" y="455" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="537" y="455" width="52" height="48" rx="5" fill="#c4622d"/>
+    <rect x="600" y="455" width="52" height="48" rx="5" fill="#322f2a"/>
+
+    <rect x="285" y="515" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="348" y="515" width="52" height="48" rx="5" fill="#c4622d"/>
+    <rect x="411" y="515" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="474" y="515" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="537" y="515" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="600" y="515" width="52" height="48" rx="5" fill="#e39b4f"/>
+
+    <rect x="285" y="575" width="52" height="48" rx="5" fill="#c4622d"/>
+    <rect x="348" y="575" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="411" y="575" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="474" y="575" width="52" height="48" rx="5" fill="#e39b4f"/>
+    <rect x="537" y="575" width="52" height="48" rx="5" fill="#322f2a"/>
+    <rect x="600" y="575" width="52" height="48" rx="5" fill="#322f2a"/>
+  </g>
+
+  <!-- Connecting signal lines trying to leave the chassis toward the right -->
+  <g stroke="#c4622d" stroke-width="4" fill="none">
+    <path d="M 700 340 L 845 340"/>
+    <path d="M 700 560 L 845 560"/>
+  </g>
+
+  <!-- Center: Two vertical mechanical gates (Hardware gate + License/MaaS gate) -->
+  <rect x="845" y="210" width="22" height="480" rx="4" fill="#c4622d"/>
+  <rect x="905" y="210" width="22" height="480" rx="4" fill="#e39b4f"/>
+  <!-- Lock notches on the two gates -->
+  <rect x="838" y="324" width="36" height="32" rx="4" fill="#f2ebe1"/>
+  <rect x="898" y="544" width="36" height="32" rx="4" fill="#f2ebe1"/>
+
+  <!-- Dashed blocked continuation lines beyond the gates -->
+  <g stroke="#5c564e" stroke-width="3" stroke-dasharray="10 10" fill="none">
+    <path d="M 935 340 L 1055 340"/>
+    <path d="M 935 560 L 1055 560"/>
+  </g>
+
+  <!-- Top-right: Personal laptop silhouette (waiting outside hardware gate) -->
+  <g transform="translate(1065, 245)">
+    <rect x="18" y="0" width="234" height="148" rx="10" fill="#23211e" stroke="#6b645b" stroke-width="3"/>
+    <rect x="34" y="16" width="202" height="116" rx="4" fill="#1b1917"/>
+    <path d="M 0 156 L 270 156 L 256 172 L 14 172 Z" fill="#4a453e"/>
+    <!-- Empty slot outline inside laptop screen -->
+    <rect x="90" y="48" width="90" height="52" rx="5" fill="none" stroke="#6b645b" stroke-width="2" stroke-dasharray="6 6"/>
+  </g>
+
+  <!-- Bottom-right: Third-party MaaS multi-node API cluster (waiting outside license gate) -->
+  <g transform="translate(1065, 485)">
+    <circle cx="52" cy="75" r="26" fill="#23211e" stroke="#6b645b" stroke-width="3"/>
+    <circle cx="152" cy="34" r="22" fill="#23211e" stroke="#6b645b" stroke-width="3"/>
+    <circle cx="152" cy="116" r="22" fill="#23211e" stroke="#6b645b" stroke-width="3"/>
+    <circle cx="242" cy="75" r="24" fill="#23211e" stroke="#6b645b" stroke-width="3"/>
+    <g stroke="#5c564e" stroke-width="2.5">
+      <line x1="76" y1="64" x2="131" y2="42"/>
+      <line x1="76" y1="86" x2="131" y2="108"/>
+      <line x1="172" y1="43" x2="220" y2="65"/>
+      <line x1="172" y1="107" x2="220" y2="85"/>
+    </g>
+  </g>
+</svg>

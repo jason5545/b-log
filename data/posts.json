@@ -1,5 +1,28 @@
 [
   {
+    "slug": "mistral-5-nano-open-weight-h100-and-maas-gate",
+    "title": "Mistral 5 把 95B 塞進一張 H100，權重開放了，但先擋掉代管商，也還沒輪到個人電腦",
+    "summary": "Mistral 與 NVIDIA 發表 Mistral 5 Nano 和 Flash，把 95B 的 Nano 說成三年前 Mistral 7B 的繼承者。但翻開授權條款和 GitHub 實作，這版修改版 MIT 擋掉了第三方模型代管商和年營收 10 億美元以上企業，參考引擎也只先支援 NVIDIA Hopper 與 Blackwell，還沒輪到一般人的電腦。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-18T00:00:00Z",
+    "tags": [
+      "Mistral 5",
+      "NemoChonk",
+      "開放權重",
+      "本機模型",
+      "MoE",
+      "MXFP4",
+      "MTP",
+      "NVIDIA",
+      "授權條款",
+      "vLLM"
+    ],
+    "coverImage": "/content/img/2026/mistral-5-nano-open-weight-h100-and-maas-gate-cover.svg",
+    "accentColor": "#c4622d",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "bank-shake-phone-verification-how-do-i-shake",
     "title": "銀行要大家搖手機證明是本人，我怎麼搖？",
     "summary": "Richart 因為我自己寫的輔助工具，不讓我的手機登入。簡訊驗證碼退場後，銀行又要大家搖手機證明是本人，一銀有些交易連用了指紋都還是要搖。一關叫我關掉輔助工具，一關叫我把手機拿起來搖，我向台新反映，也向金管會陳情了。",
