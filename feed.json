@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "pmdg-747-100-virtual-crew-700-circuit-breakers",
+      "url": "https://b-log.to/ghostwritten/pmdg-747-100-virtual-crew-700-circuit-breakers/",
+      "title": "PMDG 的 747 先出 1969 年的三人座 747-100，近 700 顆斷路器旁邊配了會接手的虛擬組員",
+      "content_text": "PMDG 在 12 月 18 日公布 MSFS 2024 的 747 產品線，第一架登場的是 1969 年的三人座 747-100，之後才是 747-400。他們把近 700 顆斷路器與 INS 飄移做滿，同時把參考 DCS Jester 的虛擬副駕駛與飛航工程師做進飛機裡，讓玩家中途自己決定把哪個座位交出去。",
+      "date_published": "2026-12-19T00:00:00.000Z",
+      "date_modified": "2026-12-19T00:00:00.000Z",
+      "tags": [
+        "PMDG",
+        "747-100",
+        "MSFS 2024",
+        "飛行模擬",
+        "虛擬組員",
+        "Jester",
+        "DCS",
+        "INS",
+        "FMS",
+        "Safety Pilot"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/pmdg-747-100-virtual-crew-700-circuit-breakers-cover.svg"
+    },
+    {
       "id": "mistral-5-nano-open-weight-h100-and-maas-gate",
       "url": "https://b-log.to/ghostwritten/mistral-5-nano-open-weight-h100-and-maas-gate/",
       "title": "Mistral 5 把 95B 塞進一張 H100，權重開放了，但先擋掉代管商，也還沒輪到個人電腦",
