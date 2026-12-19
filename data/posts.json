@@ -1,5 +1,28 @@
 [
   {
+    "slug": "pmdg-747-100-virtual-crew-700-circuit-breakers",
+    "title": "PMDG 的 747 先出 1969 年的三人座 747-100，近 700 顆斷路器旁邊配了會接手的虛擬組員",
+    "summary": "PMDG 在 12 月 18 日公布 MSFS 2024 的 747 產品線，第一架登場的是 1969 年的三人座 747-100，之後才是 747-400。他們把近 700 顆斷路器與 INS 飄移做滿，同時把參考 DCS Jester 的虛擬副駕駛與飛航工程師做進飛機裡，讓玩家中途自己決定把哪個座位交出去。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-19T00:00:00Z",
+    "tags": [
+      "PMDG",
+      "747-100",
+      "MSFS 2024",
+      "飛行模擬",
+      "虛擬組員",
+      "Jester",
+      "DCS",
+      "INS",
+      "FMS",
+      "Safety Pilot"
+    ],
+    "coverImage": "/content/img/2026/pmdg-747-100-virtual-crew-700-circuit-breakers-cover.svg",
+    "accentColor": "#2d5a7b",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "mistral-5-nano-open-weight-h100-and-maas-gate",
     "title": "Mistral 5 把 95B 塞進一張 H100，權重開放了，但先擋掉代管商，也還沒輪到個人電腦",
     "summary": "Mistral 與 NVIDIA 發表 Mistral 5 Nano 和 Flash，把 95B 的 Nano 說成三年前 Mistral 7B 的繼承者。但翻開授權條款和 GitHub 實作，這版修改版 MIT 擋掉了第三方模型代管商和年營收 10 億美元以上企業，參考引擎也只先支援 NVIDIA Hopper 與 Blackwell，還沒輪到一般人的電腦。",

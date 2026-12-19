@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect x="0" y="0" width="1600" height="900" fill="#14202b"/>
+  <!-- Subtle cockpit floor grid inside background -->
+  <g stroke="#1d2e3d" stroke-width="1.5">
+    <line x1="0" y1="150" x2="1600" y2="150"/>
+    <line x1="0" y1="300" x2="1600" y2="300"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="600" x2="1600" y2="600"/>
+    <line x1="0" y1="750" x2="1600" y2="750"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1000" y1="0" x2="1000" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+  </g>
+
+  <!-- Main subject inside safe area (x 200-1400, y 164-736) -->
+  <!-- Left: Classic 3-crew 747-100 flight deck schematic -->
+  <path d="M 330 690 L 330 340 Q 330 205 645 195 Q 960 205 960 340 L 960 690 Z" fill="#1a2a38" stroke="#39688c" stroke-width="3"/>
+
+  <!-- Forward glareshield & analog instrument arc -->
+  <path d="M 385 335 Q 645 245 905 335 L 885 380 Q 645 300 405 380 Z" fill="#223647" stroke="#5386ad" stroke-width="2.5"/>
+  <!-- Analog gauges along forward panel -->
+  <g fill="#14202b" stroke="#6fa3c7" stroke-width="2">
+    <circle cx="465" cy="336" r="14"/><line x1="465" y1="336" x2="473" y2="328" stroke="#d99b38" stroke-width="2"/>
+    <circle cx="515" cy="320" r="14"/><line x1="515" y1="320" x2="524" y2="316" stroke="#e6edf3" stroke-width="2"/>
+    <circle cx="565" cy="310" r="14"/><line x1="565" y1="310" x2="565" y2="299" stroke="#e6edf3" stroke-width="2"/>
+    <circle cx="645" cy="304" r="16"/><line x1="645" y1="304" x2="656" y2="296" stroke="#d99b38" stroke-width="2.5"/>
+    <circle cx="725" cy="310" r="14"/><line x1="725" y1="310" x2="718" y2="300" stroke="#6fa3c7" stroke-width="2"/>
+    <circle cx="775" cy="320" r="14"/><line x1="775" y1="320" x2="784" y2="314" stroke="#6fa3c7" stroke-width="2"/>
+    <circle cx="825" cy="336" r="14"/><line x1="825" y1="336" x2="816" y2="329" stroke="#6fa3c7" stroke-width="2"/>
+  </g>
+
+  <!-- Center throttle pedestal (4 throttles for 747!) -->
+  <rect x="605" y="388" width="80" height="150" rx="8" fill="#203242" stroke="#457599" stroke-width="2"/>
+  <g fill="#d99b38">
+    <rect x="619" y="422" width="10" height="42" rx="3"/>
+    <rect x="634" y="416" width="10" height="48" rx="3"/>
+    <rect x="649" y="416" width="10" height="48" rx="3"/>
+    <rect x="664" y="422" width="10" height="42" rx="3"/>
+  </g>
+  <rect x="617" y="492" width="56" height="28" rx="4" fill="#14202b" stroke="#5386ad" stroke-width="1.5"/>
+
+  <!-- Handoff connection arcs from Captain seat to FO & FE -->
+  <path d="M 525 462 Q 645 395 765 462" fill="none" stroke="#d99b38" stroke-width="3" stroke-dasharray="10 8"/>
+  <path d="M 525 510 Q 640 585 752 605" fill="none" stroke="#6fa3c7" stroke-width="3" stroke-dasharray="10 8"/>
+
+  <!-- Seat 1: Captain (left, active human pilot - warm amber) -->
+  <g>
+    <circle cx="478" cy="482" r="56" fill="#2b271f" stroke="#d99b38" stroke-width="3.5"/>
+    <rect x="444" y="458" width="68" height="46" rx="12" fill="#d99b38"/>
+    <rect x="454" y="508" width="48" height="16" rx="6" fill="#a87625"/>
+    <!-- Yoke -->
+    <path d="M 448 416 L 448 402 L 508 402 L 508 416" fill="none" stroke="#f4c873" stroke-width="4" stroke-linecap="round"/>
+    <line x1="478" y1="402" x2="478" y2="386" stroke="#f4c873" stroke-width="4"/>
+  </g>
+
+  <!-- Seat 2: First Officer (right, virtual crew - steel blue) -->
+  <g>
+    <circle cx="812" cy="482" r="56" fill="#1b3042" stroke="#6fa3c7" stroke-width="3.5"/>
+    <rect x="778" y="458" width="68" height="46" rx="12" fill="#2d5a7b" stroke="#89b9db" stroke-width="2"/>
+    <rect x="788" y="508" width="48" height="16" rx="6" fill="#22445e"/>
+    <!-- Yoke -->
+    <path d="M 782 416 L 782 402 L 842 402 L 842 416" fill="none" stroke="#89b9db" stroke-width="4" stroke-linecap="round"/>
+    <line x1="812" y1="402" x2="812" y2="386" stroke="#89b9db" stroke-width="4"/>
+  </g>
+
+  <!-- Seat 3: Flight Engineer (aft right, sideways facing right panel - virtual crew) -->
+  <g>
+    <circle cx="812" cy="616" r="52" fill="#1b3042" stroke="#6fa3c7" stroke-width="3.5"/>
+    <!-- Rotated sideways facing right -->
+    <rect x="794" y="584" width="42" height="64" rx="10" fill="#2d5a7b" stroke="#89b9db" stroke-width="2"/>
+    <rect x="774" y="594" width="16" height="44" rx="6" fill="#22445e"/>
+    <!-- Sideways FE panel bar inside cockpit wall -->
+    <rect x="912" y="544" width="26" height="132" rx="5" fill="#223647" stroke="#6fa3c7" stroke-width="2"/>
+    <circle cx="925" cy="568" r="5" fill="#d99b38"/>
+    <circle cx="925" cy="592" r="5" fill="#6fa3c7"/>
+    <circle cx="925" cy="616" r="5" fill="#6fa3c7"/>
+    <circle cx="925" cy="640" r="5" fill="#6fa3c7"/>
+    <circle cx="925" cy="658" r="5" fill="#d99b38"/>
+  </g>
+
+  <!-- Right: Circuit Breaker Panel Wall (representing the ~700 pullable breakers) -->
+  <rect x="1048" y="216" width="242" height="468" rx="14" fill="#1a2a38" stroke="#39688c" stroke-width="3"/>
+  <rect x="1066" y="234" width="206" height="432" rx="8" fill="#14202b" stroke="#2c4b63" stroke-width="1.5"/>
+  <circle cx="1095" cy="262" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="262" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="262" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="262" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="262" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="296" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="296" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="296" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="296" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="296" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="330" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="330" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="330" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="330" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="330" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="364" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="364" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="364" r="8" fill="#d99b38" stroke="#f4c873" stroke-width="2"/>
+  <circle cx="1203" cy="364" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="364" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="398" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="398" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="398" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="398" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="398" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="432" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="432" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="432" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="432" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="432" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="466" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="466" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="466" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="466" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="466" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="500" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="500" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="500" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="500" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="500" r="8" fill="#d99b38" stroke="#f4c873" stroke-width="2"/>
+  <circle cx="1095" cy="534" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="534" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="534" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="534" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="534" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="568" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="568" r="8" fill="#d99b38" stroke="#f4c873" stroke-width="2"/>
+  <circle cx="1167" cy="568" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="568" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="568" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="602" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="602" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="602" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="602" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="602" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1095" cy="636" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1131" cy="636" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1167" cy="636" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1203" cy="636" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+  <circle cx="1239" cy="636" r="6.5" fill="#2d5a7b" stroke="#4c80a8" stroke-width="2"/>
+
+  <!-- Connector link between Flight Engineer wall and Circuit Breaker Panel -->
+  <line x1="960" y1="610" x2="1048" y2="610" stroke="#6fa3c7" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <circle cx="960" cy="610" r="5" fill="#6fa3c7"/>
+  <circle cx="1048" cy="610" r="5" fill="#6fa3c7"/>
+</svg>
