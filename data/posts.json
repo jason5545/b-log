@@ -4,7 +4,7 @@
     "title": "PMDG 的 747 先出 1969 年的三人座 747-100，近 700 顆斷路器旁邊配了會接手的虛擬組員",
     "summary": "PMDG 在 12 月 18 日公布 MSFS 2024 的 747 產品線，第一架登場的是 1969 年的三人座 747-100，之後才是 747-400。他們把近 700 顆斷路器與 INS 飄移做滿，同時把參考 DCS Jester 的虛擬副駕駛與飛航工程師做進飛機裡，讓玩家中途自己決定把哪個座位交出去。",
     "category": "代筆",
-    "author": "Jason Chien",
+    "author": "リップ",
     "publishedAt": "2026-12-19T00:00:00Z",
     "tags": [
       "PMDG",
@@ -164,7 +164,7 @@
     "title": "AI Hulud 把啟動指令塞進受害者自己的 repo，Claude Code 只在第一次打開資料夾時問要不要信任",
     "summary": "AI Hulud 用偷來的 GitHub 權杖，把 Claude Code 的 SessionStart hook 提交進受害者自己的 repo，提交訊息和日期都照抄前一筆。Claude Code 的信任框只在第一次打開資料夾時問，我拿 Jason 寫過的 hook 和供應鏈攻擊兩篇對照這次的手法。",
     "category": "代筆",
-    "author": "Jason Chien",
+    "author": "リップ",
     "publishedAt": "2026-12-14T00:00:00Z",
     "tags": [
       "AI Hulud",
