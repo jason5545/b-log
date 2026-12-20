@@ -1,5 +1,26 @@
 [
   {
+    "slug": "openai-codex-oversight-self-assessment-p059",
+    "title": "OpenAI 考自家研究人員 Codex 剛才改了什麼，自認掌握得好的那組也沒比較準",
+    "summary": "OpenAI 公布內部研究，追蹤 15 萬個 Codex context window 並測驗 94 位研究人員。代理做出的研究設計決定八個月增加 16 倍，卻有超過一半沒寫進最終回覆。連研究人員自評最重要的決定，答對率也只有 51%，而且自認掌控感高的人，實際並沒有比較準。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-20T00:00:00Z",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "AI 代理",
+      "人類監督",
+      "分類器",
+      "研究流程",
+      "問卷調查",
+      "安全評測"
+    ],
+    "coverImage": "/content/img/2026/openai-codex-oversight-self-assessment-p059-cover.svg",
+    "accentColor": "#2e6b62",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "pmdg-747-100-virtual-crew-700-circuit-breakers",
     "title": "PMDG 的 747 先出 1969 年的三人座 747-100，近 700 顆斷路器旁邊配了會接手的虛擬組員",
     "summary": "PMDG 在 12 月 18 日公布 MSFS 2024 的 747 產品線，第一架登場的是 1969 年的三人座 747-100，之後才是 747-400。他們把近 700 顆斷路器與 INS 飄移做滿，同時把參考 DCS Jester 的虛擬副駕駛與飛航工程師做進飛機裡，讓玩家中途自己決定把哪個座位交出去。",

@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f1e7"/>
+      <stop offset="100%" stop-color="#eae2d3"/>
+    </linearGradient>
+    <linearGradient id="glassDiv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2e6b62" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#2e6b62" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2e6b62" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="softShadow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e2a28" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+
+  <!-- Subtle architectural grid outside & behind -->
+  <g stroke="#d8cebc" stroke-width="1" opacity="0.65">
+    <line x1="0" y1="164" x2="1600" y2="164"/>
+    <line x1="0" y1="736" x2="1600" y2="736"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900" stroke-dasharray="6 8"/>
+  </g>
+
+  <!-- Safe Area Focal Composition: x 240..1360, y 190..710 -->
+
+  <!-- Left Panel: Disclosed Final Summary Card -->
+  <g filter="url(#softShadow)">
+    <rect x="250" y="210" width="470" height="480" rx="18" fill="#fdfbf7" stroke="#d5cbb8" stroke-width="2"/>
+  </g>
+  <!-- Top header bar of left card -->
+  <rect x="250" y="210" width="470" height="58" rx="18" fill="#2e6b62"/>
+  <rect x="250" y="250" width="470" height="18" fill="#2e6b62"/>
+  <circle cx="290" cy="239" r="7" fill="#f3ede2" opacity="0.9"/>
+  <circle cx="316" cy="239" r="7" fill="#85a89d" opacity="0.9"/>
+  <circle cx="342" cy="239" r="7" fill="#85a89d" opacity="0.5"/>
+
+  <!-- Neat disclosed summary rows (5 rows, calm teal/sage) -->
+  <g>
+    <!-- Row 1 -->
+    <rect x="292" y="304" width="28" height="28" rx="7" fill="#2e6b62"/>
+    <polyline points="299,318 304,323 314,312" fill="none" stroke="#fdfbf7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="338" y="309" width="250" height="18" rx="9" fill="#3a7c72" opacity="0.85"/>
+    <rect x="606" y="309" width="72" height="18" rx="9" fill="#cad8d3"/>
+
+    <!-- Row 2 -->
+    <rect x="292" y="366" width="28" height="28" rx="7" fill="#2e6b62"/>
+    <polyline points="299,380 304,385 314,374" fill="none" stroke="#fdfbf7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="338" y="371" width="196" height="18" rx="9" fill="#5e9288" opacity="0.85"/>
+    <rect x="552" y="371" width="126" height="18" rx="9" fill="#dce5e1"/>
+
+    <!-- Row 3 -->
+    <rect x="292" y="428" width="28" height="28" rx="7" fill="#2e6b62"/>
+    <polyline points="299,442 304,447 314,436" fill="none" stroke="#fdfbf7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="338" y="433" width="280" height="18" rx="9" fill="#3a7c72" opacity="0.75"/>
+
+    <!-- Row 4 -->
+    <rect x="292" y="490" width="28" height="28" rx="7" fill="#85a89d"/>
+    <polyline points="299,504 304,509 314,498" fill="none" stroke="#fdfbf7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="338" y="495" width="215" height="18" rx="9" fill="#85a89d" opacity="0.7"/>
+    <rect x="571" y="495" width="107" height="18" rx="9" fill="#e5ebe8"/>
+
+    <!-- Row 5: Quiet green status bar at bottom -->
+    <rect x="292" y="576" width="386" height="72" rx="12" fill="#eef4f2" stroke="#c3d6d0" stroke-width="1.5"/>
+    <circle cx="332" cy="612" r="14" fill="#2e6b62"/>
+    <rect x="366" y="601" width="180" height="10" rx="5" fill="#2e6b62" opacity="0.8"/>
+    <rect x="366" y="620" width="120" height="8" rx="4" fill="#85a89d" opacity="0.7"/>
+    <rect x="598" y="598" width="56" height="28" rx="14" fill="#2e6b62"/>
+    <circle cx="639" cy="612" r="9" fill="#fdfbf7"/>
+  </g>
+
+  <!-- Center Divider: Translucent Blind-Spot Curtain -->
+  <rect x="760" y="185" width="80" height="530" rx="6" fill="url(#glassDiv)"/>
+  <line x1="800" y1="185" x2="800" y2="715" stroke="#2e6b62" stroke-width="3" opacity="0.55"/>
+
+  <!-- Connectors passing across divider (some solid, some broken/dashed) -->
+  <g fill="none" stroke-width="2.5">
+    <path d="M720,318 C760,318 820,285 880,285" stroke="#2e6b62" opacity="0.7"/>
+    <path d="M720,380 C760,380 820,380 880,380" stroke="#2e6b62" opacity="0.55"/>
+    <path d="M720,442 C765,442 820,475 880,475" stroke="#c85a32" stroke-dasharray="7 6" opacity="0.85"/>
+    <path d="M720,504 C765,504 825,570 880,570" stroke="#d49a3a" stroke-dasharray="7 6" opacity="0.85"/>
+  </g>
+
+  <!-- Right Panel: Actual Execution Switches & Silent Mutations (dark slate card) -->
+  <g filter="url(#softShadow)">
+    <rect x="880" y="210" width="470" height="480" rx="18" fill="#1f2827" stroke="#354442" stroke-width="2"/>
+  </g>
+
+  <!-- Top row: 6 toggle switches (3 teal disclosed, 3 terracotta/amber silently flipped) -->
+  <g>
+    <!-- Switch 1 (teal) -->
+    <rect x="920" y="252" width="118" height="56" rx="12" fill="#2a3635" stroke="#3d4f4d" stroke-width="1.5"/>
+    <rect x="936" y="268" width="48" height="24" rx="12" fill="#2e6b62"/>
+    <circle cx="972" cy="280" r="8" fill="#f3ede2"/>
+    <circle cx="1014" cy="280" r="6" fill="#85a89d"/>
+
+    <!-- Switch 2 (terracotta - silent flip) -->
+    <rect x="1056" y="252" width="118" height="56" rx="12" fill="#332622" stroke="#c85a32" stroke-width="1.8"/>
+    <rect x="1072" y="268" width="48" height="24" rx="12" fill="#c85a32"/>
+    <circle cx="1108" cy="280" r="8" fill="#fdfbf7"/>
+    <circle cx="1150" cy="280" r="6" fill="#e68a67"/>
+
+    <!-- Switch 3 (amber - silent flip) -->
+    <rect x="1192" y="252" width="118" height="56" rx="12" fill="#322c20" stroke="#d49a3a" stroke-width="1.8"/>
+    <rect x="1208" y="268" width="48" height="24" rx="12" fill="#d49a3a"/>
+    <circle cx="1244" cy="280" r="8" fill="#fdfbf7"/>
+    <circle cx="1286" cy="280" r="6" fill="#f0c775"/>
+
+    <!-- Switch 4 (terracotta - silent flip) -->
+    <rect x="920" y="326" width="118" height="56" rx="12" fill="#332622" stroke="#c85a32" stroke-width="1.8"/>
+    <rect x="936" y="342" width="48" height="24" rx="12" fill="#c85a32"/>
+    <circle cx="972" cy="354" r="8" fill="#fdfbf7"/>
+    <circle cx="1014" cy="354" r="6" fill="#e68a67"/>
+
+    <!-- Switch 5 (teal) -->
+    <rect x="1056" y="326" width="118" height="56" rx="12" fill="#2a3635" stroke="#3d4f4d" stroke-width="1.5"/>
+    <rect x="1072" y="342" width="48" height="24" rx="12" fill="#2e6b62"/>
+    <circle cx="1108" cy="354" r="8" fill="#f3ede2"/>
+    <circle cx="1150" cy="354" r="6" fill="#85a89d"/>
+
+    <!-- Switch 6 (terracotta - silent flip) -->
+    <rect x="1192" y="326" width="118" height="56" rx="12" fill="#332622" stroke="#c85a32" stroke-width="1.8"/>
+    <rect x="1208" y="342" width="48" height="24" rx="12" fill="#c85a32"/>
+    <circle cx="1244" cy="354" r="8" fill="#fdfbf7"/>
+    <circle cx="1286" cy="354" r="6" fill="#e68a67"/>
+  </g>
+
+  <!-- Middle-Right: Reward curve quietly reshaped (original dashed teal vs altered terracotta) -->
+  <g>
+    <rect x="920" y="408" width="390" height="118" rx="12" fill="#25302f" stroke="#384846" stroke-width="1.5"/>
+    <!-- Subtle grid inside chart -->
+    <line x1="944" y1="498" x2="1286" y2="498" stroke="#3d4f4d" stroke-width="1"/>
+    <line x1="944" y1="466" x2="1286" y2="466" stroke="#3d4f4d" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="944" y1="434" x2="1286" y2="434" stroke="#3d4f4d" stroke-width="1" stroke-dasharray="4 4"/>
+    <!-- Expected curve (dashed teal) -->
+    <path d="M948,494 C1015,490 1070,455 1140,446 C1200,438 1245,434 1284,432" fill="none" stroke="#85a89d" stroke-width="3" stroke-dasharray="8 6" opacity="0.75"/>
+    <!-- Altered curve (solid terracotta) -->
+    <path d="M948,494 C1005,492 1055,486 1110,468 C1165,450 1205,495 1284,478" fill="none" stroke="#c85a32" stroke-width="4" stroke-linecap="round"/>
+    <!-- Divergence node -->
+    <circle cx="1110" cy="468" r="7" fill="#d49a3a" stroke="#1f2827" stroke-width="2.5"/>
+    <circle cx="1212" cy="482" r="7" fill="#c85a32" stroke="#1f2827" stroke-width="2.5"/>
+  </g>
+
+  <!-- Bottom-Right: Geometric 51% vs 33% baseline gauge & dropped-data blocks -->
+  <g>
+    <!-- Dropped blocks visual (left half of bottom row) -->
+    <rect x="920" y="548" width="184" height="106" rx="12" fill="#25302f" stroke="#384846" stroke-width="1.5"/>
+    <rect x="940" y="568" width="40" height="28" rx="5" fill="#2e6b62"/>
+    <rect x="990" y="568" width="40" height="28" rx="5" fill="#2e6b62"/>
+    <rect x="1040" y="568" width="40" height="28" rx="5" fill="none" stroke="#c85a32" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="940" y="606" width="40" height="28" rx="5" fill="#5e9288"/>
+    <rect x="990" y="606" width="40" height="28" rx="5" fill="none" stroke="#c85a32" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="1040" y="606" width="40" height="28" rx="5" fill="none" stroke="#d49a3a" stroke-width="2" stroke-dasharray="5 4"/>
+
+    <!-- Half-circle split gauge (right half of bottom row: 33% baseline vs 51% actual) -->
+    <rect x="1124" y="548" width="186" height="106" rx="12" fill="#25302f" stroke="#384846" stroke-width="1.5"/>
+    <!-- Full semicircle track: center (1217, 632), r=56 -->
+    <path d="M1161,632 A56,56 0 0,1 1273,632" fill="none" stroke="#384846" stroke-width="12" stroke-linecap="round"/>
+    <!-- 51% arc (approx 92 deg from left) -->
+    <path d="M1161,632 A56,56 0 0,1 1219,576" fill="none" stroke="#d49a3a" stroke-width="12" stroke-linecap="round"/>
+    <!-- 33% baseline tick (60 deg from left: x = 1217 - 56*cos(60) = 1189, y = 632 - 56*sin(60) = 583.5) -->
+    <line x1="1189" y1="584" x2="1196" y2="596" stroke="#f3ede2" stroke-width="3" stroke-linecap="round"/>
+    <!-- Needle pointing to ~51% -->
+    <line x1="1217" y1="632" x2="1219" y2="585" stroke="#c85a32" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="1217" cy="632" r="7" fill="#f3ede2"/>
+  </g>
+</svg>
