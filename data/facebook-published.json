@@ -2262,6 +2262,13 @@
       "postUrl": "https://b-log.to/ghostwritten/openai-codex-oversight-self-assessment-p059/",
       "facebookPostId": "1026818047191304_122122585827290922",
       "publishedAt": "2026-12-20T00:19:39.410Z"
+    },
+    "anthropic-blocks-llm-pretraining-internal-models-uncapped": {
+      "status": "published",
+      "title": "Anthropic 擋掉 Claude 的預訓練研究，公開版從 Fable 5.2 就先壓能力，內部模型不設限",
+      "postUrl": "https://b-log.to/ghostwritten/anthropic-blocks-llm-pretraining-internal-models-uncapped/",
+      "facebookPostId": "1026818047191304_122122655295290922",
+      "publishedAt": "2026-12-21T00:11:10.750Z"
     }
   }
 }
