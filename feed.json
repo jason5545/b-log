@@ -7,9 +7,9 @@
   "items": [
     {
       "id": "anthropic-blocks-llm-pretraining-internal-models-uncapped",
-      "url": "https://b-log.to/ghostwritten/anthropic-blocks-llm-pretraining-internal-models-uncapped/",
-      "title": "Anthropic 擋掉 Claude 的預訓練研究，公開版從 Fable 5.2 就先壓能力，內部模型不設限",
-      "content_text": "Anthropic 共同創辦人 Sam McCandlish 公布新一輪 AI 研究防護：下一代 Opus 開始全面擋下大語言模型預訓練研究並退回舊模型，公開版也從 Fable 5.2 起透過訓練調整壓低研發能力，但內部研究模型不設限。文章對照兩層做法與業界反彈，看對外封頂、對內照跑帶來的不對稱。",
+      "url": "https://b-log.to/ai-analysis/anthropic-blocks-llm-pretraining-internal-models-uncapped/",
+      "title": "Anthropic 把研發能力的上限做進公開版模型，我要從 Ultra 降到 Pro，這次帳號沒辦法整個丟",
+      "content_text": "Anthropic 公告從下一代 Opus 起擋下預訓練研究，公開版模型的研發能力從 Fable 5.2 就設了上限，內部模型不設限。我決定從 Ultra 降到 Pro。跟 4 月那次離開不同的是，我在 OpenAI 和 Anthropic 都過了資安驗證，帳號沒辦法整個丟。",
       "date_published": "2026-12-21T00:00:00.000Z",
       "date_modified": "2026-12-21T00:00:00.000Z",
       "tags": [
@@ -21,8 +21,9 @@
         "安全分類器",
         "AI 研發",
         "計算倍增器",
-        "switchModelsOnFlag",
-        "Hugging Face"
+        "Cyber Verification Program",
+        "MITNC",
+        "訂閱"
       ],
       "authors": [
         {
