@@ -85,7 +85,8 @@ function main() {
       let itemChanged = false;
 
       // 比較並更新關鍵欄位
-      const keysToCheck = ['url', 'title', 'content_text', 'image', 'tags', 'date_published', 'date_modified'];
+      // authors 也要比對：代筆文章發布後才把作者改成リップ，不比對的話 feed 會停在發布當下的作者
+      const keysToCheck = ['url', 'title', 'content_text', 'image', 'tags', 'date_published', 'date_modified', 'authors'];
       
       keysToCheck.forEach(key => {
         // 簡單比較，如果是物件/陣列則轉字串比較
