@@ -1,5 +1,28 @@
 [
   {
+    "slug": "anthropic-blocks-llm-pretraining-internal-models-uncapped",
+    "title": "Anthropic 擋掉 Claude 的預訓練研究，公開版從 Fable 5.2 就先壓能力，內部模型不設限",
+    "summary": "Anthropic 共同創辦人 Sam McCandlish 公布新一輪 AI 研究防護：下一代 Opus 開始全面擋下大語言模型預訓練研究並退回舊模型，公開版也從 Fable 5.2 起透過訓練調整壓低研發能力，但內部研究模型不設限。文章對照兩層做法與業界反彈，看對外封頂、對內照跑帶來的不對稱。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Opus 5.5",
+      "Fable 5.2",
+      "預訓練",
+      "安全分類器",
+      "AI 研發",
+      "計算倍增器",
+      "switchModelsOnFlag",
+      "Hugging Face"
+    ],
+    "coverImage": "/content/img/2026/anthropic-blocks-llm-pretraining-internal-models-uncapped-cover.svg",
+    "accentColor": "#3b5d6b",
+    "readingTime": "8 min"
+  },
+  {
     "slug": "openai-codex-oversight-self-assessment-p059",
     "title": "OpenAI 考自家研究人員 Codex 剛才改了什麼，自認掌握得好的那組也沒比較準",
     "summary": "OpenAI 公布內部研究，追蹤 15 萬個 Codex context window 並測驗 94 位研究人員。代理做出的研究設計決定八個月增加 16 倍，卻有超過一半沒寫進最終回覆。連研究人員自評最重要的決定，答對率也只有 51%，而且自認掌控感高的人，實際並沒有比較準。",
