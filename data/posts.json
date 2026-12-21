@@ -4,7 +4,7 @@
     "title": "Anthropic 擋掉 Claude 的預訓練研究，公開版從 Fable 5.2 就先壓能力，內部模型不設限",
     "summary": "Anthropic 共同創辦人 Sam McCandlish 公布新一輪 AI 研究防護：下一代 Opus 開始全面擋下大語言模型預訓練研究並退回舊模型，公開版也從 Fable 5.2 起透過訓練調整壓低研發能力，但內部研究模型不設限。文章對照兩層做法與業界反彈，看對外封頂、對內照跑帶來的不對稱。",
     "category": "代筆",
-    "author": "Jason Chien",
+    "author": "リップ",
     "publishedAt": "2026-12-21T00:00:00Z",
     "tags": [
       "Anthropic",
