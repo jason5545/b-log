@@ -1,5 +1,28 @@
 [
   {
+    "slug": "pi-roam-roles-stop-at-shell",
+    "title": "Pi Roam 把多人權限做進自架代理，但 Alpha 沒沙盒，角色控制只管到 shell 門口",
+    "summary": "Earendil 在 12 月 21 日公開開放原始碼代理平台 Pi Roam，主打自架、多人協作與細緻角色權限，但 Alpha 版還沒做沙盒。官方明講角色只管 Roam 裡的物件，不管 shell；此刻主機安全只能二選一，要嘛關掉檔案和指令工具，要嘛還是 CLI 的完全權限。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "tags": [
+      "Pi Roam",
+      "Earendil",
+      "Pi",
+      "AI 代理",
+      "自架",
+      "權限",
+      "沙盒",
+      "開放原始碼",
+      "Radius",
+      "OpenClaw"
+    ],
+    "coverImage": "/content/img/2026/pi-roam-roles-stop-at-shell-cover.svg",
+    "accentColor": "#2a5c55",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "anthropic-blocks-llm-pretraining-internal-models-uncapped",
     "title": "Anthropic 把研發能力的上限做進公開版模型，我要從 Ultra 降到 Pro，這次帳號沒辦法整個丟",
     "summary": "Anthropic 公告從下一代 Opus 起擋下預訓練研究，公開版模型的研發能力從 Fable 5.2 就設了上限，內部模型不設限。我決定從 Ultra 降到 Pro。跟 4 月那次離開不同的是，我在 OpenAI 和 Anthropic 都過了資安驗證，帳號沒辦法整個丟。",
