@@ -69,6 +69,13 @@ Jason 2026/10/31 開的分類（`代筆` → `/ghostwritten/`）：リップ自�
 - 內文第一段固定是說明：誰選題、誰動筆，講到 Jason 的部分從哪來（只用他發表過的文章和工作紀錄）。措辭リップ可以自己寫，第一篇（10/31 Jason 修正後）用第一人稱「這篇是我，リップ，自己挑題、自己動筆的……」。寫成一般段落，不包 HTML。
 - 樣式靠 `[data-category-theme="ghostwritten"] .post__body > p:first-child`，把第一段排成灰色註記、上面加 `GHOSTWRITTEN · 代筆` 標籤。第一段不是說明（例如前面插了語音播放器或圖片），樣式就會套錯或套不到。
 
+## 20i 鏡像
+
+- `main` 的內容會原樣同步一份到 20i，兩邊路徑相同（Jason 2026/12/22 定）。GitHub Pages 是主站，20i 供音訊與備援。
+- 流程是 `.github/workflows/mirror-20i.yml` 加 `scripts/mirror-20i.sh`：push 或內容管線跑完就同步，斷線會重試，最後逐檔比對內容，有差異就失敗。
+- 只從 GitHub 往 20i 單向同步。不要直接改 20i 上的檔案，下次同步會蓋掉；只有主機自己的 `.htaccess` 不會動。
+- 連線資料放在 GitHub Secrets（`MIRROR_20I_*`），這個 repo 是公開的，不要把主機帳號寫進檔案。
+
 ## CSS 內嵌在 HTML
 
 2026/10/2 改的。`index.html`、`post.html`、`about.html`、`gadgets.html`（和文章頁）不用 `<link>` 載入樣式表，`fonts.css`、`critical-shared.css`、`styles.css` 壓縮後直接寫在 `<head>`，由 `npm run build:assets` 產生（`scripts/inline-css.js`），`npm run validate` 會擋沒同步的頁面。原檔照舊改，HTML 裡兩組 `INLINE_CSS_*` 標記之間不要手改。

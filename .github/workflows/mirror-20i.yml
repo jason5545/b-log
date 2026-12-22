@@ -1,0 +1,50 @@
+name: 同步鏡像到 20i
+
+# main 上的檔案原樣同步到 20i，兩邊路徑相同。GitHub Pages 是主站，20i 供音訊與備援
+on:
+  push:
+    branches:
+      - main
+  # 這幾條管線用 GITHUB_TOKEN 推送，不會觸發 push，所以等它們跑完再同步一次
+  workflow_run:
+    workflows:
+      - "內容資料管線"
+      - "自動轉換圖片為 WebP"
+      - "Facebook 發文管線"
+    types:
+      - completed
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mirror-20i
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: 檢出 main 最新版
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: 設定 SSH
+        env:
+          SSH_KEY: ${{ secrets.MIRROR_20I_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.MIRROR_20I_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/mirror && chmod 600 ~/.ssh/mirror
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/mirror_known_hosts
+
+      - name: 同步並核對
+        env:
+          TARGET: ${{ secrets.MIRROR_20I_TARGET }}
+        run: bash scripts/mirror-20i.sh
