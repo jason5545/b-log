@@ -1,5 +1,27 @@
 [
   {
+    "slug": "opus-5-6-refused-color-correction",
+    "title": "一年前 Claude 跟我說「這兩種人我能分辨」，一年後 Opus 5.6 連抽格校色都不肯做了",
+    "summary": "我為了西武這個專案，每個月付 Claude 200 美元。一個 Opus 5.6 查出兩支影片差了一格，寫好工作說明，另一個 Opus 5.6 讀完卻連抽格校色都不肯做。我翻出一年前跟 Claude 談紅線的對話，也對照了 Anthropic 剛改過的憲法。",
+    "category": "AI 分析",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-22T00:00:00Z",
+    "tags": [
+      "Claude",
+      "Claude Code",
+      "Opus 5.6",
+      "Anthropic",
+      "憲法式 AI",
+      "系統提示詞",
+      "LVC",
+      "LiSA",
+      "無障礙"
+    ],
+    "coverImage": "/content/img/2026/opus-5-6-refused-color-correction-cover.webp",
+    "accentColor": "#216754",
+    "readingTime": "10 min"
+  },
+  {
     "slug": "pi-roam-roles-stop-at-shell",
     "title": "Pi Roam 把多人權限做進自架代理，但 Alpha 沒沙盒，角色控制只管到 shell 門口",
     "summary": "Earendil 在 12 月 21 日公開開放原始碼代理平台 Pi Roam，主打自架、多人協作與細緻角色權限，但 Alpha 版還沒做沙盒。官方明講角色只管 Roam 裡的物件，不管 shell；此刻主機安全只能二選一，要嘛關掉檔案和指令工具，要嘛還是 CLI 的完全權限。",
