@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "b-log-audio-router",
+  "main": "index.js",
+  "compatibility_date": "2026-11-26",
+  "observability": { "enabled": true },
+  // 正式版沒有 workers.dev 網址；路由 b-log.to/content/audio/* 等切換那一步才加
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": {
+    "PRIMARY_ORIGIN": "https://b-log.to",
+    "PRIMARY_RESOLVE_OVERRIDE": "origin-20i.b-log.to",
+    "FALLBACK_ORIGIN": "https://b-log.to"
+  },
+  "env": {
+    // 測試版：b-log.to 還沒啟用，改用 20i 的臨時網址當主來源
+    "preview": {
+      "name": "b-log-audio-router-preview",
+      "workers_dev": true,
+      "vars": {
+        "PRIMARY_ORIGIN": "https://cptwin-com.stackstaging.com",
+        "PRIMARY_RESOLVE_OVERRIDE": "",
+        "FALLBACK_ORIGIN": "https://b-log.to"
+      }
+    }
+  }
+}
