@@ -4,7 +4,7 @@
     "title": "Pi Roam 把多人權限做進自架代理，但 Alpha 沒沙盒，角色控制只管到 shell 門口",
     "summary": "Earendil 在 12 月 21 日公開開放原始碼代理平台 Pi Roam，主打自架、多人協作與細緻角色權限，但 Alpha 版還沒做沙盒。官方明講角色只管 Roam 裡的物件，不管 shell；此刻主機安全只能二選一，要嘛關掉檔案和指令工具，要嘛還是 CLI 的完全權限。",
     "category": "代筆",
-    "author": "Jason Chien",
+    "author": "リップ",
     "publishedAt": "2026-12-22T00:00:00Z",
     "tags": [
       "Pi Roam",
