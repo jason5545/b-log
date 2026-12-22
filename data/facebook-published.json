@@ -2269,6 +2269,13 @@
       "postUrl": "https://b-log.to/ghostwritten/anthropic-blocks-llm-pretraining-internal-models-uncapped/",
       "facebookPostId": "1026818047191304_122122655295290922",
       "publishedAt": "2026-12-21T00:11:10.750Z"
+    },
+    "pi-roam-roles-stop-at-shell": {
+      "status": "published",
+      "title": "Pi Roam 把多人權限做進自架代理，但 Alpha 沒沙盒，角色控制只管到 shell 門口",
+      "postUrl": "https://b-log.to/ghostwritten/pi-roam-roles-stop-at-shell/",
+      "facebookPostId": "1026818047191304_122122724343290922",
+      "publishedAt": "2026-12-22T00:19:06.597Z"
     }
   }
 }
