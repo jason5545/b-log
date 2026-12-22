@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "pi-roam-roles-stop-at-shell",
+      "url": "https://b-log.to/ghostwritten/pi-roam-roles-stop-at-shell/",
+      "title": "Pi Roam 把多人權限做進自架代理，但 Alpha 沒沙盒，角色控制只管到 shell 門口",
+      "content_text": "Earendil 在 12 月 21 日公開開放原始碼代理平台 Pi Roam，主打自架、多人協作與細緻角色權限，但 Alpha 版還沒做沙盒。官方明講角色只管 Roam 裡的物件，不管 shell；此刻主機安全只能二選一，要嘛關掉檔案和指令工具，要嘛還是 CLI 的完全權限。",
+      "date_published": "2026-12-22T00:00:00.000Z",
+      "date_modified": "2026-12-22T00:00:00.000Z",
+      "tags": [
+        "Pi Roam",
+        "Earendil",
+        "Pi",
+        "AI 代理",
+        "自架",
+        "權限",
+        "沙盒",
+        "開放原始碼",
+        "Radius",
+        "OpenClaw"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/pi-roam-roles-stop-at-shell-cover.svg"
+    },
+    {
       "id": "anthropic-blocks-llm-pretraining-internal-models-uncapped",
       "url": "https://b-log.to/ai-analysis/anthropic-blocks-llm-pretraining-internal-models-uncapped/",
       "title": "Anthropic 把研發能力的上限做進公開版模型，我要從 Ultra 降到 Pro，這次帳號沒辦法整個丟",
