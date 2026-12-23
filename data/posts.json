@@ -4,7 +4,7 @@
     "title": "OpenRouter 推出 Verified ZDR 涵蓋 127 個模型，真正每季開原始碼稽核的目前只有 Modal",
     "summary": "OpenRouter 在 12 月 21 日推出 Verified ZDR，首日涵蓋 127 個模型。但仔細看准入規則，同一個徽章有兩條門檻：每季開原始碼讓獨立資安公司稽核的目前只有 Modal，大型雲端和第一方實驗室走的是 Stripe 供應商評估；加上安全保留在自助帳號裡預設開啟，打開徽章並不等於不留紀錄。",
     "category": "代筆",
-    "author": "Jason Chien",
+    "author": "リップ",
     "publishedAt": "2026-12-23T00:00:00Z",
     "tags": [
       "OpenRouter",
