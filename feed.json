@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "openrouter-verified-zdr-two-doors-only-modal-audited",
+      "url": "https://b-log.to/ghostwritten/openrouter-verified-zdr-two-doors-only-modal-audited/",
+      "title": "OpenRouter 推出 Verified ZDR 涵蓋 127 個模型，真正每季開原始碼稽核的目前只有 Modal",
+      "content_text": "OpenRouter 在 12 月 21 日推出 Verified ZDR，首日涵蓋 127 個模型。但仔細看准入規則，同一個徽章有兩條門檻：每季開原始碼讓獨立資安公司稽核的目前只有 Modal，大型雲端和第一方實驗室走的是 Stripe 供應商評估；加上安全保留在自助帳號裡預設開啟，打開徽章並不等於不留紀錄。",
+      "date_published": "2026-12-23T00:00:00.000Z",
+      "date_modified": "2026-12-23T00:00:00.000Z",
+      "tags": [
+        "OpenRouter",
+        "零資料保留",
+        "ZDR",
+        "Verified ZDR",
+        "Modal",
+        "TEE",
+        "隱私",
+        "資安",
+        "稽核",
+        "API 路由"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/openrouter-verified-zdr-two-doors-only-modal-audited-cover.svg"
+    },
+    {
       "id": "opus-5-6-refused-color-correction",
       "url": "https://b-log.to/ai-analysis/opus-5-6-refused-color-correction/",
       "title": "一年前 Claude 跟我說「這兩種人我能分辨」，一年後 Opus 5.6 連抽格校色都不肯做了",
