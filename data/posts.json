@@ -1,5 +1,28 @@
 [
   {
+    "slug": "openrouter-verified-zdr-two-doors-only-modal-audited",
+    "title": "OpenRouter 推出 Verified ZDR 涵蓋 127 個模型，真正每季開原始碼稽核的目前只有 Modal",
+    "summary": "OpenRouter 在 12 月 21 日推出 Verified ZDR，首日涵蓋 127 個模型。但仔細看准入規則，同一個徽章有兩條門檻：每季開原始碼讓獨立資安公司稽核的目前只有 Modal，大型雲端和第一方實驗室走的是 Stripe 供應商評估；加上安全保留在自助帳號裡預設開啟，打開徽章並不等於不留紀錄。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "tags": [
+      "OpenRouter",
+      "零資料保留",
+      "ZDR",
+      "Verified ZDR",
+      "Modal",
+      "TEE",
+      "隱私",
+      "資安",
+      "稽核",
+      "API 路由"
+    ],
+    "coverImage": "/content/img/2026/openrouter-verified-zdr-two-doors-only-modal-audited-cover.svg",
+    "accentColor": "#2e5b6e",
+    "readingTime": "8 min"
+  },
+  {
     "slug": "opus-5-6-refused-color-correction",
     "title": "一年前 Claude 跟我說「這兩種人我能分辨」，一年後 Opus 5.6 連抽格校色都不肯做了",
     "summary": "我為了西武這個專案，每個月付 Claude 200 美元。一個 Opus 5.6 查出兩支影片差了一格，寫好工作說明，另一個 Opus 5.6 讀完卻連抽格校色都不肯做。我翻出一年前跟 Claude 談紅線的對話，也對照了 Anthropic 剛改過的憲法。",
