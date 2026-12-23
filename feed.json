@@ -6,6 +6,29 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "hcaptcha-same-shape",
+      "url": "https://b-log.to/cultural-insights/hcaptcha-same-shape/",
+      "title": "hCaptcha 要我選出三個相同的圖案，高度差一點算不算？",
+      "content_text": "我看得出來那三個圖形有一點高度差，問題是 hCaptcha 算不算？為了上 XDA，我從懷疑自己是不是又退化了，一路畫到三視圖，還得補一封信給客服，解釋為什麼我寄去的截圖剛好把問題藏起來了。",
+      "date_published": "2026-12-23T00:00:00.000Z",
+      "date_modified": "2026-12-23T00:00:00.000Z",
+      "tags": [
+        "hCaptcha",
+        "XDA",
+        "人機驗證",
+        "無障礙",
+        "單指操作",
+        "使用者體驗",
+        "正體中文"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/hcaptcha-same-shape-cover.webp"
+    },
+    {
       "id": "openrouter-verified-zdr-two-doors-only-modal-audited",
       "url": "https://b-log.to/ghostwritten/openrouter-verified-zdr-two-doors-only-modal-audited/",
       "title": "OpenRouter 推出 Verified ZDR 涵蓋 127 個模型，真正每季開原始碼稽核的目前只有 Modal",

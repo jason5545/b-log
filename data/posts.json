@@ -1,5 +1,25 @@
 [
   {
+    "slug": "hcaptcha-same-shape",
+    "title": "hCaptcha 要我選出三個相同的圖案，高度差一點算不算？",
+    "summary": "我看得出來那三個圖形有一點高度差，問題是 hCaptcha 算不算？為了上 XDA，我從懷疑自己是不是又退化了，一路畫到三視圖，還得補一封信給客服，解釋為什麼我寄去的截圖剛好把問題藏起來了。",
+    "category": "文化觀察",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "tags": [
+      "hCaptcha",
+      "XDA",
+      "人機驗證",
+      "無障礙",
+      "單指操作",
+      "使用者體驗",
+      "正體中文"
+    ],
+    "coverImage": "/content/img/2026/hcaptcha-same-shape-cover.webp",
+    "accentColor": "#216d70",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "openrouter-verified-zdr-two-doors-only-modal-audited",
     "title": "OpenRouter 推出 Verified ZDR 涵蓋 127 個模型，真正每季開原始碼稽核的目前只有 Modal",
     "summary": "OpenRouter 在 12 月 21 日推出 Verified ZDR，首日涵蓋 127 個模型。但仔細看准入規則，同一個徽章有兩條門檻：每季開原始碼讓獨立資安公司稽核的目前只有 Modal，大型雲端和第一方實驗室走的是 Stripe 供應商評估；加上安全保留在自助帳號裡預設開啟，打開徽章並不等於不留紀錄。",
