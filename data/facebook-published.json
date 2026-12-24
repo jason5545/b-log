@@ -2297,6 +2297,13 @@
       "postUrl": "https://b-log.to/cultural-insights/hcaptcha-same-shape/",
       "facebookPostId": "1026818047191304_122122822887290922",
       "publishedAt": "2026-12-23T06:22:13.218Z"
+    },
+    "passage-watch-cruise-lisa": {
+      "status": "published",
+      "title": "為了再去日本看一次 LiSA，我寫了一個每天查兩次郵輪船期的程式",
+      "postUrl": "https://b-log.to/shirushi/passage-watch-cruise-lisa/",
+      "facebookPostId": "1026818047191304_122122882389290922",
+      "publishedAt": "2026-12-24T01:33:40.757Z"
     }
   }
 }
