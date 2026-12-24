@@ -3,6 +3,8 @@
 import http from 'node:http';
 import { spawn } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
+import { mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -46,8 +48,11 @@ const github = await listen((req, res) => {
 });
 
 const workers = [];
+// 每個 Wrangler 執行個體各用一份本機狀態，避免同時開啟同一個 SQLite 資料庫。
+const stateDir = mkdtempSync(path.join(tmpdir(), 'b-log-audio-test-'));
 async function startWorker(port) {
   const w = spawn('wrangler', ['dev', '--port', String(port), '--inspector-port', '0', '--show-interactive-dev-session=false',
+    '--persist-to', path.join(stateDir, String(port)),
     '--var', `PRIMARY_ORIGIN:http://127.0.0.1:${primary.address().port}`, '--var', 'PRIMARY_RESOLVE_OVERRIDE:',
     '--var', `FALLBACK_ORIGIN:http://127.0.0.1:${github.address().port}`], { cwd: dir, stdio: ['ignore', 'pipe', 'pipe'], detached: true });
   workers.push(w);
@@ -58,7 +63,15 @@ async function startWorker(port) {
   }
   throw new Error('wrangler dev 沒起來：\n' + out);
 }
-const stop = () => { for (const w of workers) try { process.kill(-w.pid); } catch {} primary.closeAllConnections(); github.closeAllConnections(); primary.close(); github.close(); };
+const stop = async () => {
+  await Promise.all(workers.map((w) => new Promise((resolve) => {
+    if (!w.pid || w.exitCode !== null || w.signalCode !== null) return resolve();
+    w.once('close', resolve);
+    try { process.kill(-w.pid); } catch { resolve(); }
+  })));
+  primary.closeAllConnections(); github.closeAllConnections(); primary.close(); github.close();
+  rmSync(stateDir, { recursive: true, force: true, maxRetries: 3 });
+};
 
 let failed = 0;
 function check(name, cond, detail = '') { if (!cond) failed++; console.log(`${cond ? 'PASS' : 'FAIL'}  ${name}${cond ? '' : '  → ' + detail}`); }
@@ -122,6 +135,6 @@ try {
   await down;
   x = await get(c + 'err.m4a');
   check('兩邊都掛 → 502', x.r.status === 502, String(x.r.status));
-} finally { stop(); }
+} finally { await stop(); }
 console.log(failed ? `\n${failed} 項失敗` : '\n全部通過');
 process.exit(failed ? 1 : 0);
