@@ -14,7 +14,8 @@ const log = { p: [], g: [] };
 
 function serveFile(req, res, extra = {}) {
   const m = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || '');
-  const h = { 'content-type': 'audio/mp4', 'accept-ranges': 'bytes', ...extra };
+  const type = req.url.startsWith('/content/video/') ? 'video/mp4' : 'audio/mp4';
+  const h = { 'content-type': type, 'accept-ranges': 'bytes', ...extra };
   if (m && +m[1] >= file.length) return res.writeHead(416, { 'content-range': `bytes */${file.length}` }).end();
   const start = m ? +m[1] : 0;
   const end = m && m[2] ? Math.min(+m[2], file.length - 1) : file.length - 1;
@@ -33,6 +34,7 @@ const primary = await listen((req, res) => {
   if (name.startsWith('reset')) return req.socket.destroy();
   if (name.startsWith('missing') || name.startsWith('nowhere')) return res.writeHead(404, { 'content-type': 'text/html' }).end('no');
   if (name.startsWith('html')) return res.writeHead(200, { 'content-type': 'text/html' }).end('<h1>parked</h1>');
+  if (name.startsWith('wrong-type')) return serveFile(req, res, { 'content-type': 'audio/mp4' });
   if (name.startsWith('redir')) return res.writeHead(301, { location: 'https://example.com/' }).end();
   if (name.startsWith('slow')) {
     res.writeHead(200, { 'content-type': 'audio/mp4', 'content-length': file.length, 'x-provided-by': 'StackCDN' });
@@ -80,7 +82,8 @@ async function get(url, init) {
   const r = await fetch(url, { redirect: 'manual', ...init });
   const ttfb = Date.now() - t;
   const body = Buffer.from(await r.arrayBuffer());
-  return { r, body, ttfb, ms: Date.now() - t, from: r.headers.get('x-audio-origin'), h: (n) => r.headers.get(n) };
+  const originHeader = new URL(url).pathname.startsWith('/content/video/') ? 'x-video-origin' : 'x-audio-origin';
+  return { r, body, ttfb, ms: Date.now() - t, from: r.headers.get(originHeader), h: (n) => r.headers.get(n) };
 }
 
 try {
@@ -119,6 +122,29 @@ try {
   check('POST 回 405', x.r.status === 405, String(x.r.status));
   x = await get(a.replace('content/audio/', 'index.html'));
   check('其他路徑不處理', x.r.status === 404 && !x.from, String(x.r.status));
+
+  const video = a.replace('/audio/', '/video/2026/');
+  x = await get(video + 'ok.mp4?test=1');
+  check('影片走 20i，路徑不變，內容相同', x.from === '20i' && x.r.status === 200 && x.body.equals(file) &&
+    x.h('content-type') === 'video/mp4' && !x.h('x-audio-origin') && log.p.at(-1).url === '/content/video/2026/ok.mp4');
+  x = await get(video + 'ok.mp4', { method: 'HEAD' });
+  check('影片 HEAD 與長度正確', x.from === '20i' && x.h('content-length') === String(file.length) && !x.body.length);
+  x = await get(video + 'ok.mp4', { headers: { range: 'bytes=512-2047' } });
+  check('影片拖拉回 206 和正確片段', x.from === '20i' && x.r.status === 206 && x.h('accept-ranges') === 'bytes' &&
+    x.h('content-range') === `bytes 512-2047/${file.length}` && x.body.equals(file.subarray(512, 2048)));
+  x = await get(video + 'ok.mp4', { headers: { range: 'bytes=99999999-' } });
+  check('影片超出範圍回 416', x.r.status === 416 && x.h('content-range') === `bytes */${file.length}` && x.from !== 'github');
+  for (const name of ['missing', 'wrong-type', 'html', 'redir']) {
+    x = await get(video + name + '.mp4', { headers: { range: 'bytes=7-19' } });
+    check(`影片 ${name} 改拿 GitHub 的正確片段`, x.from === 'github' && x.r.status === 206 &&
+      x.h('content-type') === 'video/mp4' && x.body.equals(file.subarray(7, 20)));
+  }
+  x = await get(video + 'nowhere.mp4');
+  check('兩邊都沒有影片時不快取 404', x.from === 'github' && x.r.status === 404 && x.h('cache-control') === 'no-store');
+  x = await get(video + 'ok.mp4', { method: 'POST' });
+  check('影片拒絕 POST', x.r.status === 405);
+  x = await get(video.replace('/video/', '/videos/') + 'ok.mp4');
+  check('不攔相似的路徑', x.r.status === 404 && !x.from);
 
   await Promise.all([
     (async () => { const s = await get(a + 'slow.m4a'); check('傳很久的檔案不會被逾時切斷', s.from === '20i' && s.body.equals(file) && s.ms > 5000, `${s.from} ${s.ms}ms`); })(),

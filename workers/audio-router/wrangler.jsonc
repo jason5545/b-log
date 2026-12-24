@@ -4,7 +4,11 @@
   "main": "index.js",
   "compatibility_date": "2026-11-26",
   "observability": { "enabled": true },
-  // 正式版沒有 workers.dev 網址；路由 b-log.to/content/audio/* 等切換那一步才加
+  // 只攔截音訊與影片。其餘請求直接交給 GitHub Pages。
+  "routes": [
+    { "pattern": "b-log.to/content/audio/*", "zone_name": "b-log.to" },
+    { "pattern": "b-log.to/content/video/*", "zone_name": "b-log.to" }
+  ],
   "workers_dev": false,
   "preview_urls": false,
   "vars": {
@@ -18,6 +22,7 @@
     // 測試版透過 workers.dev 驗證 20i 的臨時網址與 GitHub 備援。
     "preview": {
       "name": "b-log-audio-router-preview",
+      "routes": [],
       "workers_dev": true,
       "vars": {
         "PRIMARY_ORIGIN": "https://cptwin-com.stackstaging.com",

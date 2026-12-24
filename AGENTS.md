@@ -71,10 +71,10 @@ Jason 2026/10/31 開的分類（`代筆` → `/ghostwritten/`）：リップ自�
 
 ## 20i 鏡像
 
-- `main` 的內容會原樣同步一份到 20i，兩邊路徑相同（Jason 2026/12/22 定）。GitHub Pages 是主站，20i 供音訊與備援。
+- `main` 的內容會原樣同步一份到 20i，兩邊路徑相同（Jason 2026/12/22 定）。GitHub Pages 是主站，音訊和影片優先從 20i 讀取（12/24）。
 - 流程是 `.github/workflows/mirror-20i.yml` 加 `scripts/mirror-20i.sh`：push 或內容管線跑完就同步，斷線會重試，最後逐檔比對內容，有差異就失敗。
 - 只從 GitHub 往 20i 單向同步。不要直接改 20i 上的檔案，下次同步會蓋掉；只有主機自己的 `.htaccess` 不會動。
-- 音訊分流在 `workers/audio-router/`（Cloudflare Worker，只管 `/content/audio/*`）：先向 20i 拿，逾時、出錯或沒有這個檔就改拿 GitHub，網址不變。改完先跑 `node workers/audio-router/test.mjs`，全過才 `wrangler deploy`。
+- 影音分流在 `workers/audio-router/`（Cloudflare Worker，只管 `/content/audio/*` 和 `/content/video/*`）。先向 20i 拿，逾時、出錯或沒有這個檔就改拿 GitHub，網址不變。回應標頭 `X-Audio-Origin` 或 `X-Video-Origin` 會標出來源。改完先跑 `node workers/audio-router/test.mjs`，全過才 `wrangler deploy`。
 - 連線資料放在 GitHub Secrets（`MIRROR_20I_*`），這個 repo 是公開的，不要把主機帳號寫進檔案。
 
 ## CSS 內嵌在 HTML
