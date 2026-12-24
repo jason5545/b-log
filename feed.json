@@ -6,6 +6,30 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "passage-watch-cruise-lisa",
+      "url": "https://b-log.to/shirushi/passage-watch-cruise-lisa/",
+      "title": "為了再去日本看一次 LiSA，我寫了一個每天查兩次郵輪船期的程式",
+      "content_text": "十年後想再去日本看 LiSA，但坐輪椅搭飛機移位太麻煩，我轉向研究郵輪移航，寫了 passage-watch 每天查兩次船期與演出。目前找到一組 14 天 MSC 榮耀號窗口，但去程 Japanet 尚未確認能否基隆登船，也還沒配到演出。",
+      "date_published": "2026-12-24T00:00:00.000Z",
+      "date_modified": "2026-12-24T00:00:00.000Z",
+      "tags": [
+        "LiSA",
+        "郵輪",
+        "無障礙",
+        "西武巨蛋",
+        "Cloudflare Workers",
+        "基隆",
+        "MSC 榮耀號",
+        "シルシ"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/passage-watch-cruise-lisa-cover.webp"
+    },
+    {
       "id": "hcaptcha-same-shape",
       "url": "https://b-log.to/cultural-insights/hcaptcha-same-shape/",
       "title": "hCaptcha 要我選出三個相同的圖案，高度差一點算不算？",

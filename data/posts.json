@@ -1,5 +1,26 @@
 [
   {
+    "slug": "passage-watch-cruise-lisa",
+    "title": "為了再去日本看一次 LiSA，我寫了一個每天查兩次郵輪船期的程式",
+    "summary": "十年後想再去日本看 LiSA，但坐輪椅搭飛機移位太麻煩，我轉向研究郵輪移航，寫了 passage-watch 每天查兩次船期與演出。目前找到一組 14 天 MSC 榮耀號窗口，但去程 Japanet 尚未確認能否基隆登船，也還沒配到演出。",
+    "category": "シルシ",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-24T00:00:00Z",
+    "tags": [
+      "LiSA",
+      "郵輪",
+      "無障礙",
+      "西武巨蛋",
+      "Cloudflare Workers",
+      "基隆",
+      "MSC 榮耀號",
+      "シルシ"
+    ],
+    "coverImage": "/content/img/2026/passage-watch-cruise-lisa-cover.webp",
+    "accentColor": "#b4467e",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "hcaptcha-same-shape",
     "title": "hCaptcha 要我選出三個相同的圖案，高度差一點算不算？",
     "summary": "我看得出來那三個圖形有一點高度差，問題是 hCaptcha 算不算？為了上 XDA，我從懷疑自己是不是又退化了，一路畫到三視圖，還得補一封信給客服，解釋為什麼我寄去的截圖剛好把問題藏起來了。",
