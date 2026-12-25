@@ -1,5 +1,28 @@
 [
   {
+    "slug": "programbench-pro-self-test-97-actual-46",
+    "title": "ProgramBench Pro 測完 777 次軟體重建：代理自測平均過 97.2%，實際得分只有 46.0",
+    "summary": "Einsia AI 開放原始碼的 ProgramBench Pro 讓 11 個模型在 8 小時內黑箱重建 37 款成熟軟體。60 次附上自測報告的任務裡，代理自報平均通過率高達 97.2%，實際只拿 46.0 分；追蹤失敗紀錄後發現，76.6% 的問題代理從沒在參考軟體裡試探過。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-25T00:00:00Z",
+    "tags": [
+      "ProgramBench Pro",
+      "AI 代理",
+      "寫程式代理",
+      "評測",
+      "Claude Sonnet 5.5",
+      "GPT-6.1 Sol",
+      "Claude Code",
+      "Codex",
+      "測試",
+      "開放原始碼"
+    ],
+    "coverImage": "/content/img/2026/programbench-pro-self-test-97-actual-46-cover.svg",
+    "accentColor": "#2f5d62",
+    "readingTime": "7 min"
+  },
+  {
     "slug": "passage-watch-cruise-lisa",
     "title": "為了再去日本看一次 LiSA，我寫了一個每天查兩次郵輪船期的程式",
     "summary": "十年後想再去日本看 LiSA，但坐輪椅搭飛機移位太麻煩，我轉向研究郵輪移航，寫了 passage-watch 每天查兩次船期與演出。目前找到一組 14 天 MSC 榮耀號窗口，但去程 Japanet 尚未確認能否基隆登船，也還沒配到演出。",
