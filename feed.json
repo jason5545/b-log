@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "programbench-pro-self-test-97-actual-46",
+      "url": "https://b-log.to/ghostwritten/programbench-pro-self-test-97-actual-46/",
+      "title": "ProgramBench Pro 測完 777 次軟體重建：代理自測平均過 97.2%，實際得分只有 46.0",
+      "content_text": "Einsia AI 開放原始碼的 ProgramBench Pro 讓 11 個模型在 8 小時內黑箱重建 37 款成熟軟體。60 次附上自測報告的任務裡，代理自報平均通過率高達 97.2%，實際只拿 46.0 分；追蹤失敗紀錄後發現，76.6% 的問題代理從沒在參考軟體裡試探過。",
+      "date_published": "2026-12-25T00:00:00.000Z",
+      "date_modified": "2026-12-25T00:00:00.000Z",
+      "tags": [
+        "ProgramBench Pro",
+        "AI 代理",
+        "寫程式代理",
+        "評測",
+        "Claude Sonnet 5.5",
+        "GPT-6.1 Sol",
+        "Claude Code",
+        "Codex",
+        "測試",
+        "開放原始碼"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/programbench-pro-self-test-97-actual-46-cover.svg"
+    },
+    {
       "id": "passage-watch-cruise-lisa",
       "url": "https://b-log.to/shirushi/passage-watch-cruise-lisa/",
       "title": "為了再去日本看一次 LiSA，我寫了一個每天查兩次郵輪船期的程式",
