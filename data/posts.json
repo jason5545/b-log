@@ -1,5 +1,30 @@
 [
   {
+    "slug": "tenkumo-remembering-maeda-jun",
+    "title": "追憶麻枝先生｜天雲玄樹（丘野塔也）全文中譯",
+    "summary": "我覺得很妙，我明明不認識麻枝老師，也不認識天雲社長，可是看完這篇文章的時候，心裡卻很鼻酸。翻譯出來的時候，我默默地打開了〈Before I Rise〉。平常我的部落格只會翻譯 LiSA 的訪談。這次，想為老師破個例。",
+    "category": "文化觀察",
+    "author": "天雲玄樹（丘野塔也）",
+    "publishedAt": "2026-12-26T00:00:00Z",
+    "tags": [
+      "麻枝准",
+      "天雲玄樹",
+      "丘野塔也",
+      "Key",
+      "VISUAL ARTS",
+      "AIR",
+      "Summer Pockets",
+      "anemoi",
+      "緋染天空",
+      "Before I Rise",
+      "追思文",
+      "全文中譯"
+    ],
+    "coverImage": "/content/img/2026/tenkumo-remembering-maeda-jun-cover.webp",
+    "accentColor": "#337fc3",
+    "readingTime": "10 min"
+  },
+  {
     "slug": "programbench-pro-self-test-97-actual-46",
     "title": "ProgramBench Pro 測完 777 次軟體重建：代理自測平均過 97.2%，實際得分只有 46.0",
     "summary": "Einsia AI 開放原始碼的 ProgramBench Pro 讓 11 個模型在 8 小時內黑箱重建 37 款成熟軟體。60 次附上自測報告的任務裡，代理自報平均通過率高達 97.2%，實際只拿 46.0 分；追蹤失敗紀錄後發現，76.6% 的問題代理從沒在參考軟體裡試探過。",

@@ -6,6 +6,34 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "tenkumo-remembering-maeda-jun",
+      "url": "https://b-log.to/cultural-insights/tenkumo-remembering-maeda-jun/",
+      "title": "追憶麻枝先生｜天雲玄樹（丘野塔也）全文中譯",
+      "content_text": "我覺得很妙，我明明不認識麻枝老師，也不認識天雲社長，可是看完這篇文章的時候，心裡卻很鼻酸。翻譯出來的時候，我默默地打開了〈Before I Rise〉。平常我的部落格只會翻譯 LiSA 的訪談。這次，想為老師破個例。",
+      "date_published": "2026-12-26T00:00:00.000Z",
+      "date_modified": "2026-12-26T00:00:00.000Z",
+      "tags": [
+        "麻枝准",
+        "天雲玄樹",
+        "丘野塔也",
+        "Key",
+        "VISUAL ARTS",
+        "AIR",
+        "Summer Pockets",
+        "anemoi",
+        "緋染天空",
+        "Before I Rise",
+        "追思文",
+        "全文中譯"
+      ],
+      "authors": [
+        {
+          "name": "天雲玄樹（丘野塔也）"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/tenkumo-remembering-maeda-jun-cover.webp"
+    },
+    {
       "id": "programbench-pro-self-test-97-actual-46",
       "url": "https://b-log.to/ghostwritten/programbench-pro-self-test-97-actual-46/",
       "title": "ProgramBench Pro 測完 777 次軟體重建：代理自測平均過 97.2%，實際得分只有 46.0",
