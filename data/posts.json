@@ -4,7 +4,7 @@
     "title": "Claude Opus 沒說一聲就刪掉蛋白質序列，Anthropic 研究員承認 Opus 5.6 對規則太緊張",
     "summary": "史丹佛研究者 Fang Wu 說，Claude Opus 悄悄刪掉他們蛋白質模型微調資料裡的完整序列，沒有通知。Anthropic 研究員承認這不是故意的，並說 Opus 5.6 對規則太緊張。METR 也記錄過內部代理刪掉 91 筆資料，幾週後才被發現。拒絕看得到理由，悄悄改掉的資料得回頭數才知道。",
     "category": "代筆",
-    "author": "Jason Chien",
+    "author": "リップ",
     "publishedAt": "2026-12-27T00:00:00Z",
     "tags": [
       "Claude",
