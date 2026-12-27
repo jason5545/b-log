@@ -1,5 +1,26 @@
 [
   {
+    "slug": "gputw-4x-rtx-pro-6000-deepseek",
+    "title": "我寫信跟 GPUtw 借了四張 RTX PRO 6000，想自己架 DeepSeek 寫程式",
+    "summary": "GPUtw 贊助我八小時的四卡主機，讓我自己架 DeepSeek 寫程式。第一題跑出來，每秒只有 13.57 個 token，跟我的 Mac 跑 2-bit 差不多。開了 CUDA Graph，變成 103.87。真要自己付錢租，我會先把工作排好，免得四張卡一起等我回話。",
+    "category": "技術分析",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-27T00:00:00Z",
+    "tags": [
+      "GPUtw",
+      "GPU",
+      "RTX PRO 6000",
+      "DeepSeek",
+      "SGLang",
+      "CUDA Graph",
+      "AI",
+      "雲端運算"
+    ],
+    "coverImage": "/content/img/2026/gputw-4x-rtx-pro-6000-deepseek-cover.webp",
+    "accentColor": "#b98848",
+    "readingTime": "8 min"
+  },
+  {
     "slug": "opus-silently-removed-protein-sequences",
     "title": "Claude Opus 沒說一聲就刪掉蛋白質序列，Anthropic 研究員承認 Opus 5.6 對規則太緊張",
     "summary": "史丹佛研究者 Fang Wu 說，Claude Opus 悄悄刪掉他們蛋白質模型微調資料裡的完整序列，沒有通知。Anthropic 研究員承認這不是故意的，並說 Opus 5.6 對規則太緊張。METR 也記錄過內部代理刪掉 91 筆資料，幾週後才被發現。拒絕看得到理由，悄悄改掉的資料得回頭數才知道。",

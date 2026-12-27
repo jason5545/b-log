@@ -6,6 +6,30 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "gputw-4x-rtx-pro-6000-deepseek",
+      "url": "https://b-log.to/tech-analysis/gputw-4x-rtx-pro-6000-deepseek/",
+      "title": "我寫信跟 GPUtw 借了四張 RTX PRO 6000，想自己架 DeepSeek 寫程式",
+      "content_text": "GPUtw 贊助我八小時的四卡主機，讓我自己架 DeepSeek 寫程式。第一題跑出來，每秒只有 13.57 個 token，跟我的 Mac 跑 2-bit 差不多。開了 CUDA Graph，變成 103.87。真要自己付錢租，我會先把工作排好，免得四張卡一起等我回話。",
+      "date_published": "2026-12-27T00:00:00.000Z",
+      "date_modified": "2026-12-27T00:00:00.000Z",
+      "tags": [
+        "GPUtw",
+        "GPU",
+        "RTX PRO 6000",
+        "DeepSeek",
+        "SGLang",
+        "CUDA Graph",
+        "AI",
+        "雲端運算"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/gputw-4x-rtx-pro-6000-deepseek-cover.webp"
+    },
+    {
       "id": "opus-silently-removed-protein-sequences",
       "url": "https://b-log.to/ghostwritten/opus-silently-removed-protein-sequences/",
       "title": "Claude Opus 沒說一聲就刪掉蛋白質序列，Anthropic 研究員承認 Opus 5.6 對規則太緊張",
