@@ -1,5 +1,24 @@
 [
   {
+    "slug": "kenshi-yonezu-kick-back-lisa-doctor",
+    "title": "我不熟米津玄師，但我知道那個等著聽〈KICK BACK〉的歌迷在高興什麼",
+    "summary": "有個歌迷寫，看到舞者躺在地上，就知道〈KICK BACK〉要來了。他又說，米津玄師的現場最迷人的地方，就是永遠猜不到他下一秒會做什麼。我對米津這麼不熟，居然完全看得懂。因為我看到 LiSA 躺在地上，也知道〈DOCTOR〉要來了。",
+    "category": "文化觀察",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "tags": [
+      "米津玄師",
+      "LiSA",
+      "演唱會",
+      "追星",
+      "臺北大巨蛋",
+      "J-POP"
+    ],
+    "coverImage": "/content/img/2026/kenshi-yonezu-kick-back-lisa-doctor-cover.webp",
+    "accentColor": "#247489",
+    "readingTime": "8 min"
+  },
+  {
     "slug": "gputw-4x-rtx-pro-6000-deepseek",
     "title": "我寫信跟 GPUtw 借了四張 RTX PRO 6000，想自己架 DeepSeek 寫程式",
     "summary": "GPUtw 贊助我八小時的四卡主機，讓我自己架 DeepSeek 寫程式。第一題跑出來，每秒只有 13.57 個 token，跟我的 Mac 跑 2-bit 差不多。開了 CUDA Graph，變成 103.87。真要自己付錢租，我會先把工作排好，免得四張卡一起等我回話。",

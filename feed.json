@@ -6,6 +6,28 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "kenshi-yonezu-kick-back-lisa-doctor",
+      "url": "https://b-log.to/cultural-insights/kenshi-yonezu-kick-back-lisa-doctor/",
+      "title": "我不熟米津玄師，但我知道那個等著聽〈KICK BACK〉的歌迷在高興什麼",
+      "content_text": "有個歌迷寫，看到舞者躺在地上，就知道〈KICK BACK〉要來了。他又說，米津玄師的現場最迷人的地方，就是永遠猜不到他下一秒會做什麼。我對米津這麼不熟，居然完全看得懂。因為我看到 LiSA 躺在地上，也知道〈DOCTOR〉要來了。",
+      "date_published": "2026-12-28T00:00:00.000Z",
+      "date_modified": "2026-12-28T00:00:00.000Z",
+      "tags": [
+        "米津玄師",
+        "LiSA",
+        "演唱會",
+        "追星",
+        "臺北大巨蛋",
+        "J-POP"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/kenshi-yonezu-kick-back-lisa-doctor-cover.webp"
+    },
+    {
       "id": "gputw-4x-rtx-pro-6000-deepseek",
       "url": "https://b-log.to/tech-analysis/gputw-4x-rtx-pro-6000-deepseek/",
       "title": "我寫信跟 GPUtw 借了四張 RTX PRO 6000，想自己架 DeepSeek 寫程式",
