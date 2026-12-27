@@ -2325,6 +2325,13 @@
       "postUrl": "https://b-log.to/ghostwritten/opus-silently-removed-protein-sequences/",
       "facebookPostId": "1026818047191304_122123134335290922",
       "publishedAt": "2026-12-27T00:19:04.214Z"
+    },
+    "gputw-4x-rtx-pro-6000-deepseek": {
+      "status": "published",
+      "title": "我寫信跟 GPUtw 借了四張 RTX PRO 6000，想自己架 DeepSeek 寫程式",
+      "postUrl": "https://b-log.to/tech-analysis/gputw-4x-rtx-pro-6000-deepseek/",
+      "facebookPostId": "1026818047191304_122123167707290922",
+      "publishedAt": "2026-12-27T11:41:34.983Z"
     }
   }
 }
