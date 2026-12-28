@@ -1,5 +1,27 @@
 [
   {
+    "slug": "deepseek-stage-outfit-without-astra",
+    "title": "如果 Astra 沒有幫忙，DeepSeek 自己能做到什麼程度？",
+    "summary": "我本來想說，DeepSeek 大概就做個樣子出來吧，沒想到連荷葉邊都做得出來。封面左邊是它交的原稿，右邊是它自己修完的版本。Astra 只告訴它哪裡有問題，附上量測結果，沒給它看自己是怎麼修的。",
+    "category": "AI 分析",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-28T00:00:00Z",
+    "tags": [
+      "DeepSeek",
+      "DeepSeek-V4.1-Flash-1214",
+      "GPT-6.3 Astra",
+      "GPUtw",
+      "Blender",
+      "3D 建模",
+      "T3 Code",
+      "AI 代理"
+    ],
+    "coverImage": "/content/img/2026/deepseek-stage-outfit-without-astra-cover.webp",
+    "coverFit": "contain",
+    "accentColor": "#aa302b",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "kenshi-yonezu-kick-back-lisa-doctor",
     "title": "我不熟米津玄師，但我知道那個等著聽〈KICK BACK〉的歌迷在高興什麼",
     "summary": "有個歌迷寫，看到舞者躺在地上，就知道〈KICK BACK〉要來了。他又說，米津玄師的現場最迷人的地方，就是永遠猜不到他下一秒會做什麼。我對米津這麼不熟，居然完全看得懂。因為我看到 LiSA 躺在地上，也知道〈DOCTOR〉要來了。",
