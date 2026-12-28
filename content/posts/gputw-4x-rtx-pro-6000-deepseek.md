@@ -118,6 +118,12 @@ CUDA Graph 可以把 GPU 要反覆執行的一連串操作先記下來，之後�
 
 同一台機器、同樣四張卡，連模型都不用換。
 
+還有，走 OpenCode Go 的時候，光看「DeepSeek V4.1 Flash」這個名字，我怎麼知道供應商拿到官方權重以後，有沒有再量化過？
+
+11 月就有人問過這件事，[OpenCode 的 Dax 當時否認有再量化 DeepSeek](https://x.com/thdxr/status/2122698154210644405)。為什麼多寫一個「再」字？拿我這次跑的 1214 版來說，[DeepSeek 官方的設定檔](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/config.json#L279)裡就寫了 FP8 和 FP4。
+
+我在 Mac 上跑 2-bit，是我自己選的。租 GPUtw 的主機來跑，要不要再量化也由我決定。這次我直接用 DeepSeek 釋出的權重，SGLang 實際載入了哪一份、用了哪些參數，我都可以自己上去查。
+
 ## 拿到這台機器以後，我跑了什麼
 
 第一題的靈感就來自五天前 Opus 5.6 發現的那一格。

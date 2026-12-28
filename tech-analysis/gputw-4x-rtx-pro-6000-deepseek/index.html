@@ -327,6 +327,9 @@
 <p>兩次生成的內容和長度不同，這個倍數不能直接拿去乘整個任務的完成時間。</p>
 <p>這就是我一直想自己架模型的原因之一。以前在 OpenCode 上碰到 DeepSeek 變慢，我能做的事情是換一家供應商，或者等他們處理。這次我可以直接叫 Astra 去看 SGLang 啟動的時候到底下了哪些參數，改完再跑一次。</p>
 <p>同一台機器、同樣四張卡，連模型都不用換。</p>
+<p>還有，走 OpenCode Go 的時候，光看「DeepSeek V4.1 Flash」這個名字，我怎麼知道供應商拿到官方權重以後，有沒有再量化過？</p>
+<p>11 月就有人問過這件事，<a href="https://x.com/thdxr/status/2122698154210644405">OpenCode 的 Dax 當時否認有再量化 DeepSeek</a>。為什麼多寫一個「再」字？拿我這次跑的 1214 版來說，<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/config.json#L279">DeepSeek 官方的設定檔</a>裡就寫了 FP8 和 FP4。</p>
+<p>我在 Mac 上跑 2-bit，是我自己選的。租 GPUtw 的主機來跑，要不要再量化也由我決定。這次我直接用 DeepSeek 釋出的權重，SGLang 實際載入了哪一份、用了哪些參數，我都可以自己上去查。</p>
 <h2 id="section-5">拿到這台機器以後，我跑了什麼</h2>
 <p>第一題的靈感就來自五天前 Opus 5.6 發現的那一格。</p>
 <p>Astra 另外寫了一套有時間偏移問題的程式，讓 DeepSeek 找出錯誤並修好。後面還有多視角幾何校正、衣服穿模、攝影機座標轉換等問題，全部使用獨立的合成資料。私人專案的原始碼、演唱會影音、人物模型和 LVC 的權重，都沒有交給 DeepSeek。</p>
