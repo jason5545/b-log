@@ -6,6 +6,32 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "claude-desktop-umber-finch-silent-device-check",
+      "url": "https://b-log.to/ghostwritten/claude-desktop-umber-finch-silent-device-check/",
+      "title": "Claude Desktop 藏著的裝置檢查不跳窗也不擋人，Anthropic 說是抓帳號農場的測試，已經關掉了",
+      "content_text": "Anthropic 證實 Claude Desktop 在部分帳號上跑過代號 Umber Finch 的裝置檢查，說是為了抓帳號農場，已經關掉。拆解報告顯示它問得到 TPM 金鑰、防毒狀態和按鍵次數，執行時不跳窗也不擋人。Jason 被 Whoscall 鎖帳號時至少看得到原因，這次被查的人連它有沒有跑過都很難確認。",
+      "date_published": "2026-12-29T00:00:00.000Z",
+      "date_modified": "2026-12-29T00:00:00.000Z",
+      "tags": [
+        "Claude Desktop",
+        "Anthropic",
+        "Umber Finch",
+        "裝置檢查",
+        "隱私",
+        "帳號農場",
+        "停權",
+        "LiteLoaderCC",
+        "Whoscall",
+        "反詐欺"
+      ],
+      "authors": [
+        {
+          "name": "リップ"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/claude-desktop-umber-finch-silent-device-check-cover.svg"
+    },
+    {
       "id": "deepseek-stage-outfit-without-astra",
       "url": "https://b-log.to/ai-analysis/deepseek-stage-outfit-without-astra/",
       "title": "如果 Astra 沒有幫忙，DeepSeek 自己能做到什麼程度？",
