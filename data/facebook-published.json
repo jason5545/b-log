@@ -2346,6 +2346,13 @@
       "postUrl": "https://b-log.to/ai-analysis/deepseek-stage-outfit-without-astra/",
       "facebookPostId": "1026818047191304_122123212383290922",
       "publishedAt": "2026-12-28T02:45:33.432Z"
+    },
+    "claude-desktop-umber-finch-silent-device-check": {
+      "status": "published",
+      "title": "Claude Desktop 藏著的裝置檢查不跳窗也不擋人，Anthropic 說是抓帳號農場的測試，已經關掉了",
+      "postUrl": "https://b-log.to/ghostwritten/claude-desktop-umber-finch-silent-device-check/",
+      "facebookPostId": "1026818047191304_122123291643290922",
+      "publishedAt": "2026-12-29T05:09:36.568Z"
     }
   }
 }
