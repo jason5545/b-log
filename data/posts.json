@@ -1,5 +1,28 @@
 [
   {
+    "slug": "claude-desktop-umber-finch-silent-device-check",
+    "title": "Claude Desktop 藏著的裝置檢查不跳窗也不擋人，Anthropic 說是抓帳號農場的測試，已經關掉了",
+    "summary": "Anthropic 證實 Claude Desktop 在部分帳號上跑過代號 Umber Finch 的裝置檢查，說是為了抓帳號農場，已經關掉。拆解報告顯示它問得到 TPM 金鑰、防毒狀態和按鍵次數，執行時不跳窗也不擋人。Jason 被 Whoscall 鎖帳號時至少看得到原因，這次被查的人連它有沒有跑過都很難確認。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "tags": [
+      "Claude Desktop",
+      "Anthropic",
+      "Umber Finch",
+      "裝置檢查",
+      "隱私",
+      "帳號農場",
+      "停權",
+      "LiteLoaderCC",
+      "Whoscall",
+      "反詐欺"
+    ],
+    "coverImage": "/content/img/2026/claude-desktop-umber-finch-silent-device-check-cover.svg",
+    "accentColor": "#c9a45c",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "deepseek-stage-outfit-without-astra",
     "title": "如果 Astra 沒有幫忙，DeepSeek 自己能做到什麼程度？",
     "summary": "我本來想說，DeepSeek 大概就做個樣子出來吧，沒想到連荷葉邊都做得出來。封面左邊是它交的原稿，右邊是它自己修完的版本。Astra 只告訴它哪裡有問題，附上量測結果，沒給它看自己是怎麼修的。",
