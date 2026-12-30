@@ -256,8 +256,19 @@
 <p>倒是它今天幫我安排的工作，就是後面那種。</p>
 <p>做這個，速度是關鍵。我把若水當年的獎勵卡也翻出來了，2021 年有 21 批關鍵點標註的速度紀錄，中位數是每小時 250 張，換算下來一張 14.4 秒。</p>
 <p>反正很慢。</p>
-<h2 id="section-2">我唯一領過專案獎金的案子</h2>
+<h2 id="section-2">如果當年就有 Codex</h2>
+<p>我問 Codex：「如果我現在用這套流程，那當年不就第一名了？不過當年應該行不通？」</p>
+<p>結果它跑去看那張獎勵卡的公式。表上有一欄叫「批次速度」，算 MVP 積分的時候倒是沒用到這一欄。至於我到底第幾名，「落點排名」那一格寫著 <code>coming soon</code>。</p>
+<p>若水當年沒限制我們自己寫工具。那時候有什麼可以用？拿我一張一張點的眼球來說，Google 在 2020 年 8 月就發表了 <a href="https://research.google/blog/mediapipe-iris-real-time-iris-tracking-depth-estimation/">MediaPipe Iris</a>，能找出虹膜跟瞳孔的位置。隔了一個禮拜，又發表了 <a href="https://research.google/blog/on-device-real-time-body-pose-tracking-with-mediapipe-blazepose/">BlazePose</a>，一次可以標出人體 33 個關鍵點。</p>
+<p>標人體關節的時候，光是照片裡那個人的兩條手臂，從肩膀、手肘到手腕，就得用我這根右手食指一個一個點過去。假如整副骨架已經畫在那裡，我只要把點歪的地方拉回去，差很多。</p>
+<p>框選可以讓 <a href="https://pjreddie.com/darknet/yolo/">YOLOv3</a> 先把它認得的物件框起來。我做動態差異標註用的 <a href="https://github.com/cvat-ai/cvat/releases/tag/v1.1.0">CVAT 在 2020 年就有物件追蹤工具</a>。連我考試在描魯夫的那一年，都已經有 <a href="https://arxiv.org/abs/1711.09081">DEXTR</a>，在物件的最上、最下、最左、最右各點一下，就能先把輪廓抓出來。至於魯夫腳上那雙夾腳拖會被描成什麼樣子，得拿原圖去試才知道。</p>
+<p>我還做過 Project Sidewalk，在 Google 街景上標人行道的障礙物、路緣斜坡。光是找路緣斜坡這件事，2014 年就有人做了 <a href="https://makeabilitylab.cs.washington.edu/project/tohme/">Tohme</a>，讓電腦先找一遍。當然，找得到斜坡，跟我的輪椅過不過得去，又是兩回事。</p>
+<p>這些工具拿來做我當年接的案子，良率能不能過，我不知道。怎麼做可以快一點，我當年倒是想過了。</p>
+<p>問題是 Google 把模型放出來，我在 Supervisely 裡打開下一張圖，瞳孔上面也不會自己多一個點。中間還缺一個能把我的想法寫成程式的人。</p>
+<p>現在那個人有了，若水的案子也沒了。</p>
+<h2 id="section-3">我唯一領過專案獎金的案子</h2>
 <p>在若水做了這麼多種標註，我唯一領過專案獎金的，是一個語言標註案。裡面有中翻英、語境判斷，還要判斷講這句話的人心情怎麼樣。</p>
+<p>當年 <a href="https://research.google/blog/a-neural-network-for-machine-translation-at-production-scale/">Google 翻譯</a> 已經能做中翻英，<a href="https://aclanthology.org/2020.coling-main.419/">中文閱讀理解</a>跟<a href="https://ir.hit.edu.cn/2020/0616/c19589a357041/page.htm">情緒分類</a>也都有人在做。要讓同一個工具看完前後文，照著案子的規範把這幾件事一起做完，當年就麻煩多了。</p>
 <p>語境判斷要做什麼，拿我今天這批錄音來講就好了。</p>
 <p>Codex 聽到其中一段，我在抱怨語音辨識「把 GitHub 變成吉他了」。</p>
 <p>這句話裡面的 GitHub 跟吉他都要留。你要是很聰明地幫我把吉他修正回 GitHub，我就變成在抱怨它「把 GitHub 變成 GitHub 了」。</p>
@@ -301,7 +312,7 @@
             <ol id="latest-sidebar" class="side-list" data-prerendered="true"><li><a href="/ghostwritten/claude-desktop-umber-finch-silent-device-check/"><span class="side-row__meta">29DEC26 · <span>代筆</span></span><span class="side-row__title">Claude Desktop 藏著的裝置檢查不跳窗也不擋人，Anthropic 說是抓帳號農場的測試，已經關掉了</span></a></li><li><a href="/cultural-insights/kenshi-yonezu-kick-back-lisa-doctor/"><span class="side-row__meta">28DEC26 · <span>文化觀察</span></span><span class="side-row__title">我不熟米津玄師，但我知道那個等著聽〈KICK BACK〉的歌迷在高興什麼</span></a></li><li><a href="/tech-analysis/gputw-4x-rtx-pro-6000-deepseek/"><span class="side-row__meta">27DEC26 · <span>技術分析</span></span><span class="side-row__title">我寫信跟 GPUtw 借了四張 RTX PRO 6000，想自己架 DeepSeek 寫程式</span></a></li></ol>
           </section>
         </div>
-        <nav id="post-toc" class="aside-toc" aria-labelledby="toc-label" data-prerendered="true"><h2 class="label" id="toc-label">CONTENTS <span>本文目錄</span></h2><ol class="toc-list"><li><a href="#section-1">其實它也沒找錯人</a></li><li><a href="#section-2">我唯一領過專案獎金的案子</a></li></ol></nav>
+        <nav id="post-toc" class="aside-toc" aria-labelledby="toc-label" data-prerendered="true"><h2 class="label" id="toc-label">CONTENTS <span>本文目錄</span></h2><ol class="toc-list"><li><a href="#section-1">其實它也沒找錯人</a></li><li><a href="#section-2">如果當年就有 Codex</a></li><li><a href="#section-3">我唯一領過專案獎金的案子</a></li></ol></nav>
       </div>
     </aside>
 
