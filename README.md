@@ -39,8 +39,8 @@ Only `slug`, `title`, `summary`, `category`, `author`, `publishedAt`, and `tags`
 
 1. Fork or clone the repository.
 2. Install dependencies with `npm install --no-package-lock` on Node.js 24.
-3. Run `npm run build:site` to generate and validate the public files in `dist/site`.
-4. Preview locally with `npx wrangler dev --config workers/site/wrangler.json`. The media routes run separately.
+3. Run `npm run build:site` to generate the assets in `dist/site` and the sidebar Worker in `dist/worker`. Verify the combined pages with `npm run test:site`.
+4. Preview locally with `npx wrangler dev --config dist/worker/wrangler.json`. The media routes run separately.
 
 ## Create a post
 

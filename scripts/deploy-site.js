@@ -4,19 +4,24 @@ const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 const { setTimeout: wait } = require('node:timers/promises');
 const root = path.resolve(__dirname, '..');
-const config = 'workers/site/wrangler.json';
+const config = 'dist/worker/wrangler.json';
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
 const expected = fs.readFileSync(path.join(root, 'dist/site/_headers'), 'utf8')
   .match(/^  X-Site-Revision: ([a-f0-9]{24})$/m)[1];
 const latest = require('../data/posts.json').slice().sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))[0];
 const route = '/' + require('../config/categories.json').categoryMapping[latest.category] + '/' + latest.slug + '/';
+const article = fs.readFileSync(path.join(root, route, 'index.html'));
 
 async function live(url) {
   try {
     const response = await fetch('https://b-log.to' + url, {
-      method: 'HEAD', redirect: 'manual', cache: 'no-store', signal: AbortSignal.timeout(5000),
+      method: url === route ? 'GET' : 'HEAD', redirect: 'manual', cache: 'no-store', signal: AbortSignal.timeout(5000),
     });
-    return response.status === 200 && response.headers.get('x-site-revision') === expected;
+    const current = response.status === 200 && response.headers.get('x-site-revision') === expected;
+    if (url !== route) return current;
+    // 版本標頭也會出現在未組合的靜態檔，實際比對內容才能攔住缺少側欄的部署。
+    const body = Buffer.from(await response.arrayBuffer());
+    return current && response.headers.get('x-site-sidebar') === 'worker' && body.equals(article);
   } catch {
     return false;
   }

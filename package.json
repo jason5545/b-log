@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build:site": "bash scripts/build-site.sh",
+    "test:site": "node workers/site/test.mjs",
     "deploy:site": "npm run build:site && node scripts/deploy-site.js",
     "build:assets": "node scripts/build-assets.js",
     "fix:updatedat": "node scripts/strip-redundant-updatedat.js",

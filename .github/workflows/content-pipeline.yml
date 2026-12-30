@@ -59,6 +59,7 @@ jobs:
         if: github.event_name == 'pull_request'
         run: |
           npm run build:site
+          npm run test:site
           git status --short
           test -z "$(git status --porcelain)"
 

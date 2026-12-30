@@ -70,6 +70,11 @@ Jason 2026/10/31 開的分類（`代筆` → `/ghostwritten/`）：リップ自�
 - 內文第一段固定是說明：誰選題、誰動筆，講到 Jason 的部分從哪來（只用他發表過的文章和工作紀錄）。措辭リップ可以自己寫，第一篇（10/31 Jason 修正後）用第一人稱「這篇是我，リップ，自己挑題、自己動筆的……」。寫成一般段落，不包 HTML。
 - 樣式靠 `[data-category-theme="ghostwritten"] .post__body > p:first-child`，把第一段排成灰色註記、上面加 `GHOSTWRITTEN · 代筆` 標籤。第一段不是說明（例如前面插了語音播放器或圖片），樣式就會套錯或套不到。
 
+## 文章側欄
+
+- GitHub Pages 和 20i 的文章頁保留 RELATED、LATEST 完整清單。只在 Cloudflare 打包時拆出兩份清單，由主站 Worker 組回 HTML。CONTENTS 留在文章裡。
+- 改側欄時跑 `npm run build:site` 和 `npm run test:site`，逐篇比對組回的 HTML。部署與預覽用產生的 `dist/worker/wrangler.json`，不要單獨發布 `dist/site`。詳細流程見 [主站發布](docs/cloudflare-workers.md)。
+
 ## 20i 鏡像
 
 - `main` 的內容會原樣同步一份到 20i，兩邊路徑相同（Jason 2026/12/22 定）。12/30 主站改用 Cloudflare Workers Static Assets，20i 仍是完整鏡像，音訊和影片優先從 20i 讀取，GitHub Pages 留作影音備援。
