@@ -369,16 +369,22 @@ function extractAudioMarkers(markdown) {
     .filter(Boolean);
 }
 
+// CI 的 sparse checkout 不下載影音，仍要用同一份 Git 索引驗證檔名和分段。
+const indexedAudio = process.env.BLOG_SPARSE_MEDIA === '1'
+  ? require('node:child_process').execFileSync('git', ['ls-files', '-z', '--', 'content/audio/'],
+      { cwd: ROOT_DIR, encoding: 'utf8' }).split('\0').filter(Boolean).map(file => file.slice('content/audio/'.length))
+  : null;
+
 function getAudioPartIndexes(audioFile) {
   const ext = path.extname(audioFile);
   const basename = audioFile.slice(0, -ext.length);
   const prefix = `${basename}-part`;
 
-  if (!ext || !fs.existsSync(paths.audioDir)) {
+  if (!ext || (!indexedAudio && !fs.existsSync(paths.audioDir))) {
     return [];
   }
 
-  return fs.readdirSync(paths.audioDir)
+  return (indexedAudio || fs.readdirSync(paths.audioDir))
     .filter((file) => file.startsWith(prefix) && file.endsWith(ext))
     .map((file) => file.slice(prefix.length, -ext.length))
     .filter((part) => /^\d+$/.test(part))
@@ -390,7 +396,7 @@ function validateAudioFile(audioFile, context) {
   const directPath = path.join(paths.audioDir, audioFile);
   const ext = path.extname(audioFile);
   const basename = audioFile.slice(0, -ext.length);
-  const hasDirectFile = fs.existsSync(directPath);
+  const hasDirectFile = indexedAudio ? indexedAudio.includes(audioFile) : fs.existsSync(directPath);
   const partIndexes = getAudioPartIndexes(audioFile);
 
   if (!ext) {

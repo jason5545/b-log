@@ -42,3 +42,6 @@ gist_content.txt
 
 # 本機 MCP 設定（含 token）
 .perch/
+
+# Wrangler 本機快取
+.wrangler/

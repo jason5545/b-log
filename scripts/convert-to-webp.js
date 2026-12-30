@@ -13,6 +13,8 @@
 const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
+const consume = process.argv.includes('--consume');
+if (consume && process.env.GITHUB_ACTIONS !== 'true') throw new Error('僅 CI 可以移除已轉換的原圖');
 
 // 設定
 const CONFIG = {
@@ -56,7 +58,7 @@ async function convertToWebP(imagePath) {
   const webpExists = fs.existsSync(webpPath);
 
   // SVG 封面可能是用來替換既有封面，必須覆寫對應的 WebP
-  if (webpExists && !isSvg) {
+  if (webpExists && !isSvg && !consume) {
     console.log(`⏭️  跳過（已存在）: ${path.relative(CONFIG.imgDir, webpPath)}`);
     return { skipped: true };
   }
@@ -105,7 +107,7 @@ async function main() {
   // 檢查目錄是否存在
   if (!fs.existsSync(CONFIG.imgDir)) {
     console.log('❌ 圖片目錄不存在:', CONFIG.imgDir);
-    return;
+    throw new Error('缺少圖片目錄');
   }
 
   // 找出所有圖片
@@ -144,6 +146,11 @@ async function main() {
   console.log(`⏭️  已跳過: ${results.skipped.length} 個`);
   console.log(`❌ 轉換失敗: ${results.errors.length} 個`);
 
+  if (results.errors.length) throw new Error('圖片轉換失敗，停止發布');
+  // 只在 CI 的暫存工作目錄清掉已成功轉換、原稿仍在 Git 的來源圖。
+  if (consume) {
+    for (const { originalPath } of results.converted) fs.unlinkSync(originalPath);
+  }
   if (results.converted.length > 0) {
     const totalOriginal = results.converted.reduce((sum, r) => sum + r.originalSize, 0);
     const totalWebP = results.converted.reduce((sum, r) => sum + r.webpSize, 0);
@@ -156,4 +163,4 @@ async function main() {
 }
 
 // 執行
-main().catch(console.error);
+main().catch(error => { console.error(error); process.exitCode = 1; });

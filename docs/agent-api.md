@@ -1,6 +1,6 @@
 # b-log Agent API
 
-b-log is a static GitHub Pages site. It does not expose protected APIs, OAuth flows, or an MCP server.
+b-log serves static files through Cloudflare Workers Static Assets. It does not expose protected APIs, OAuth flows, or an MCP server.
 
 Agents can use these public resources:
 
@@ -10,6 +10,8 @@ Agents can use these public resources:
 - `GET /config/categories.json` - category label to URL slug mapping
 - `GET /sitemap.xml` - public URL index
 - `GET /.well-known/status.json` - static status document
+
+The homepage and public content endpoints return an `X-Site-Revision` header. Compare it across responses to check whether the same release is being served. Audio and video use separate routes and keep their existing URLs.
 
 Article URLs use this shape:
 

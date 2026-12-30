@@ -1,6 +1,6 @@
 name: 同步鏡像到 20i
 
-# main 上的檔案原樣同步到 20i，兩邊路徑相同。GitHub Pages 是主站，20i 供音訊與備援
+# main 上的檔案原樣同步到 20i，兩邊路徑相同。Cloudflare 是主站，20i 供影音與備援
 on:
   push:
     branches:
@@ -9,7 +9,6 @@ on:
   workflow_run:
     workflows:
       - "內容資料管線"
-      - "自動轉換圖片為 WebP"
       - "Facebook 發文管線"
     types:
       - completed
@@ -24,7 +23,12 @@ concurrency:
 
 jobs:
   mirror:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main'
+    # main 已有一趟 push 同步。只有管線另推了新提交才需要再同步。
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.head_branch == 'main' &&
+       github.event.workflow_run.event != 'pull_request' &&
+       github.event.workflow_run.head_sha != github.sha)
     runs-on: ubuntu-latest
     timeout-minutes: 30
 

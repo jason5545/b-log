@@ -1,6 +1,6 @@
 # b-log
 
-b-log 是一個雙重用途的內容系統：既是部落格，也是待辦清單。它是一個受 WordPress 啟發的靜態發布系統，專為 GitHub Pages 設計。每篇文章都是 Markdown 檔案，元數據存儲在單一 JSON 檔案中，前端使用輕量級的 HTML、CSS 和原生 JavaScript 渲染。
+b-log 用 Markdown 和 JSON 管理文章。GitHub Actions 產生靜態頁，主站使用 Cloudflare Workers Static Assets，影音優先從 20i 讀取。詳見[部署與 MCP 發文流程](docs/cloudflare-workers.md)。
 
 ## Repository layout
 
@@ -38,9 +38,9 @@ Only `slug`, `title`, `summary`, `category`, `author`, `publishedAt`, and `tags`
 ## Getting started
 
 1. Fork or clone the repository.
-2. Enable GitHub Pages (Settings > Pages > Deploy from `main` or `gh-pages`).
-3. Update the URLs in `feed.json` to match your Pages domain.
-4. Commit and push. Pages serves everything without a build step.
+2. Install dependencies with `npm install --no-package-lock` on Node.js 24.
+3. Run `npm run build:site` to generate and validate the public files in `dist/site`.
+4. Preview locally with `npx wrangler dev --config workers/site/wrangler.json`. The media routes run separately.
 
 ## Create a post
 

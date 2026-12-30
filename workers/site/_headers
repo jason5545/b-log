@@ -1,0 +1,9 @@
+/*
+  X-Site-Origin: cf-static
+  Access-Control-Allow-Origin: *
+/.well-known/api-catalog
+  Content-Type: application/linkset+json
+/content/posts/*
+  Content-Type: text/markdown; charset=utf-8
+/docs/agent-api.md
+  Content-Type: text/markdown; charset=utf-8

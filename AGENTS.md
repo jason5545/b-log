@@ -15,7 +15,8 @@
 
 - 改動文章或 `data/posts.json` 之後，跑 `node scripts/sync-feed.js`、`node scripts/generate-redirects.js`、`node scripts/generate-sitemap.js`，最後 `npm run validate` 要通過。
 - 改 `assets/css/*.css`、`assets/styles.css` 之後跑 `npm run build:assets`（會把 CSS 寫進四個根目錄 HTML），再跑 `node scripts/generate-redirects.js` 帶到文章頁。見下面「CSS 內嵌在 HTML」。
-- 產物沒同步，PR 檢查會直接失敗（`.github/workflows/content-pipeline.yml`）。推送 `main` 之後，內容資料管線與 Facebook 發文管線會自動接手。
+- 產物沒同步，PR 檢查會直接失敗（`.github/workflows/content-pipeline.yml`）。推送 `main` 之後，內容資料管線會先轉圖並驗證產物，部署 Cloudflare 主站成功後才觸發 Facebook。MCP 和本機走同一條管線。
+- 可直接跑 `npm run build:site` 一次產生並驗證，封面有異動時一起提交 `data/cover-sources.json`。部署方式見 [主站發布](docs/cloudflare-workers.md)。
 
 ## 草稿直接貼對話，不用草稿系統
 
@@ -71,7 +72,7 @@ Jason 2026/10/31 開的分類（`代筆` → `/ghostwritten/`）：リップ自�
 
 ## 20i 鏡像
 
-- `main` 的內容會原樣同步一份到 20i，兩邊路徑相同（Jason 2026/12/22 定）。GitHub Pages 是主站，音訊和影片優先從 20i 讀取（12/24）。
+- `main` 的內容會原樣同步一份到 20i，兩邊路徑相同（Jason 2026/12/22 定）。12/30 主站改用 Cloudflare Workers Static Assets，20i 仍是完整鏡像，音訊和影片優先從 20i 讀取，GitHub Pages 留作影音備援。
 - 流程是 `.github/workflows/mirror-20i.yml` 加 `scripts/mirror-20i.sh`：push 或內容管線跑完就同步，斷線會重試，最後逐檔比對內容，有差異就失敗。
 - 只從 GitHub 往 20i 單向同步。不要直接改 20i 上的檔案，下次同步會蓋掉；只有主機自己的 `.htaccess` 不會動。
 - 影音分流在 `workers/audio-router/`（Cloudflare Worker，只管 `/content/audio/*` 和 `/content/video/*`）。先向 20i 拿，逾時、出錯或沒有這個檔就改拿 GitHub，網址不變。回應標頭 `X-Audio-Origin` 或 `X-Video-Origin` 會標出來源。改完先跑 `node workers/audio-router/test.mjs`，全過才 `wrangler deploy`。

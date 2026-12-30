@@ -1,6 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
+const { createHash } = require('node:crypto');
+const HASH_PATH = path.join(__dirname, '../data/cover-sources.json');
 
 const ROOT_DIR = path.join(__dirname, '..');
 const POSTS_PATH = path.join(ROOT_DIR, 'data/posts.json');
@@ -17,18 +19,10 @@ function getVariantPath(imagePath, width) {
   return path.join(parsed.dir, `${parsed.name}-${width}w${parsed.ext}`);
 }
 
-function variantNeedsUpdate(imagePath, variantPath) {
-  if (FORCE || !fs.existsSync(variantPath)) return true;
-
-  const sourceStat = fs.statSync(imagePath);
-  const variantStat = fs.statSync(variantPath);
-  return sourceStat.mtimeMs > variantStat.mtimeMs;
-}
-
-async function generateVariant(imagePath, width, sourceWidth) {
+async function generateVariant(imagePath, width, sourceWidth, changed) {
   const variantPath = getVariantPath(imagePath, width);
   const existed = fs.existsSync(variantPath);
-  if (sourceWidth <= width || !variantNeedsUpdate(imagePath, variantPath)) return false;
+  if (sourceWidth <= width || (existed && !changed && !FORCE)) return false;
 
   await sharp(imagePath)
     .resize({ width, withoutEnlargement: true })
@@ -42,25 +36,31 @@ async function generateVariant(imagePath, width, sourceWidth) {
 async function main() {
   const posts = JSON.parse(fs.readFileSync(POSTS_PATH, 'utf8'));
   const coverImages = new Set(posts.map((post) => post.coverImage).filter(Boolean));
+  // checkout 會重設檔案時間。用原圖內容判斷，避免每次發文都重壓舊圖。
+  const previous = fs.existsSync(HASH_PATH) ? JSON.parse(fs.readFileSync(HASH_PATH, 'utf8')) : {};
+  const hashes = {};
   let generatedCount = 0;
 
-  for (const coverImage of coverImages) {
+  for (const coverImage of [...coverImages].sort()) {
     const imagePath = imageUrlToPath(coverImage);
     if (!imagePath || !fs.existsSync(imagePath)) continue;
 
     const ext = path.extname(imagePath).toLowerCase();
     if (ext !== '.webp') continue;
 
+    const digest = createHash('sha256').update(fs.readFileSync(imagePath)).digest('hex');
+    hashes[coverImage] = digest;
     const metadata = await sharp(imagePath).metadata();
     if (!metadata.width) continue;
 
     for (const width of RESPONSIVE_WIDTHS) {
-      if (await generateVariant(imagePath, width, metadata.width)) {
+      if (await generateVariant(imagePath, width, metadata.width, previous[coverImage] !== digest)) {
         generatedCount++;
       }
     }
   }
 
+  fs.writeFileSync(HASH_PATH, JSON.stringify(hashes, null, 2) + '\n');
   if (generatedCount === 0) {
     console.log('✅ 回應式圖片變體已是最新');
   } else {

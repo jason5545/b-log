@@ -8,7 +8,7 @@
 
 - **自動化**：推送圖片後自動轉換
 - **品質保證**：使用 sharp 套件，品質設定 85
-- **降級方案**：保留原始檔案，使用 `<picture>` 標籤
+- **原圖**：本機預設保留。CI 轉換成功後才移除，原稿仍在 Git 歷史
 - **效能提升**：平均減少 15-35% 檔案大小
 - **懶載入**：自動加入 `loading="lazy"` 屬性
 
@@ -43,7 +43,7 @@ scripts/
 └── README-webp.md          # 本說明文件
 
 .github/workflows/
-└── convert-to-webp.yml     # GitHub Actions workflow
+└── content-pipeline.yml     # GitHub Actions workflow
 ```
 
 ## ⚙️ 設定參數
@@ -62,34 +62,11 @@ const CONFIG = {
 
 ### update-image-refs.js
 
-自動將：
+將 Markdown 圖片、文章清單與 Feed 中已有對應 WebP 的圖片改用 `.webp`。每次以原圖內容和 `data/cover-sources.json` 比對，避免在新的 checkout 重新壓縮舊圖。
 
-```markdown
-![alt text](../img/2015/photo.jpg)
-```
+## GitHub Actions 觸發條件
 
-轉換為：
-
-```html
-<picture>
-  <source srcset="content/img/2015/photo.webp" type="image/webp">
-  <img src="content/img/2015/photo.jpg" alt="alt text" loading="lazy">
-</picture>
-```
-
-**注意**：文章頁會在內容管線中預先渲染 Markdown，圖片路徑會自動轉換為根目錄絕對路徑（`/content/img/...`）。
-
-## 🔧 GitHub Actions 觸發條件
-
-```yaml
-on:
-  push:
-    branches: [main]
-    paths:
-      - 'content/img/**/*.jpg'
-      - 'content/img/**/*.jpeg'
-      - 'content/img/**/*.png'
-```
+MCP 和本機推送 `main` 後由[內容管線](../.github/workflows/content-pipeline.yml)依序處理 JPG、JPEG、PNG、SVG、縮圖和文章頁。轉換失敗時停止部署。
 
 ## 📊 效能指標
 
@@ -105,7 +82,6 @@ on:
 ## 🎨 瀏覽器相容性
 
 - **WebP 支援**：Chrome, Edge, Firefox, Safari 14+
-- **降級方案**：不支援 WebP 的瀏覽器自動使用原始圖片
 - **懶載入**：現代瀏覽器原生支援 `loading="lazy"`
 
 ## 🔍 疑難排解
@@ -127,13 +103,13 @@ on:
 ### GitHub Actions 失敗
 
 檢查：
-1. workflow 檔案路徑：`.github/workflows/convert-to-webp.yml`
+1. workflow 檔案路徑：`.github/workflows/content-pipeline.yml`
 2. 權限設定：`contents: write`
 3. Actions 頁面的錯誤訊息
 
 ## 📝 注意事項
 
-1. **保留原始檔案**：不會刪除原始圖片，作為降級方案
+1. **保留原始檔案**：本機轉換保留原圖，CI 轉換成功後可從發文提交找回原圖
 2. **冪等性**：重複執行不會產生重複轉換
 3. **路徑正規化**：自動將反斜線轉換為正斜線（Web 標準）
 4. **UTF-8 相容**：完整支援中文檔名

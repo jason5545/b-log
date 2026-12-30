@@ -1,4 +1,6 @@
-# Cloudflare Pages 部署指南
+# Cloudflare Pages 部署指南（舊方案）
+
+目前主站使用 [Workers Static Assets](cloudflare-workers.md)。這份文件保留給另行使用 Pages 的站點。
 
 本指南說明如何將 b-log 部署到 Cloudflare Pages，並可選擇啟用瀏覽次數功能。
 

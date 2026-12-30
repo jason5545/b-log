@@ -2,218 +2,75 @@ name: 內容資料管線
 
 on:
   push:
-    branches:
-      - main
-    paths:
-      - 'index.html'
-      - 'about.html'
-      - 'gadgets.html'
-      - 'content/posts/**'
-      - 'data/posts.json'
-      - 'config/categories.json'
-      - 'assets/main.js'
-      - 'assets/main.min.js'
-      - 'assets/main-static.js'
-      - 'assets/main-static.min.js'
-      - 'assets/shared-ui.js'
-      - 'assets/styles.css'
-      - 'assets/styles.min.css'
-      - 'assets/css/**'
-      - 'post.html'
-      - 'package.json'
-      - 'scripts/build-assets.js'
-      - 'scripts/inline-css.js'
-      - 'scripts/generate-responsive-images.js'
-      - 'scripts/generate-redirects.js'
-      - 'scripts/generate-sitemap.js'
-      - 'scripts/sync-feed.js'
-      - 'scripts/validate-content.js'
+    branches: [main]
+    paths-ignore:
+      - 'data/facebook-published.json'
+      - 'data/facebook-video/**'
+      - 'workers/audio-router/**'
+      - 'README.md'
+      - 'AGENTS.md'
   pull_request:
-    branches:
-      - main
-    paths:
-      - 'index.html'
-      - 'about.html'
-      - 'gadgets.html'
-      - 'content/posts/**'
-      - 'data/posts.json'
-      - 'config/categories.json'
-      - 'assets/main.js'
-      - 'assets/main.min.js'
-      - 'assets/main-static.js'
-      - 'assets/main-static.min.js'
-      - 'assets/shared-ui.js'
-      - 'assets/styles.css'
-      - 'assets/styles.min.css'
-      - 'assets/css/**'
-      - 'post.html'
-      - 'package.json'
-      - 'scripts/build-assets.js'
-      - 'scripts/inline-css.js'
-      - 'scripts/generate-responsive-images.js'
-      - 'scripts/generate-redirects.js'
-      - 'scripts/generate-sitemap.js'
-      - 'scripts/sync-feed.js'
-      - 'scripts/validate-content.js'
-  # 圖片管線用 GITHUB_TOKEN 推送不會觸發 push 事件，
-  # 因此在它完成後再跑一次，讓靜態文章頁的 og:image 更新為 WebP 路徑
-  workflow_run:
-    workflows:
-      - "自動轉換圖片為 WebP"
-    types:
-      - completed
+    branches: [main]
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   content-pipeline:
-    if: >-
-      github.event_name != 'workflow_run' ||
-      (
-        github.event.workflow_run.conclusion == 'success' &&
-        github.event.workflow_run.head_branch == 'main'
-      )
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     permissions:
       contents: write
-    # 連續推送（例如新增文章後馬上改代筆作者、或推圖片觸發 WebP 管線）會讓好幾趟管線同時跑，
-    # 各自產生 feed.json、index.html、靜態頁後，後到的那趟 rebase 會撞衝突而失敗。
-    # main 上一次只跑一趟，後面的排隊；排隊中又來新的，只留最新那趟。
+    environment: ${{ github.event_name == 'pull_request' && 'validation' || 'b-log-production' }}
     concurrency:
       group: content-pipeline-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
       cancel-in-progress: false
-
+    env:
+      BLOG_SPARSE_MEDIA: '1'
     steps:
-      - name: 檢出程式碼
-        uses: actions/checkout@v4
+      - name: 檢出主站，影音只取檔名
+        uses: actions/checkout@v6
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          # 非 PR 一律從 main 最新狀態產生，排隊等到的那趟才會包含前一趟推上去的產物與之後的推送
           ref: ${{ github.event_name != 'pull_request' && 'main' || '' }}
+          persist-credentials: ${{ github.event_name != 'pull_request' }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/content/audio/
+            !/content/video/
 
-      - name: 設定 Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '24'
+          package-manager-cache: false
 
-      - name: 安裝相依套件
-        run: npm install --no-package-lock
+      - name: 安裝建置套件
+        run: npm install --no-package-lock --no-audit --no-fund
 
-      - name: 移除與發布日相同的 updatedAt
-        run: npm run fix:updatedat
-
-      - name: 同步 minified assets
-        run: npm run build:assets
-
-      - name: 產生回應式圖片變體
-        run: node scripts/generate-responsive-images.js
-
-      - name: 驗證最新文章年份
+      - name: 核對最新文章年份
         run: |
-          LATEST_PUBLISHED_AT=$(jq -r 'max_by(.publishedAt).publishedAt // empty' data/posts.json)
-          LATEST_SLUG=$(jq -r 'max_by(.publishedAt).slug // empty' data/posts.json)
+          LATEST=$(jq -er 'max_by(.publishedAt).publishedAt' data/posts.json)
+          echo "最新文章 $LATEST"
+          [[ ${LATEST:0:4} == "$(date -u +%Y)" ]]
 
-          if [[ -z "$LATEST_PUBLISHED_AT" || -z "$LATEST_SLUG" ]]; then
-            echo "❌ 錯誤：無法從 posts.json 取得最新文章資訊"
-            exit 1
-          fi
-
-          LATEST_YEAR="${LATEST_PUBLISHED_AT:0:4}"
-          CURRENT_YEAR=$(date -u +%Y)
-
-          echo "最新文章: $LATEST_SLUG"
-          echo "發布日期: $LATEST_PUBLISHED_AT"
-          echo "年份檢查: $LATEST_YEAR vs $CURRENT_YEAR"
-
-          if [[ "$LATEST_YEAR" != "$CURRENT_YEAR" ]]; then
-            echo "❌ 最新文章年份為 $LATEST_YEAR，應為 $CURRENT_YEAR"
-            exit 1
-          fi
-
-      - name: 生成文章靜態頁與重定向
-        run: node scripts/generate-redirects.js
-
-      - name: 生成 Sitemap
-        run: node scripts/generate-sitemap.js
-
-      - name: 同步 Feed
-        run: node scripts/sync-feed.js
-
-      - name: 驗證內容一致性
-        run: npm run validate
-
-      - name: 檢查變更
-        id: check_changes
+      - name: PR 驗證產物
+        if: github.event_name == 'pull_request'
         run: |
-          if [[ -n $(git status --porcelain) ]]; then
-            echo "has_changes=true" >> $GITHUB_OUTPUT
-            echo "發現需同步的產出檔案"
-          else
-            echo "has_changes=false" >> $GITHUB_OUTPUT
-            echo "產出檔案已是最新"
-          fi
-
-      - name: PR 檢查（禁止未同步產出）
-        if: github.event_name == 'pull_request' && steps.check_changes.outputs.has_changes == 'true'
-        run: |
-          echo "❌ 偵測到未同步的產出檔案，請先更新後再送出 PR"
+          npm run build:site
           git status --short
-          git diff --stat
-          exit 1
+          test -z "$(git status --porcelain)"
 
-      - name: 提交同步結果
-        if: github.event_name != 'pull_request' && steps.check_changes.outputs.has_changes == 'true'
-        run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add index.html post.html about.html gadgets.html data/posts.json feed.json sitemap.xml assets/main.min.js assets/main-static.min.js assets/styles.min.css content/img/ */*/index.html
-          git commit -m "chore: sync content artifacts
+      - name: 轉圖、建置、驗證並同步 main
+        if: github.event_name != 'pull_request'
+        run: bash scripts/sync-site-ci.sh
 
-          - regenerate static article routes
-          - rebuild minified assets
-          - refresh sitemap.xml
-          - sync feed.json"
-
-      - name: 推送變更（含 rebase 防止競爭條件）
-        if: github.event_name != 'pull_request' && steps.check_changes.outputs.has_changes == 'true'
-        run: |
-          # 產出檔都是由原始內容重新產生的，rebase 撞衝突時不硬合：
-          # 丟掉這趟的產物，換到 main 最新狀態重新產生再推，最多試三次。
-          regenerate() {
-            npm run fix:updatedat
-            npm run build:assets
-            node scripts/generate-responsive-images.js
-            node scripts/generate-redirects.js
-            node scripts/generate-sitemap.js
-            node scripts/sync-feed.js
-            npm run validate
-          }
-
-          for attempt in 1 2 3; do
-            if git pull --rebase origin main && git push origin HEAD:main; then
-              echo "✅ 第 ${attempt} 次推送成功"
-              exit 0
-            fi
-
-            echo "⚠️ 第 ${attempt} 次推送失敗（main 在這趟執行期間有新提交），改從最新的 main 重新產生"
-            git rebase --abort 2>/dev/null || true
-            git fetch origin main
-            git reset --hard origin/main
-            git clean -fd
-            regenerate
-
-            if [[ -z $(git status --porcelain) ]]; then
-              echo "✅ 最新的 main 產出檔已是最新，不需要再推"
-              exit 0
-            fi
-
-            git add index.html post.html about.html gadgets.html data/posts.json feed.json sitemap.xml assets/main.min.js assets/main-static.min.js assets/styles.min.css content/img/ */*/index.html
-            git commit -m "chore: sync content artifacts
-
-          - regenerate static article routes
-          - rebuild minified assets
-          - refresh sitemap.xml
-          - sync feed.json"
-          done
-
-          echo "❌ 重試三次仍無法推送"
-          exit 1
+      - name: 部署 Cloudflare 主站並確認版本
+        if: github.event_name != 'pull_request'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.BLOG_WORKER_TOKEN }}
+          WRANGLER_SEND_METRICS: 'false'
+          WRANGLER_HIDE_BANNER: 'true'
+        run: node scripts/deploy-site.js
