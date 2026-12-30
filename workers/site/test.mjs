@@ -6,6 +6,7 @@ import { createSidebars } from '../../scripts/site-sidebars.js';
 
 const live = process.argv.includes('--live');
 const read = path => fs.readFileSync(path);
+const etagFor = html => `W/"${createHash('sha256').update(html).digest('hex').slice(0, 24)}"`;
 const { categoryMapping } = JSON.parse(read('config/categories.json'));
 const posts = JSON.parse(read('data/posts.json'));
 const routes = new Set(posts.map(post => `/${categoryMapping[post.category]}/${post.slug}/`));
@@ -47,7 +48,8 @@ async function checkPage(route) {
   assert.ok(body.equals(full), `完整 HTML 不符：${route}`);
   if (routes.has(route)) {
     assert.equal(headers.get('x-site-sidebar'), 'worker', route);
-    assert.equal(headers.get('etag'), `W/"${createHash('sha256').update(full).digest('hex').slice(0, 24)}"`, route);
+    // 公開站的 CDN 可能省略 HTML 的 ETag。仍逐篇核對完整內容，並另送條件式請求。
+    if (!live || headers.has('etag')) assert.equal(headers.get('etag'), etagFor(full), route);
     assert.equal(asset.toString().match(/data-sidebar><\/ol>/g)?.length, 2, route);
     assert.ok(!asset.includes('class="side-list" data-prerendered="true"'), route);
   } else {
@@ -77,8 +79,11 @@ try {
   const head = await request(first, { method: 'HEAD' });
   assert.equal(head.status, 200);
   assert.equal(head.body.length, 0);
-  const etag = head.headers.get('etag');
-  assert.ok(etag && etag === query.headers.get('etag'));
+  const etag = etagFor(article);
+  for (const res of [head, query]) {
+    if (!live || res.headers.has('etag')) assert.equal(res.headers.get('etag'), etag);
+    assert.equal(res.headers.get('x-site-sidebar'), 'worker');
+  }
   const match = await request(first, { headers: { 'if-none-match': etag } });
   assert.equal(match.status, 304);
   assert.equal(match.body.length, 0);

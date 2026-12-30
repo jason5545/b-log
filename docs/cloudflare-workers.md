@@ -14,7 +14,7 @@
 
 `scripts/generate-redirects.js` 照常產生完整文章頁，供 GitHub Pages 和 20i 使用。只有 `scripts/package-site.js` 打包給 Cloudflare 時，才從文章頁抽出 RELATED 和 LATEST，保留原位的空清單。CONTENTS、正文與內嵌 CSS 都保留。舊分類轉址頁原樣複製。
 
-`scripts/site-sidebars.js` 把相同清單合併，每篇記錄兩個索引和完整頁面的摘要值。打包時將 `sidebars.json` 跟 `workers/site/index.mjs` 一起放進 Worker。文章請求由 HTMLRewriter 在回應途中組回清單，不需瀏覽器再取資料。ETag 以完整文章頁計算，側欄改變時也會更新。首頁、圖片、JSON 和其他靜態檔直接由 Static Assets 提供。
+`scripts/site-sidebars.js` 把相同清單合併，每篇記錄兩個索引和完整頁面的摘要值。打包時將 `sidebars.json` 跟 `workers/site/index.mjs` 一起放進 Worker。文章請求由 HTMLRewriter 在回應途中組回清單，不需瀏覽器再取資料。Worker 以完整文章頁計算 ETag，側欄改變時也會更新。[Cloudflare 可能移除 HTML 的 ETag](https://developers.cloudflare.com/cache/reference/etag-headers/)，正式站測試會用本機完整頁面的摘要值送出條件式請求。首頁、圖片、JSON 和其他靜態檔直接由 Static Assets 提供。
 
 `workers/site/wrangler.template.json` 是設定範本。`npm run build:site` 根據 `config/categories.json` 產生 `run_worker_first`，只讓各文章分類優先進 Worker。預覽和部署一律用產生的 `dist/worker/wrangler.json`，直接拿 `dist/site` 架站會缺少側欄。
 
