@@ -6,6 +6,30 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "codex-annotate-74-hours-of-my-voice",
+      "url": "https://b-log.to/life-stories/codex-annotate-74-hours-of-my-voice/",
+      "title": "我請 Codex 幫我標註 74 小時的錄音，它先做了一套標註工具給我",
+      "content_text": "我以前在若水當居家標註師，唯一領過專案獎金的案子，工作之一就是語境判斷。現在換我有將近 74 小時的錄音要找人標註，讓 Voco 更聽得懂我講話。我第一個找的就是 AI，結果它做了一個校對頁，請我先聽 12 段。",
+      "date_published": "2026-12-30T00:00:00.000Z",
+      "date_modified": "2026-12-30T00:00:00.000Z",
+      "tags": [
+        "若水",
+        "AI 標註",
+        "居家工作",
+        "Codex",
+        "GPT-6.3 Astra",
+        "Voco",
+        "語音辨識",
+        "Supervisely"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/codex-annotate-74-hours-of-my-voice-cover.webp"
+    },
+    {
       "id": "claude-desktop-umber-finch-silent-device-check",
       "url": "https://b-log.to/ghostwritten/claude-desktop-umber-finch-silent-device-check/",
       "title": "Claude Desktop 藏著的裝置檢查不跳窗也不擋人，Anthropic 說是抓帳號農場的測試，已經關掉了",
