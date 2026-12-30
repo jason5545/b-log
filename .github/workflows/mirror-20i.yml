@@ -17,10 +17,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: mirror-20i
-  cancel-in-progress: false
-
 jobs:
   mirror:
     # main 已有一趟 push 同步。只有管線另推了新提交才需要再同步。
@@ -29,6 +25,10 @@ jobs:
       (github.event.workflow_run.head_branch == 'main' &&
        github.event.workflow_run.event != 'pull_request' &&
        github.event.workflow_run.head_sha != github.sha)
+    # 先判斷是否要同步，略過的工作才不會取代正在排隊的同步。
+    concurrency:
+      group: mirror-20i
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
 

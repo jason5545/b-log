@@ -4,7 +4,7 @@
   "main": "index.js",
   "compatibility_date": "2026-11-26",
   "observability": { "enabled": true },
-  // 只攔截音訊與影片。其餘請求直接交給 GitHub Pages。
+  // 只攔截音訊與影片。其餘請求由主站 b-log-site 處理。
   "routes": [
     { "pattern": "b-log.to/content/audio/*", "zone_name": "b-log.to" },
     { "pattern": "b-log.to/content/video/*", "zone_name": "b-log.to" }
