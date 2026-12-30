@@ -6,6 +6,28 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "lisa-fan-club-46-days-to-pay",
+      "url": "https://b-log.to/shirushi/lisa-fan-club-46-days-to-pay/",
+      "title": "我想馬上繳兩倍的會費給 LiSA，還得等 46 天",
+      "content_text": "LiSA 的歌迷會要推出一年 7,920 日圓的新方案，剛好是我原來繳的兩倍。要說他們成功說服一個支持了 11 年的歌迷多付一倍的錢，我就有意見了。她根本不用說服我啊。結果錢沒繳成，倒是設了四個提醒，叫我 46 天後記得回來繳錢。",
+      "date_published": "2026-12-30T17:55:09.000Z",
+      "date_modified": "2026-12-30T17:55:09.000Z",
+      "tags": [
+        "LiSA",
+        "リサラボっ。",
+        "歌迷會",
+        "明星研究員",
+        "自動續約",
+        "シルシ"
+      ],
+      "authors": [
+        {
+          "name": "Jason Chien"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2026/lisa-fan-club-46-days-to-pay-cover.webp"
+    },
+    {
       "id": "codex-annotate-74-hours-of-my-voice",
       "url": "https://b-log.to/life-stories/codex-annotate-74-hours-of-my-voice/",
       "title": "我請 Codex 幫我標註 74 小時的錄音，它先做了一套標註工具給我",
