@@ -613,8 +613,8 @@
       "id": "quotation-exe-forwarded-to-finance",
       "url": "https://b-log.to/cultural-insights/quotation-exe-forwarded-to-finance/",
       "image": "https://b-log.to/content/img/2026/quotation-exe-forwarded-to-finance-cover.webp",
-      "title": "廠商凌晨傳來「報價單.exe」，主管問了一圈，最後財務點開了",
-      "content_text": "合作廠商凌晨用 LINE 傳給我主管「報價單.exe」。主管覺得怪，問了一圈沒人知道，還是帶著問句轉給財務，財務點開了。警告單開給財務，主管沒被追究，差別在他有到處問。我一直以為一般人看到 .exe 都會警覺，這次看來沒有。",
+      "title": "廠商的 LINE 傳來「報價單.exe」，還指定要給財務看",
+      "content_text": "同事在 LINE 上收到合作廠商傳來的報價單，覺得奇怪，問了一圈沒人知道有這筆報價。他拿去問財務，連壓縮檔也一起傳了過去。裡面的檔案叫「報價單.exe」。",
       "date_published": "2026-12-13T00:00:00.000Z",
       "date_modified": "2026-12-13T00:00:00.000Z",
       "tags": [
@@ -622,7 +622,7 @@
         "社交工程",
         "LINE",
         "惡意程式",
-        "EDR",
+        "報價單",
         "職場",
         "TWCERT"
       ],
