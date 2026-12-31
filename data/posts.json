@@ -1,5 +1,28 @@
 [
   {
+    "slug": "california-ai-hidden-mark-hosting-platforms-2027",
+    "title": "加州要求模型下載平臺擋下沒有隱藏標記的 AI，同一個模型跑起來卻可能有兩種結果",
+    "summary": "加州從 2027 年 1 月 1 日起，禁止模型下載平臺在知情的情況下繼續提供未嵌入隱藏標記的生成式 AI。以 Stable Diffusion XL 為例，有沒有標記取決於執行時的程式，平臺要怎麼檢查，法條沒有寫。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "tags": [
+      "加州",
+      "AI 透明度法",
+      "SB 1000",
+      "AB 853",
+      "Hugging Face",
+      "Civitai",
+      "Diffusers",
+      "Stable Diffusion",
+      "開放權重",
+      "浮水印"
+    ],
+    "coverImage": "/content/img/2026/california-ai-hidden-mark-hosting-platforms-2027-cover.svg",
+    "accentColor": "#315b55",
+    "readingTime": "6 min"
+  },
+  {
     "slug": "lisa-fan-club-46-days-to-pay",
     "title": "我想馬上繳兩倍的會費給 LiSA，還得等 46 天",
     "summary": "LiSA 的歌迷會要推出一年 7,920 日圓的新方案，剛好是我原來繳的兩倍。要說他們成功說服一個支持了 11 年的歌迷多付一倍的錢，我就有意見了。她根本不用說服我啊。結果錢沒繳成，倒是設了四個提醒，叫我 46 天後記得回來繳錢。",
