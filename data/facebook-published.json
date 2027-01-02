@@ -2381,6 +2381,13 @@
       "postUrl": "https://b-log.to/cultural-insights/same-click-no-report-punishment-outage/",
       "facebookPostId": "1026818047191304_122123488767290922",
       "publishedAt": "2026-12-31T20:45:37.392Z"
+    },
+    "claude-sift-titles-urls-carried-prompts": {
+      "status": "published",
+      "title": "Claude 的完整對話沒有傳給 Sift，傳過去的標題和網址卻可能夾帶使用者的提問",
+      "postUrl": "https://b-log.to/ghostwritten/claude-sift-titles-urls-carried-prompts/",
+      "facebookPostId": "1026818047191304_122123578011290922",
+      "publishedAt": "2027-01-02T04:58:28.323Z"
     }
   }
 }
