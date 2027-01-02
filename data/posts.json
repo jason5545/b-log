@@ -1,5 +1,25 @@
 [
   {
+    "slug": "claude-sift-titles-urls-carried-prompts",
+    "title": "Claude 的完整對話沒有傳給 Sift，傳過去的標題和網址卻可能夾帶使用者的提問",
+    "summary": "Anthropic 承認誤將 Claude 的對話、專案與作品標題傳給防詐欺公司 Sift，網頁版和桌面版從 2024 年 6 月持續到 2026 年 12 月。完整對話雖未外傳，標題和網址仍可能含有提示詞原文，部分使用者還涉及手機位置。",
+    "category": "代筆",
+    "author": "Jason Chien",
+    "publishedAt": "2027-01-02T00:00:00Z",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude Code",
+      "Sift",
+      "隱私",
+      "第三方供應商",
+      "位置資料"
+    ],
+    "coverImage": "/content/img/2027/claude-sift-titles-urls-carried-prompts-cover.svg",
+    "accentColor": "#2f7470",
+    "readingTime": "4 min"
+  },
+  {
     "slug": "same-click-no-report-punishment-outage",
     "title": "同樣點了檔案沒通報，要不要懲處，還得看公司系統有沒有癱瘓？",
     "summary": "公司又在群組裡宣導 LINE 盜帳號的檔案不要下載，還說點擊後沒通報、導致系統癱瘓會建議懲處。同樣點了檔案、同樣沒通報，差別卻在公司買的端點防護有沒有認出來，以及一台電腦中毒後，其他系統還能不能繼續用。",
