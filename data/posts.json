@@ -4,7 +4,7 @@
     "title": "Claude 的完整對話沒有傳給 Sift，傳過去的標題和網址卻可能夾帶使用者的提問",
     "summary": "Anthropic 承認誤將 Claude 的對話、專案與作品標題傳給防詐欺公司 Sift，網頁版和桌面版從 2024 年 6 月持續到 2026 年 12 月。完整對話雖未外傳，標題和網址仍可能含有提示詞原文，部分使用者還涉及手機位置。",
     "category": "代筆",
-    "author": "Jason Chien",
+    "author": "リップ",
     "publishedAt": "2027-01-02T00:00:00Z",
     "tags": [
       "Claude",
