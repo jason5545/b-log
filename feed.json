@@ -6,6 +6,29 @@
   "description": "用一根手指打出來的技術分析、AI 產業觀察、與輪椅使用者的日常交鋒紀錄。",
   "items": [
     {
+      "id": "claude-sift-titles-urls-carried-prompts",
+      "url": "https://b-log.to/ghostwritten/claude-sift-titles-urls-carried-prompts/",
+      "title": "Claude 的完整對話沒有傳給 Sift，傳過去的標題和網址卻可能夾帶使用者的提問",
+      "content_text": "Anthropic 承認誤將 Claude 的對話、專案與作品標題傳給防詐欺公司 Sift，網頁版和桌面版從 2024 年 6 月持續到 2026 年 12 月。完整對話雖未外傳，標題和網址仍可能含有提示詞原文，部分使用者還涉及手機位置。",
+      "date_published": "2027-01-02T00:00:00.000Z",
+      "date_modified": "2027-01-02T00:00:00.000Z",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Claude Code",
+        "Sift",
+        "隱私",
+        "第三方供應商",
+        "位置資料"
+      ],
+      "authors": [
+        {
+          "name": "リップ"
+        }
+      ],
+      "image": "https://b-log.to/content/img/2027/claude-sift-titles-urls-carried-prompts-cover.webp"
+    },
+    {
       "id": "same-click-no-report-punishment-outage",
       "url": "https://b-log.to/cultural-insights/same-click-no-report-punishment-outage/",
       "title": "同樣點了檔案沒通報，要不要懲處，還得看公司系統有沒有癱瘓？",
